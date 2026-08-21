@@ -21,7 +21,7 @@ class AboutView(SeoTemplateView):
 class ContactsView(SeoTemplateView):
     template_name = "pages/contacts.html"
     seo_title = "Контакты службы прочистки канализации в Омске"
-    seo_description = "Телефон, график работы и форма заявки на прочистку канализации, отогрев труб и вызов сантехника."
+    seo_description = "Адрес, электронная почта, телефон, график работы и форма заявки на прочистку канализации, отогрев труб и вызов сантехника."
 
 
 class PrivacyView(SeoTemplateView):

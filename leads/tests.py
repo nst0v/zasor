@@ -1,5 +1,7 @@
 import time
+from unittest.mock import patch
 
+from django.core.cache import cache
 from django.core import signing
 from django.test import TestCase
 from django.urls import reverse
@@ -160,6 +162,9 @@ class LeadFormTest(TestCase):
 # ---------------------------------------------------------------------------
 
 class LeadCreateViewTest(TestCase):
+    def setUp(self):
+        cache.clear()
+
     def _post(self, **overrides):
         data = dict(BASE_LEAD_DATA)
         data["form_time"] = _form_time()
@@ -170,6 +175,15 @@ class LeadCreateViewTest(TestCase):
         self.assertEqual(Lead.objects.count(), 0)
         self._post()
         self.assertEqual(Lead.objects.count(), 1)
+
+    @patch("leads.views.send_notification")
+    def test_valid_post_sends_notification(self, send_notification_mock):
+        self._post(name="Мария", phone="+7 (999) 000-00-00")
+        send_notification_mock.assert_called_once()
+        notification = send_notification_mock.call_args.args[0]
+        self.assertIn("Заявка #", notification)
+        self.assertIn("Мария", notification)
+        self.assertIn("+7 (999) 000-00-00", notification)
 
     def test_valid_post_redirects(self):
         response = self._post()

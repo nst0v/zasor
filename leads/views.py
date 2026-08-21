@@ -1,4 +1,5 @@
 import logging
+from html import escape
 
 from django.contrib import messages
 from django.shortcuts import redirect
@@ -6,7 +7,7 @@ from django.utils.http import url_has_allowed_host_and_scheme
 from django.views.generic import CreateView
 
 from core.spam import is_rate_limited
-from core.telegram import send_telegram
+from core.notifications import send_notification
 from .forms import LeadForm
 
 logger = logging.getLogger(__name__)
@@ -33,14 +34,14 @@ class LeadCreateView(CreateView):
         tel = f"+7{digits[-10:]}" if len(digits) >= 10 else digits
         lines = [
             f"📬 <b>Заявка #{lead.pk}</b>",
-            f"👤 {lead.name}",
-            f"📞 <a href=\"tel:{tel}\">{lead.phone}</a>",
+            f"👤 {escape(lead.name)}",
+            f"📞 <a href=\"tel:{escape(tel, quote=True)}\">{escape(lead.phone)}</a>",
         ]
         if lead.service:
-            lines.append(f"🔧 {lead.service}")
+            lines.append(f"🔧 {escape(str(lead.service))}")
         if lead.problem_description:
-            lines.append(f"💬 {lead.problem_description}")
-        send_telegram("\n".join(lines))
+            lines.append(f"💬 {escape(lead.problem_description)}")
+        send_notification("\n".join(lines))
         messages.success(self.request, "Заявка отправлена. Мы перезвоним в ближайшее время.")
         next_url = self.request.POST.get("next") or lead.source_page
         return _safe_redirect(next_url, self.request, fallback="home")

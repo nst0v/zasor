@@ -18,8 +18,8 @@
   <link rel="icon" type="image/png" sizes="16x16" href="{% static 'img/favicon-16x16.png' %}">
   <link rel="apple-touch-icon" sizes="180x180" href="{% static 'img/favicon-180x180.png' %}">
   <link rel="stylesheet" href="{% static 'fonts/plus-jakarta-sans.css' %}">
-  <link rel="stylesheet" href="{% static 'css/site.css' %}">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":["Plumber","LocalBusiness"],"name":"{{ site_settings.company_name|escapejs }}","telephone":"{{ site_settings.phone|escapejs }}","address":{"@type":"PostalAddress","addressLocality":"{{ site_settings.city|escapejs }}","addressRegion":"Омская область","addressCountry":"RU","streetAddress":"{{ site_settings.address|escapejs }}"},"geo":{"@type":"GeoCoordinates","latitude":54.9885,"longitude":73.3242},"areaServed":"{{ site_settings.city|escapejs }}","openingHours":"{{ site_settings.opening_hours_schema|escapejs }}","url":"{{ request.scheme }}://{{ request.get_host }}","priceRange":"₽-₽₽"{% if site_settings.avito_link %},"sameAs":["{{ site_settings.avito_link|escapejs }}"]{% endif %}}</script>
+  <link rel="stylesheet" href="{% static 'css/site.css' %}?v=20260821-faq-grid-1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":["Plumber","LocalBusiness"],"name":"{{ site_settings.company_name|escapejs }}","telephone":"{{ site_settings.phone|escapejs }}"{% if site_settings.email %},"email":"{{ site_settings.email|escapejs }}"{% endif %},"address":{"@type":"PostalAddress","addressLocality":"{{ site_settings.city|escapejs }}","addressRegion":"Омская область","addressCountry":"RU","streetAddress":"{{ site_settings.address|escapejs }}"},"areaServed":"{{ site_settings.city|escapejs }}","openingHours":"{{ site_settings.opening_hours_schema|escapejs }}","url":"{{ request.scheme }}://{{ request.get_host }}","priceRange":"₽-₽₽"{% if site_settings.avito_link %},"sameAs":["{{ site_settings.avito_link|escapejs }}"]{% endif %}}</script>
 </head>
 <body>
   {% include "partials/header.html" %}
@@ -48,10 +48,10 @@
     </div>
   </div>
   {% block extra_sheets %}{% endblock %}
-  <a class="mobile-call" href="{{ phone_href }}" data-phone-alt="{{ site_settings.phone }}">
+  <a class="mobile-call" href="{{ phone_href }}">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.4 15.4 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V19a1 1 0 0 1-1 1A17 17 0 0 1 3 3a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1L6.6 10.8Z" fill="currentColor"/></svg>
     <span>Позвонить</span>
   </a>
-  <script src="{% static 'js/site.js' %}" defer></script>
+  <script src="{% static 'js/site.js' %}?v=20260821-faq-grid-1" defer></script>
 </body>
 </html>

@@ -4,7 +4,7 @@ from django.core import signing
 from django.test import RequestFactory, TestCase
 from django.urls import reverse
 
-from .context_processors import site_settings as site_settings_processor
+from .context_processors import _opening_hours_label, site_settings as site_settings_processor
 from .forms import HoneypotFormMixin
 from .models import SiteSettings
 from .sitemaps import ServiceSitemap, StaticViewSitemap
@@ -44,6 +44,11 @@ class SiteSettingsModelTest(TestCase):
     def test_default_work_time_no_24_7(self):
         obj = SiteSettings.objects.create()
         self.assertNotIn("24/7", obj.work_time)
+
+    def test_default_contact_details(self):
+        obj = SiteSettings.objects.create()
+        self.assertEqual(obj.address, "г. Омск, ул. Комбинатская, д. 12")
+        self.assertEqual(obj.email, "Salkusan1985@gmail.com")
 
     def test_avito_link_blank_by_default(self):
         obj = SiteSettings.objects.create()
@@ -114,6 +119,18 @@ class SiteSettingsContextProcessorTest(TestCase):
         ctx = site_settings_processor(self.request)
         self.assertIn("+7", ctx["phone_href"])
 
+    def test_opening_hours_label_formats_daily_schema(self):
+        self.assertEqual(
+            _opening_hours_label("Mo-Su 08:00-22:00", "Запасной текст"),
+            "Ежедневно 08:00–22:00",
+        )
+
+    def test_opening_hours_label_uses_fallback_for_custom_schema(self):
+        self.assertEqual(
+            _opening_hours_label("Mo-Fr 09:00-18:00", "По будням"),
+            "По будням",
+        )
+
 
 # ---------------------------------------------------------------------------
 # HomeView
@@ -162,6 +179,24 @@ class AvitoLinkRenderTest(TestCase):
         SiteSettings.objects.create(avito_link="https://www.avito.ru/test")
         response = self.client.get(reverse("pages:contacts"))
         self.assertContains(response, "avito.ru/test")
+
+
+class ContactDetailsRenderTest(TestCase):
+    def test_contacts_page_shows_address_and_email(self):
+        response = self.client.get(reverse("pages:contacts"))
+        self.assertContains(response, "Адрес:")
+        self.assertContains(response, "г. Омск, ул. Комбинатская, д. 12")
+        self.assertContains(response, "Salkusan1985@gmail.com")
+
+    def test_footer_shows_address_and_email(self):
+        response = self.client.get(reverse("home"))
+        self.assertContains(response, "г. Омск, ул. Комбинатская, д. 12")
+        self.assertContains(response, 'mailto:Salkusan1985@gmail.com')
+
+    def test_local_business_schema_has_email_and_no_stale_geo(self):
+        response = self.client.get(reverse("home"))
+        self.assertContains(response, '"email":"Salkusan1985@gmail.com"')
+        self.assertNotContains(response, '"geo"')
 
 
 # ---------------------------------------------------------------------------

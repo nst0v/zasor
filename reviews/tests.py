@@ -1,4 +1,5 @@
 import time
+from unittest.mock import patch
 
 from django.core import signing
 from django.core.cache import cache
@@ -168,6 +169,15 @@ class ReviewListViewPostTest(TestCase):
         self.assertEqual(Review.objects.count(), 0)
         self._post()
         self.assertEqual(Review.objects.count(), 1)
+
+    @patch("reviews.views.send_notification")
+    def test_valid_post_sends_notification(self, send_notification_mock):
+        self._post(name="Анна", text="Всё отлично", rating=5)
+        send_notification_mock.assert_called_once()
+        notification = send_notification_mock.call_args.args[0]
+        self.assertIn("Новый отзыв", notification)
+        self.assertIn("Анна", notification)
+        self.assertIn("Всё отлично", notification)
 
     def test_valid_post_review_not_published(self):
         self._post()

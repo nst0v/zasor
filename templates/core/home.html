@@ -1,8 +1,9 @@
 {% extends "base.html" %}
+{% load static %}
 {% block content %}
 <section class="hero">
   <div class="container hero-grid">
-    <div>
+    <div class="hero-copy">
       <div class="eyebrow">Омск и область · аварийный выезд</div>
       <h1>Прочистка канализации, устранение засоров и сантехнические работы в Омске</h1>
       <p class="lead">Устраняем засоры, промываем трубы оборудованием, делаем видеоинспекцию и отогреваем канализацию. Быстро выезжаем, называем цену до начала работ, оставляем после себя порядок.</p>
@@ -10,37 +11,56 @@
         <button type="button" class="btn" data-open-sheet="lead" data-lead-type="general">Оставить заявку</button>
         <a class="btn btn-outline" href="{{ phone_href }}">Позвонить</a>
       </div>
-      <div class="hero-benefits">
-        <span>Выезд от 30 минут</span><span>Профоборудование</span><span>Без выходных</span><span>Аккуратная работа</span>
-      </div>
     </div>
     <div class="hero-stack">
-      <div class="service-scene" aria-label="Аварийная сантехническая служба">
-        <div class="scene-top">
-          <span class="badge-live">срочно</span>
-          <span class="scene-phone">{{ site_settings.phone }}</span>
+      <figure class="hero-van-card">
+        <div class="hero-van-card__image" role="img" aria-label="Автомобиль выездной службы с оборудованием для прочистки канализации"></div>
+        <div class="hero-van-card__top">
+          <span class="hero-van-status"><i aria-hidden="true"></i>Готовы к выезду</span>
+          <span class="hero-van-location">Омск и область</span>
         </div>
-        <div class="van">
-          <span class="van-cab"></span>
-          <span class="van-box"></span>
-          <span class="van-light"></span>
-          <span class="wheel wheel-a"></span>
-          <span class="wheel wheel-b"></span>
-        </div>
-        <div class="pipe-line"><span></span><span></span><span></span></div>
-        <div class="tool-card tool-card-a"><b>Гидродинамика</b><small>давление до результата</small></div>
-        <div class="tool-card tool-card-b"><b>Видеоинспекция</b><small>видим причину засора</small></div>
-      </div>
+        <figcaption class="hero-van-features">
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><b>Выезд от 30 минут</b></span>
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h3l1.5-2h7L17 7h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="13" r="3.5" stroke="currentColor" stroke-width="1.7"/></svg><b>Видеоинспекция</b></span>
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3S6.5 9.2 6.5 14a5.5 5.5 0 0 0 11 0C17.5 9.2 12 3 12 3Z" stroke="currentColor" stroke-width="1.7"/><path d="M9.5 15.5c.5 1.2 1.4 1.8 2.7 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><b>Гидродинамика</b></span>
+        </figcaption>
+      </figure>
       <div class="hero-panel hero-panel-cta" id="request">
-        <h2>Вызвать мастера</h2>
-        <p>Опишите проблему — перезвоним, уточним детали и назовём стоимость до выезда.</p>
-        <button type="button" class="btn btn-wide" data-open-sheet="lead" data-lead-type="general">Оставить заявку</button>
+        <div class="hero-panel-cta__copy">
+          <span class="hero-panel-cta__label">Заявка на выезд</span>
+          <h2>Вызвать мастера</h2>
+          <p>Опишите проблему — перезвоним, уточним детали и назовём стоимость до выезда.</p>
+        </div>
+        <button type="button" class="btn btn-wide hero-panel-cta__button" data-open-sheet="lead" data-lead-type="general">
+          <span>Оставить заявку</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="hero-benefits">
+      <div class="hero-benefit hero-benefit--plain">
+        <span class="hero-benefit-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.6-3.6a6 6 0 0 1-7.8 7.8l-6.9 6.9a2.12 2.12 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.8-7.8l-3.6 3.6Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="hero-benefit-copy"><b>Профоборудование</b></span>
+      </div>
+      <div class="hero-benefit hero-benefit--plain">
+        <span class="hero-benefit-icon" aria-hidden="true">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M8 3v4M16 3v4M3 10h18M8.5 15.5l2 2 4.5-4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="hero-benefit-copy"><b>Без выходных</b></span>
+      </div>
+      <div class="hero-benefit hero-benefit--plain">
+        <span class="hero-benefit-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="m12 3 1.45 4.05L17.5 8.5l-4.05 1.45L12 14l-1.45-4.05L6.5 8.5l4.05-1.45L12 3Z" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round"/><path d="m18.5 14 .75 2.25L21.5 17l-2.25.75L18.5 20l-.75-2.25L15.5 17l2.25-.75.75-2.25ZM5 13l.55 1.45L7 15l-1.45.55L5 17l-.55-1.45L3 15l1.45-.55L5 13Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="hero-benefit-copy"><b>Аккуратная работа</b></span>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section">
+<section class="section services-section">
   <div class="container section-head"><h2>Основные услуги</h2><p>Подберем метод под тип труб, доступ и характер засора.</p></div>
   <div class="container cards">
     {% for service in services %}
@@ -58,57 +78,75 @@
   </div>
 </section>
 
-<section class="section band">
-  <div class="container split">
-    <div class="why-us-intro">
-      <span class="why-us-label">Наш подход</span>
-      <h2>Почему нас выбирают</h2>
-      <blockquote class="why-us-quote">Мы работаем как техническая служба: уточняем симптомы, берём нужное оборудование, объясняем варианты и не навязываем лишнее.</blockquote>
-    </div>
-    <div class="benefit-grid">
-      <div class="benefit-card">
-        <span class="benefit-icon benefit-icon--speed">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="currentColor"/></svg>
-        </span>
-        <b>Скорость</b><span>Дежурные мастера по Омску.</span>
+<section class="section why-us-section">
+  <div class="container">
+    <div class="why-us-shell">
+      <div class="why-us-intro">
+        <span class="why-us-label">Наш подход</span>
+        <h2>Почему нас выбирают</h2>
+        <p class="why-us-quote">Мы работаем как техническая служба: уточняем симптомы, берём нужное оборудование и не навязываем лишнее.</p>
+        <div class="why-us-promise">
+          <span class="why-us-promise__icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="10.5" cy="10.5" r="6.75" stroke="currentColor" stroke-width="1.65"/><circle cx="10.5" cy="10.5" r="2.35" stroke="currentColor" stroke-width="1.65"/><path d="m15.5 15.5 4.75 4.75" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg>
+          </span>
+          <span><b>Сначала разбираемся в причине</b><small>Затем предлагаем решение и согласовываем стоимость.</small></span>
+        </div>
       </div>
-      <div class="benefit-card">
-        <span class="benefit-icon benefit-icon--exp">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"/></svg>
-        </span>
-        <b>Опыт</b><span>Бытовые, частные и коммерческие объекты.</span>
-      </div>
-      <div class="benefit-card">
-        <span class="benefit-icon benefit-icon--tool">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.77 3.77z" fill="currentColor"/></svg>
-        </span>
-        <b>Оборудование</b><span>Тросовые машины, гидродинамика, камеры.</span>
-      </div>
-      <div class="benefit-card">
-        <span class="benefit-icon benefit-icon--price">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="currentColor"/></svg>
-        </span>
-        <b>Понятные цены</b><span>Стоимость обсуждаем до начала работ.</span>
+      <div class="benefit-grid why-benefit-grid">
+        <article class="why-benefit-card">
+          <div class="why-benefit-card__top">
+            <span class="why-benefit-icon why-benefit-icon--speed" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="m13 2-9 12h8l-1 8 9-12h-8l1-8Z" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+          <h3>Быстро реагируем</h3>
+          <p>Дежурные мастера выезжают по Омску и области.</p>
+        </article>
+        <article class="why-benefit-card">
+          <div class="why-benefit-card__top">
+            <span class="why-benefit-icon why-benefit-icon--exp" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="m12 3 2.7 5.45 6.02.88-4.36 4.25 1.03 6-5.39-2.83-5.39 2.83 1.03-6-4.36-4.25 6.02-.88L12 3Z" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round"/></svg></span>
+          </div>
+          <h3>Знаем разные объекты</h3>
+          <p>Работаем с квартирами, частными домами и коммерческими объектами.</p>
+        </article>
+        <article class="why-benefit-card">
+          <div class="why-benefit-card__top">
+            <span class="why-benefit-icon why-benefit-icon--tool" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.6-3.6a6 6 0 0 1-7.8 7.8l-6.9 6.9a2.12 2.12 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.8-7.8l-3.6 3.6Z" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+          <h3>Привозим нужную технику</h3>
+          <p>Используем тросовые машины, гидродинамику и камеры.</p>
+        </article>
+        <article class="why-benefit-card">
+          <div class="why-benefit-card__top">
+            <span class="why-benefit-icon why-benefit-icon--price" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 7.8 7.5 9.5 4.4-1.7 7.5-4.9 7.5-9.5V6L12 3Z" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"/><path d="m8.5 12 2.2 2.2 4.8-5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+          <h3>Согласовываем цену</h3>
+          <p>Обсуждаем стоимость до начала работ и объясняем, что в неё входит.</p>
+        </article>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section">
-  <div class="container section-head"><h2>Как мы работаем</h2></div>
-  <div class="container steps">
-    <div class="step"><span class="step-num"></span><span class="step-title">Заявка</span></div>
-    <div class="step"><span class="step-num"></span><span class="step-title">Звонок и уточнение</span></div>
-    <div class="step"><span class="step-num"></span><span class="step-title">Выезд</span></div>
-    <div class="step"><span class="step-num"></span><span class="step-title">Диагностика</span></div>
-    <div class="step"><span class="step-num"></span><span class="step-title">Работы</span></div>
-    <div class="step"><span class="step-num"></span><span class="step-title">Рекомендации</span></div>
+<section class="section workflow-section">
+  <div class="container section-head workflow-head">
+    <div><span class="workflow-kicker">Понятный процесс</span><h2>Как мы работаем</h2></div>
+    <p>Шесть шагов от заявки до проверенного результата.</p>
+  </div>
+  <div class="container workflow-scroll">
+    <div class="steps workflow-steps" role="list" aria-label="Этапы работы">
+      <div class="workflow-pipe" aria-hidden="true"><span></span></div>
+      <div class="step" role="listitem"><span class="step-num"></span><span class="step-title">Заявка</span></div>
+      <div class="step" role="listitem"><span class="step-num"></span><span class="step-title">Звонок и уточнение</span></div>
+      <div class="step" role="listitem"><span class="step-num"></span><span class="step-title">Выезд</span></div>
+      <div class="step" role="listitem"><span class="step-num"></span><span class="step-title">Диагностика</span></div>
+      <div class="step" role="listitem"><span class="step-num"></span><span class="step-title">Работы</span></div>
+      <div class="step" role="listitem"><span class="step-num"></span><span class="step-title">Рекомендации</span></div>
+    </div>
   </div>
 </section>
 
-<section class="section compact">
-  <div class="container split">
-    <div>
+<section class="section compact assistance-section">
+  <div class="container split assistance-grid">
+    <div class="assistance-copy">
       <h2>Когда нужна помощь</h2>
       <ul class="check-list">
         <li>Вода плохо уходит или возвращается обратно.</li>
@@ -118,79 +156,28 @@
         <li>Нужна диагностика перед ремонтом или покупкой дома.</li>
       </ul>
     </div>
-    <div class="work-preview visual-grid">
-      <div>
-        <span class="mini-scene scene-kitchen">
-          <svg viewBox="0 0 80 72" fill="none" aria-hidden="true">
-            <rect x="8" y="24" width="64" height="36" rx="9" fill="rgba(255,255,255,0.45)" stroke="#f59e0b" stroke-width="1.5"/>
-            <path d="M40 24 L40 13 Q40 9 35 9" stroke="#6366f1" stroke-width="2.5" stroke-linecap="round" fill="none"/>
-            <circle cx="35" cy="9" r="4" fill="#6366f1"/>
-            <line x1="40" y1="24" x2="40" y2="34" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="2 2" stroke-linecap="round"/>
-            <ellipse cx="36" cy="38" rx="6" ry="3" fill="none" stroke="#06b6d4" stroke-width="1" opacity="0.5"/>
-            <circle cx="40" cy="50" r="5" fill="rgba(255,255,255,0.65)" stroke="#f59e0b" stroke-width="1.5"/>
-            <circle cx="40" cy="50" r="2" fill="#f59e0b"/>
-            <line x1="40" y1="55" x2="40" y2="68" stroke="#6366f1" stroke-width="3" stroke-linecap="round"/>
-            <path d="M40 68 Q40 72 45 72" stroke="#6366f1" stroke-width="3" stroke-linecap="round" fill="none"/>
-          </svg>
-        </span>
-        <b>Кухонные выпуски</b>
-      </div>
-      <div>
-        <span class="mini-scene scene-house">
-          <svg viewBox="0 0 80 72" fill="none" aria-hidden="true">
-            <rect x="14" y="36" width="52" height="32" rx="3" fill="rgba(255,255,255,0.45)" stroke="#6366f1" stroke-width="1.5"/>
-            <polygon points="40,8 72,36 8,36" fill="rgba(255,255,255,0.35)" stroke="#6366f1" stroke-width="1.5" stroke-linejoin="round"/>
-            <rect x="33" y="52" width="14" height="16" rx="2" fill="#6366f1" opacity="0.3"/>
-            <rect x="18" y="42" width="11" height="9" rx="2" fill="#06b6d4" opacity="0.45"/>
-            <line x1="23.5" y1="42" x2="23.5" y2="51" stroke="#6366f1" stroke-width="1" opacity="0.4"/>
-            <line x1="18" y1="46.5" x2="29" y2="46.5" stroke="#6366f1" stroke-width="1" opacity="0.4"/>
-            <rect x="51" y="42" width="11" height="9" rx="2" fill="#06b6d4" opacity="0.45"/>
-            <line x1="56.5" y1="42" x2="56.5" y2="51" stroke="#6366f1" stroke-width="1" opacity="0.4"/>
-            <line x1="51" y1="46.5" x2="62" y2="46.5" stroke="#6366f1" stroke-width="1" opacity="0.4"/>
-            <line x1="14" y1="58" x2="6" y2="58" stroke="#6366f1" stroke-width="2.5" stroke-linecap="round"/>
-            <line x1="6" y1="58" x2="6" y2="72" stroke="#6366f1" stroke-width="2.5" stroke-linecap="round"/>
-          </svg>
-        </span>
-        <b>Частные дома</b>
-      </div>
-      <div>
-        <span class="mini-scene scene-cafe">
-          <svg viewBox="0 0 80 72" fill="none" aria-hidden="true">
-            <path d="M28 22 Q26 16 28 12 Q30 8 28 4" stroke="#ec4899" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.55"/>
-            <path d="M40 20 Q38 14 40 10 Q42 6 40 2" stroke="#ec4899" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.55"/>
-            <path d="M52 22 Q50 16 52 12 Q54 8 52 4" stroke="#ec4899" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.55"/>
-            <path d="M16 28 L16 56 Q16 62 22 62 L58 62 Q64 62 64 56 L64 28 Z" fill="rgba(255,255,255,0.45)" stroke="#ec4899" stroke-width="1.5" stroke-linejoin="round"/>
-            <rect x="12" y="24" width="56" height="6" rx="3" fill="rgba(255,255,255,0.55)" stroke="#ec4899" stroke-width="1.5"/>
-            <path d="M16 34 Q7 34 7 41 Q7 48 16 48" stroke="#ec4899" stroke-width="2" stroke-linecap="round" fill="none"/>
-            <path d="M64 34 Q73 34 73 41 Q73 48 64 48" stroke="#ec4899" stroke-width="2" stroke-linecap="round" fill="none"/>
-            <line x1="40" y1="62" x2="40" y2="70" stroke="#6366f1" stroke-width="3" stroke-linecap="round"/>
-            <rect x="30" y="70" width="20" height="3" rx="1.5" fill="#6366f1" opacity="0.45"/>
-          </svg>
-        </span>
-        <b>Коммерческие кухни</b>
-      </div>
-      <div>
-        <span class="mini-scene scene-outdoor">
-          <svg viewBox="0 0 80 72" fill="none" aria-hidden="true">
-            <path d="M0 34 Q12 28 20 32 Q30 26 40 30 Q50 26 60 32 Q68 28 80 34 L80 72 L0 72 Z" fill="rgba(167,243,208,0.4)"/>
-            <line x1="0" y1="34" x2="80" y2="34" stroke="#10b981" stroke-width="1.5"/>
-            <path d="M6 34 Q8 29 10 32 Q12 27 14 31 Q16 28 18 33" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-            <path d="M60 34 Q62 29 64 32 Q66 27 68 31 Q70 28 72 33" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-            <ellipse cx="40" cy="34" rx="8" ry="3" fill="#d1fae5" stroke="#10b981" stroke-width="1.5"/>
-            <line x1="35" y1="34" x2="45" y2="34" stroke="#10b981" stroke-width="1" opacity="0.5"/>
-            <line x1="40" y1="37" x2="40" y2="49" stroke="#6366f1" stroke-width="2.5" stroke-linecap="round"/>
-            <line x1="2" y1="56" x2="26" y2="56" stroke="#6366f1" stroke-width="3" stroke-linecap="round"/>
-            <rect x="26" y="49" width="28" height="14" rx="7" fill="rgba(255,255,255,0.6)" stroke="#6366f1" stroke-width="2"/>
-            <line x1="54" y1="56" x2="78" y2="56" stroke="#6366f1" stroke-width="3" stroke-linecap="round"/>
-            <polyline points="36,53 43,56 36,59" stroke="#06b6d4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-          </svg>
-        </span>
-        <b>Наружные трассы</b>
-      </div>
+    <div class="work-preview">
+      <article class="work-scenario-card">
+        <div class="work-scenario-media"><img src="{% static 'img/work-scenarios/rakovina.png' %}" alt="Кухонная раковина и канализационный выпуск" width="1254" height="1254" loading="lazy" decoding="async"></div>
+        <div class="work-scenario-caption"><h3>Кухонные выпуски</h3></div>
+      </article>
+      <article class="work-scenario-card">
+        <div class="work-scenario-media"><img src="{% static 'img/work-scenarios/house.png' %}" alt="Частный дом и машина для обслуживания канализации" width="1254" height="1254" loading="lazy" decoding="async"></div>
+        <div class="work-scenario-caption"><h3>Частные дома</h3></div>
+      </article>
+      <article class="work-scenario-card">
+        <div class="work-scenario-media"><img src="{% static 'img/work-scenarios/commerce.png' %}" alt="Прочистка канализации на коммерческой кухне" width="1254" height="1254" loading="lazy" decoding="async"></div>
+        <div class="work-scenario-caption"><h3>Коммерческие кухни</h3></div>
+      </article>
+      <article class="work-scenario-card">
+        <div class="work-scenario-media"><img src="{% static 'img/work-scenarios/road.png' %}" alt="Прочистка наружной канализационной трассы" width="1254" height="1254" loading="lazy" decoding="async"></div>
+        <div class="work-scenario-caption"><h3>Наружные трассы</h3></div>
+      </article>
     </div>
   </div>
 </section>
 
+<div class="home-lower-flow">
 {% if job_examples %}
 <section class="section gallery-section">
   <div class="container section-head"><h2>Примеры задач</h2><p>Типовые ситуации, с которыми выезжают мастера.</p></div>
@@ -255,6 +242,7 @@
   </div>
 </section>
 {% endif %}
+</div>
 
 {% if faqs %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for faq in faqs %}{"@type":"Question","name":"{{ faq.question|escapejs }}","acceptedAnswer":{"@type":"Answer","text":"{{ faq.answer|escapejs }}"}}{% if not forloop.last %},{% endif %}{% endfor %}]}</script>{% endif %}
 

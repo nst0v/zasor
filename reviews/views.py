@@ -1,9 +1,11 @@
+from html import escape
+
 from django.contrib import messages
 from django.shortcuts import redirect
 from django.views.generic import ListView
 
 from core.spam import is_rate_limited
-from core.telegram import send_telegram
+from core.notifications import send_notification
 from .forms import ReviewForm
 from .models import Review
 
@@ -30,10 +32,10 @@ class ReviewListView(ListView):
         if form.is_valid():
             review = form.save()
             stars = "⭐" * review.rating
-            send_telegram(
+            send_notification(
                 f"{stars} <b>Новый отзыв</b>\n"
-                f"👤 {review.name}  •  🌟 {review.rating}/5\n"
-                f"💬 {review.text}"
+                f"👤 {escape(review.name)}  •  🌟 {review.rating}/5\n"
+                f"💬 {escape(review.text)}"
             )
             messages.success(request, "Спасибо! Отзыв появится на сайте после проверки.")
         else:

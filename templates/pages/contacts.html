@@ -7,7 +7,7 @@
       <h2>{{ site_settings.company_name }}</h2>
       <p><b>Телефон:</b> <a href="{{ phone_href }}">{{ site_settings.phone }}</a></p>
       <p><b>График:</b> {{ site_settings.work_time }}</p>
-      <p><b>География:</b> {{ site_settings.address }}</p>
+      <p><b>Адрес:</b> {{ site_settings.address }}</p>
       {% if site_settings.second_phone %}<p><b>Второй телефон:</b> <a href="tel:{{ site_settings.second_phone }}">{{ site_settings.second_phone }}</a></p>{% endif %}
       {% if site_settings.email %}<p><b>Email:</b> <a href="mailto:{{ site_settings.email }}">{{ site_settings.email }}</a></p>{% endif %}
       {% if site_settings.whatsapp_link or site_settings.telegram_link %}

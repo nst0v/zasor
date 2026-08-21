@@ -89,5 +89,11 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 DEFAULT_FROM_EMAIL = env("DEFAULT_FROM_EMAIL", default="site@localhost")
 
+NOTIFICATION_CHANNEL = env("NOTIFICATION_CHANNEL", default="telegram")
+
 TELEGRAM_BOT_TOKEN = env("TELEGRAM_BOT_TOKEN", default="")
 TELEGRAM_CHAT_ID = env("TELEGRAM_CHAT_ID", default="")
+
+MAX_BOT_TOKEN = env("MAX_BOT_TOKEN", default="")
+MAX_CHAT_ID = env("MAX_CHAT_ID", default="")
+MAX_USER_ID = env("MAX_USER_ID", default="")

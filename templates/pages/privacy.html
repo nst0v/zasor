@@ -13,6 +13,7 @@
     <p>
       <strong>{{ site_settings.company_name }}</strong><br>
       Город: {{ site_settings.city }}<br>
+      Адрес: {{ site_settings.address }}<br>
       {% if site_settings.email %}E-mail: <a href="mailto:{{ site_settings.email }}">{{ site_settings.email }}</a><br>{% endif %}
       Телефон: <a href="tel:{{ site_settings.phone }}">{{ site_settings.phone }}</a>
     </p>
