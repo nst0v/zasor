@@ -4586,7 +4586,7 @@ button.btn {
 
 @media (max-width: 640px) {
   body {
-    padding-bottom: calc(70px + env(safe-area-inset-bottom));
+    padding-bottom: 0;
   }
 
   .hero {
@@ -4919,7 +4919,7 @@ button.btn {
   }
 
   .footer {
-    padding: 44px 0 34px;
+    padding: 44px 0 calc(104px + env(safe-area-inset-bottom));
   }
 
   .footer-grid {
