@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block extra_sheets %}
+<div class="site-sheet site-sheet--review" id="review-sheet" aria-hidden="true">
+  <div class="site-sheet__backdrop" data-review-sheet-close tabindex="-1"></div>
+  <div class="site-sheet__panel site-sheet__panel--review" role="dialog" aria-modal="true" aria-labelledby="review-sheet-title">
+    <button type="button" class="site-sheet__close" data-review-sheet-close aria-label="Закрыть окно">
+      <span aria-hidden="true"></span>
+    </button>
+    <div class="site-sheet__glow site-sheet__glow--violet" aria-hidden="true"></div>
+    <div class="site-sheet__head">
+      <p class="site-sheet__eyebrow site-sheet__eyebrow--violet">Модерация перед публикацией</p>
+      <h2 class="site-sheet__title" id="review-sheet-title">Ваш отзыв</h2>
+      <p class="site-sheet__subtitle">Честный рассказ о выезде и результате — после проверки появится в общем списке.</p>
+    </div>
+    <div class="site-sheet__body">
+      <form class="lead-form review-sheet-form" method="post" action="{% url 'reviews:list' %}">
+        {% csrf_token %}
+        {{ form.website }}
+        {{ form.form_time }}
+        <div class="field">{{ form.name }}</div>
+        <div class="field">{{ form.rating }}</div>
+        <div class="field">{{ form.text }}</div>
+        <div class="field field-consent">
+          <label class="consent-label">
+            <input type="checkbox" name="consent" id="id_consent_review" required>
+            <span>Согласен(на) на <a href="{% url 'pages:consent' %}" target="_blank" rel="noopener noreferrer">обработку персональных данных</a> согласно <a href="{% url 'pages:privacy' %}" target="_blank" rel="noopener noreferrer">политике конфиденциальности</a></span>
+          </label>
+          {% if form.consent.errors %}<p class="field-error">{{ form.consent.errors.0 }}</p>{% endif %}
+        </div>
+        <button class="btn btn-wide" type="submit">Отправить отзыв</button>
+        <p class="form-note">После проверки модератором отзыв появится на сайте.</p>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block content %}
+<section class="page-hero"><div class="container"><h1>Отзывы</h1><p>Публикуем отзывы после модерации, чтобы на странице оставались реальные обращения клиентов.</p></div></section>
+<section class="section">
+  <div class="container split">
+    <div class="review-list">
+      {% for review in reviews %}
+        <article class="card"><b>{{ review.name }}</b><span class="stars">★★★★★</span><p>{{ review.text }}</p></article>
+      {% empty %}<p>Отзывы скоро появятся.</p>{% endfor %}
+      {% if is_paginated %}<div class="pagination">{% if page_obj.has_previous %}<a href="?page={{ page_obj.previous_page_number }}">Назад</a>{% endif %}<span>{{ page_obj.number }} / {{ page_obj.paginator.num_pages }}</span>{% if page_obj.has_next %}<a href="?page={{ page_obj.next_page_number }}">Вперед</a>{% endif %}</div>{% endif %}
+    </div>
+    <aside class="side-card review-cta-card">
+      <h2>Оставить отзыв</h2>
+      <p>Расскажите, как прошёл выезд и результат — форма откроется в отдельном окне.</p>
+      <button type="button" class="btn btn-wide" data-open-review-sheet>Написать отзыв</button>
+      <p class="form-note">Средняя оценка и текст появятся на сайте после проверки.</p>
+    </aside>
+  </div>
+</section>
+{% endblock %}

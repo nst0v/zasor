@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="page-hero prices-hero">
+  <div class="container">
+    <div class="eyebrow">Прочистка канализации · Омск</div>
+    <h1>Цены на услуги</h1>
+    <p>Ориентиры по стоимости. Точную цену называем после уточнения задачи — до начала работ.</p>
+    <div class="prices-trust">
+      <span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Цена до выезда
+      </span>
+      <span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Без скрытых доплат
+      </span>
+      <span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Оплата после работ
+      </span>
+      <span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Без выходных
+      </span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container price-cards">
+    {% for item in prices %}
+    <article class="price-card">
+      <div class="price-card-top">
+        <span class="price-card-num">{{ forloop.counter }}</span>
+        <h2 class="price-card-title">{{ item.title }}</h2>
+      </div>
+      {% if item.description %}<p class="price-card-desc">{{ item.description }}</p>{% endif %}
+      <div class="price-card-footer">
+        <div>
+          {% if item.is_negotiable %}
+          <span class="price-val price-val--contract">Договорная</span>
+          <span class="price-unit">стоимость после осмотра</span>
+          {% else %}
+          <span class="price-val">от {{ item.price_from }} ₽</span>
+          <span class="price-unit">{{ item.unit }}</span>
+          {% endif %}
+        </div>
+        <button type="button" class="price-card-cta" data-open-sheet="lead" data-lead-type="general" data-sheet-title="Заявка: {{ item.title }}" data-sheet-subtitle="Уточним детали и назовём цену до выезда.">Заявка</button>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section band compact">
+  <div class="container section-head"><h2>Что влияет на стоимость</h2></div>
+  <div class="container price-factors">
+    <div class="price-factor">
+      <span class="price-factor-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 3h18v4H3zM3 10h12v4H3zM3 17h8v4H3z" fill="currentColor" opacity=".15"/><rect x="3" y="3" width="18" height="4" rx="1.5" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="10" width="12" height="4" rx="1.5" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="17" width="8" height="4" rx="1.5" stroke="currentColor" stroke-width="1.6"/></svg>
+      </span>
+      <b>Диаметр и длина</b>
+      <span>Чем больше диаметр и длина участка — тем объёмнее работа.</span>
+    </div>
+    <div class="price-factor">
+      <span class="price-factor-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v4l3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </span>
+      <b>Тип и сложность засора</b>
+      <span>Жировые отложения, корни, строительный мусор — разная трудоёмкость.</span>
+    </div>
+    <div class="price-factor">
+      <span class="price-factor-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 22V12h6v10" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      </span>
+      <b>Доступ к коммуникациям</b>
+      <span>Открытый лючок или нужен частичный демонтаж — разная сложность.</span>
+    </div>
+    <div class="price-factor">
+      <span class="price-factor-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.6"/><path d="M21 21l-4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </span>
+      <b>Нужна ли диагностика</b>
+      <span>Видеоинспекция перед прочисткой помогает точнее определить метод.</span>
+    </div>
+  </div>
+</section>
+
+<section class="cta cta-banner">
+  <div class="container cta-banner-inner">
+    <div class="cta-banner-copy">
+      <h2>Узнать стоимость под вашу задачу</h2>
+      <p>Опишите ситуацию в форме — уточним детали и назовём ориентир до выезда.</p>
+    </div>
+    <button type="button" class="btn cta-banner-btn" data-open-sheet="lead" data-lead-type="general" data-sheet-title="Расчёт стоимости" data-sheet-subtitle="Укажите тип объекта и задачу — ответим с ориентиром по цене.">Открыть форму</button>
+  </div>
+</section>
+
+{% endblock %}

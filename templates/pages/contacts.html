@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-hero"><div class="container"><h1>Контакты</h1><p>Звоните для срочного выезда или оставьте заявку на обратный звонок.</p></div></section>
+<section class="section">
+  <div class="container split">
+    <div class="contact-card">
+      <h2>{{ site_settings.company_name }}</h2>
+      <p><b>Телефон:</b> <a href="{{ phone_href }}">{{ site_settings.phone }}</a></p>
+      <p><b>График:</b> {{ site_settings.work_time }}</p>
+      <p><b>География:</b> {{ site_settings.address }}</p>
+      {% if site_settings.second_phone %}<p><b>Второй телефон:</b> <a href="tel:{{ site_settings.second_phone }}">{{ site_settings.second_phone }}</a></p>{% endif %}
+      {% if site_settings.email %}<p><b>Email:</b> <a href="mailto:{{ site_settings.email }}">{{ site_settings.email }}</a></p>{% endif %}
+      {% if site_settings.whatsapp_link or site_settings.telegram_link %}
+      <p><b>Мессенджеры:</b>
+        {% if site_settings.whatsapp_link %}<a href="{{ site_settings.whatsapp_link }}" target="_blank" rel="noopener">WhatsApp</a>{% endif %}
+        {% if site_settings.telegram_link %} &nbsp;<a href="{{ site_settings.telegram_link }}" target="_blank" rel="noopener">Telegram</a>{% endif %}
+      </p>
+      {% endif %}
+      {% if site_settings.avito_link %}<p><b>Авито:</b> <a href="{{ site_settings.avito_link }}" target="_blank" rel="noopener">Перейти на страницу</a></p>{% endif %}
+      <div class="hero-actions"><a class="btn" href="{{ phone_href }}">Позвонить</a><button type="button" class="btn btn-outline" data-open-sheet="lead" data-lead-type="callback" data-sheet-title="Обратный звонок" data-sheet-subtitle="Укажите телефон — перезвоним и уточним детали выезда.">Заказать звонок</button></div>
+    </div>
+    <div class="coverage-block">
+      <svg class="coverage-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 52" fill="none" aria-hidden="true">
+        <path d="M24 2C14.059 2 6 10.059 6 20c0 14.5 18 30 18 30s18-15.5 18-30C42 10.059 33.941 2 24 2z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="24" cy="20" r="7" stroke="currentColor" stroke-width="2.5"/>
+        <ellipse cx="24" cy="50" rx="7" ry="2" fill="currentColor" opacity="0.12"/>
+      </svg>
+      <span class="coverage-label">Зона выезда</span>
+      <p class="coverage-city">Весь Омск</p>
+      <p class="coverage-region">Пригород и Омская область</p>
+      <div class="coverage-tags">
+        <span class="coverage-tag">Кировский</span>
+        <span class="coverage-tag">Ленинский</span>
+        <span class="coverage-tag">Советский</span>
+        <span class="coverage-tag">Октябрьский</span>
+        <span class="coverage-tag">Центральный</span>
+        <span class="coverage-tag">Левый берег</span>
+        <span class="coverage-tag">Пригород</span>
+        <span class="coverage-tag">+ область</span>
+      </div>
+      <p class="coverage-note">Выезжаем без выходных — уточните удобное время при звонке</p>
+    </div>
+  </div>
+</section>
+<section class="cta cta-banner" id="contact-form"><div class="container cta-banner-inner"><div class="cta-banner-copy"><h2>Оставить заявку</h2><p>Напишите, где находится объект и что произошло — форма откроется здесь же.</p></div><button type="button" class="btn cta-banner-btn" data-open-sheet="lead" data-lead-type="general" data-sheet-title="Заявка с контактов" data-sheet-subtitle="Адрес, симптомы и удобное время звонка — этого достаточно для первого ответа.">Открыть форму</button></div></section>
+{% endblock %}

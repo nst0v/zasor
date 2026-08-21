@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-hero"><div class="container"><h1>Страница не найдена</h1><p>Возможно, адрес изменился. Перейдите на главную, оставьте заявку или позвоните — если нужна срочная помощь.</p><div class="hero-actions"><a class="btn" href="{% url 'home' %}">На главную</a><button type="button" class="btn btn-outline" data-open-sheet="lead" data-lead-type="general" data-sheet-title="Заявка" data-sheet-subtitle="Кратко опишите проблему — перезвоним с главной страницы сайта.">Оставить заявку</button><a class="btn btn-outline" href="{{ phone_href }}">Позвонить</a></div></div></section>
+{% endblock %}

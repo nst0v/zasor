@@ -1,0 +1,270 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Омск и область · аварийный выезд</div>
+      <h1>Прочистка канализации, устранение засоров и сантехнические работы в Омске</h1>
+      <p class="lead">Устраняем засоры, промываем трубы оборудованием, делаем видеоинспекцию и отогреваем канализацию. Быстро выезжаем, называем цену до начала работ, оставляем после себя порядок.</p>
+      <div class="hero-actions">
+        <button type="button" class="btn" data-open-sheet="lead" data-lead-type="general">Оставить заявку</button>
+        <a class="btn btn-outline" href="{{ phone_href }}">Позвонить</a>
+      </div>
+      <div class="hero-benefits">
+        <span>Выезд от 30 минут</span><span>Профоборудование</span><span>Без выходных</span><span>Аккуратная работа</span>
+      </div>
+    </div>
+    <div class="hero-stack">
+      <div class="service-scene" aria-label="Аварийная сантехническая служба">
+        <div class="scene-top">
+          <span class="badge-live">срочно</span>
+          <span class="scene-phone">{{ site_settings.phone }}</span>
+        </div>
+        <div class="van">
+          <span class="van-cab"></span>
+          <span class="van-box"></span>
+          <span class="van-light"></span>
+          <span class="wheel wheel-a"></span>
+          <span class="wheel wheel-b"></span>
+        </div>
+        <div class="pipe-line"><span></span><span></span><span></span></div>
+        <div class="tool-card tool-card-a"><b>Гидродинамика</b><small>давление до результата</small></div>
+        <div class="tool-card tool-card-b"><b>Видеоинспекция</b><small>видим причину засора</small></div>
+      </div>
+      <div class="hero-panel hero-panel-cta" id="request">
+        <h2>Вызвать мастера</h2>
+        <p>Опишите проблему — перезвоним, уточним детали и назовём стоимость до выезда.</p>
+        <button type="button" class="btn btn-wide" data-open-sheet="lead" data-lead-type="general">Оставить заявку</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container section-head"><h2>Основные услуги</h2><p>Подберем метод под тип труб, доступ и характер засора.</p></div>
+  <div class="container cards">
+    {% for service in services %}
+      <article class="card service-card">
+        {% if service.image %}
+        <img src="{{ service.image.url }}" alt="{{ service.title }}" class="service-card-img" loading="lazy">
+        {% else %}
+        <div class="photo-placeholder"></div>
+        {% endif %}
+        <h3>{{ service.title }}</h3>
+        <p>{{ service.short_description }}</p>
+        <div class="card-actions"><a href="{{ service.get_absolute_url }}">Подробнее</a><button type="button" class="card-actions-trigger" data-open-sheet="lead" data-lead-type="service" data-lead-service="{{ service.pk }}" data-sheet-title="Заявка: {{ service.title }}" data-sheet-subtitle="Кратко опишите объект и симптомы — подготовим нужное оборудование.">Оставить заявку</button></div>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section band">
+  <div class="container split">
+    <div class="why-us-intro">
+      <span class="why-us-label">Наш подход</span>
+      <h2>Почему нас выбирают</h2>
+      <blockquote class="why-us-quote">Мы работаем как техническая служба: уточняем симптомы, берём нужное оборудование, объясняем варианты и не навязываем лишнее.</blockquote>
+    </div>
+    <div class="benefit-grid">
+      <div class="benefit-card">
+        <span class="benefit-icon benefit-icon--speed">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="currentColor"/></svg>
+        </span>
+        <b>Скорость</b><span>Дежурные мастера по Омску.</span>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon benefit-icon--exp">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"/></svg>
+        </span>
+        <b>Опыт</b><span>Бытовые, частные и коммерческие объекты.</span>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon benefit-icon--tool">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.77 3.77z" fill="currentColor"/></svg>
+        </span>
+        <b>Оборудование</b><span>Тросовые машины, гидродинамика, камеры.</span>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon benefit-icon--price">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="currentColor"/></svg>
+        </span>
+        <b>Понятные цены</b><span>Стоимость обсуждаем до начала работ.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container section-head"><h2>Как мы работаем</h2></div>
+  <div class="container steps">
+    <div class="step"><span class="step-num"></span><span class="step-title">Заявка</span></div>
+    <div class="step"><span class="step-num"></span><span class="step-title">Звонок и уточнение</span></div>
+    <div class="step"><span class="step-num"></span><span class="step-title">Выезд</span></div>
+    <div class="step"><span class="step-num"></span><span class="step-title">Диагностика</span></div>
+    <div class="step"><span class="step-num"></span><span class="step-title">Работы</span></div>
+    <div class="step"><span class="step-num"></span><span class="step-title">Рекомендации</span></div>
+  </div>
+</section>
+
+<section class="section compact">
+  <div class="container split">
+    <div>
+      <h2>Когда нужна помощь</h2>
+      <ul class="check-list">
+        <li>Вода плохо уходит или возвращается обратно.</li>
+        <li>Появился запах из канализации.</li>
+        <li>Засорился стояк, выпуск или дворовая линия.</li>
+        <li>Труба замерзла после морозов.</li>
+        <li>Нужна диагностика перед ремонтом или покупкой дома.</li>
+      </ul>
+    </div>
+    <div class="work-preview visual-grid">
+      <div>
+        <span class="mini-scene scene-kitchen">
+          <svg viewBox="0 0 80 72" fill="none" aria-hidden="true">
+            <rect x="8" y="24" width="64" height="36" rx="9" fill="rgba(255,255,255,0.45)" stroke="#f59e0b" stroke-width="1.5"/>
+            <path d="M40 24 L40 13 Q40 9 35 9" stroke="#6366f1" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+            <circle cx="35" cy="9" r="4" fill="#6366f1"/>
+            <line x1="40" y1="24" x2="40" y2="34" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="2 2" stroke-linecap="round"/>
+            <ellipse cx="36" cy="38" rx="6" ry="3" fill="none" stroke="#06b6d4" stroke-width="1" opacity="0.5"/>
+            <circle cx="40" cy="50" r="5" fill="rgba(255,255,255,0.65)" stroke="#f59e0b" stroke-width="1.5"/>
+            <circle cx="40" cy="50" r="2" fill="#f59e0b"/>
+            <line x1="40" y1="55" x2="40" y2="68" stroke="#6366f1" stroke-width="3" stroke-linecap="round"/>
+            <path d="M40 68 Q40 72 45 72" stroke="#6366f1" stroke-width="3" stroke-linecap="round" fill="none"/>
+          </svg>
+        </span>
+        <b>Кухонные выпуски</b>
+      </div>
+      <div>
+        <span class="mini-scene scene-house">
+          <svg viewBox="0 0 80 72" fill="none" aria-hidden="true">
+            <rect x="14" y="36" width="52" height="32" rx="3" fill="rgba(255,255,255,0.45)" stroke="#6366f1" stroke-width="1.5"/>
+            <polygon points="40,8 72,36 8,36" fill="rgba(255,255,255,0.35)" stroke="#6366f1" stroke-width="1.5" stroke-linejoin="round"/>
+            <rect x="33" y="52" width="14" height="16" rx="2" fill="#6366f1" opacity="0.3"/>
+            <rect x="18" y="42" width="11" height="9" rx="2" fill="#06b6d4" opacity="0.45"/>
+            <line x1="23.5" y1="42" x2="23.5" y2="51" stroke="#6366f1" stroke-width="1" opacity="0.4"/>
+            <line x1="18" y1="46.5" x2="29" y2="46.5" stroke="#6366f1" stroke-width="1" opacity="0.4"/>
+            <rect x="51" y="42" width="11" height="9" rx="2" fill="#06b6d4" opacity="0.45"/>
+            <line x1="56.5" y1="42" x2="56.5" y2="51" stroke="#6366f1" stroke-width="1" opacity="0.4"/>
+            <line x1="51" y1="46.5" x2="62" y2="46.5" stroke="#6366f1" stroke-width="1" opacity="0.4"/>
+            <line x1="14" y1="58" x2="6" y2="58" stroke="#6366f1" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="6" y1="58" x2="6" y2="72" stroke="#6366f1" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <b>Частные дома</b>
+      </div>
+      <div>
+        <span class="mini-scene scene-cafe">
+          <svg viewBox="0 0 80 72" fill="none" aria-hidden="true">
+            <path d="M28 22 Q26 16 28 12 Q30 8 28 4" stroke="#ec4899" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.55"/>
+            <path d="M40 20 Q38 14 40 10 Q42 6 40 2" stroke="#ec4899" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.55"/>
+            <path d="M52 22 Q50 16 52 12 Q54 8 52 4" stroke="#ec4899" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.55"/>
+            <path d="M16 28 L16 56 Q16 62 22 62 L58 62 Q64 62 64 56 L64 28 Z" fill="rgba(255,255,255,0.45)" stroke="#ec4899" stroke-width="1.5" stroke-linejoin="round"/>
+            <rect x="12" y="24" width="56" height="6" rx="3" fill="rgba(255,255,255,0.55)" stroke="#ec4899" stroke-width="1.5"/>
+            <path d="M16 34 Q7 34 7 41 Q7 48 16 48" stroke="#ec4899" stroke-width="2" stroke-linecap="round" fill="none"/>
+            <path d="M64 34 Q73 34 73 41 Q73 48 64 48" stroke="#ec4899" stroke-width="2" stroke-linecap="round" fill="none"/>
+            <line x1="40" y1="62" x2="40" y2="70" stroke="#6366f1" stroke-width="3" stroke-linecap="round"/>
+            <rect x="30" y="70" width="20" height="3" rx="1.5" fill="#6366f1" opacity="0.45"/>
+          </svg>
+        </span>
+        <b>Коммерческие кухни</b>
+      </div>
+      <div>
+        <span class="mini-scene scene-outdoor">
+          <svg viewBox="0 0 80 72" fill="none" aria-hidden="true">
+            <path d="M0 34 Q12 28 20 32 Q30 26 40 30 Q50 26 60 32 Q68 28 80 34 L80 72 L0 72 Z" fill="rgba(167,243,208,0.4)"/>
+            <line x1="0" y1="34" x2="80" y2="34" stroke="#10b981" stroke-width="1.5"/>
+            <path d="M6 34 Q8 29 10 32 Q12 27 14 31 Q16 28 18 33" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+            <path d="M60 34 Q62 29 64 32 Q66 27 68 31 Q70 28 72 33" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+            <ellipse cx="40" cy="34" rx="8" ry="3" fill="#d1fae5" stroke="#10b981" stroke-width="1.5"/>
+            <line x1="35" y1="34" x2="45" y2="34" stroke="#10b981" stroke-width="1" opacity="0.5"/>
+            <line x1="40" y1="37" x2="40" y2="49" stroke="#6366f1" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="2" y1="56" x2="26" y2="56" stroke="#6366f1" stroke-width="3" stroke-linecap="round"/>
+            <rect x="26" y="49" width="28" height="14" rx="7" fill="rgba(255,255,255,0.6)" stroke="#6366f1" stroke-width="2"/>
+            <line x1="54" y1="56" x2="78" y2="56" stroke="#6366f1" stroke-width="3" stroke-linecap="round"/>
+            <polyline points="36,53 43,56 36,59" stroke="#06b6d4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+        </span>
+        <b>Наружные трассы</b>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% if job_examples %}
+<section class="section gallery-section">
+  <div class="container section-head"><h2>Примеры задач</h2><p>Типовые ситуации, с которыми выезжают мастера.</p></div>
+  <div class="container gallery-strip{% if examples_have_reels %} gallery-strip--reels{% endif %}">
+    {% for example in job_examples %}
+    <article>
+      {% if example.video_file %}
+      <div class="gallery-reel">
+        <video src="{{ example.video_file.url }}" loop muted playsinline preload="metadata"></video>
+        <button class="reel-play-btn" aria-label="Воспроизвести">
+          <span class="reel-play-circle">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,3 20,12 6,21"/></svg>
+          </span>
+        </button>
+      </div>
+      {% elif example.embed_url %}
+      <div class="gallery-video">
+        <iframe src="{{ example.embed_url }}" loading="lazy" allowfullscreen title="{{ example.title }}"></iframe>
+      </div>
+      {% elif example.image %}
+      <img src="{{ example.image.url }}" alt="{{ example.title }}" class="gallery-real-img" loading="lazy">
+      {% else %}
+      <span class="gallery-placeholder gallery-color-{{ forloop.counter }}"></span>
+      {% endif %}
+      <h3>{{ example.title }}</h3>
+      <p>{{ example.description }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section class="section band">
+  <div class="container section-head"><h2>Отзывы</h2><a href="{% url 'reviews:list' %}">Все отзывы</a></div>
+  <div class="container cards">
+    {% for review in reviews %}<article class="card"><b>{{ review.name }}</b><span class="stars">{% with review.rating as r %}{% if r >= 1 %}★{% endif %}{% if r >= 2 %}★{% endif %}{% if r >= 3 %}★{% endif %}{% if r >= 4 %}★{% endif %}{% if r >= 5 %}★{% endif %}{% endwith %}</span><p>{{ review.text }}</p></article>{% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container section-head"><h2>Вопросы и ответы</h2></div>
+  <div class="container faq">
+    {% for faq in faqs %}<details><summary>{{ faq.question }}</summary><p>{{ faq.answer }}</p></details>{% endfor %}
+  </div>
+</section>
+
+{% if prices %}
+<section class="section band">
+  <div class="container section-head"><h2>Примерные цены</h2><p>Окончательная стоимость — после диагностики. Всё обсуждаем до начала работ.</p><a href="{% url 'services:prices' %}">Полный прайс</a></div>
+  <div class="container price-list">
+    {% for price in prices %}
+    <div class="price-row">
+      <div>
+        <h2>{{ price.title }}</h2>
+        {% if price.description %}<p>{{ price.description }}</p>{% endif %}
+      </div>
+      <div style="text-align:right">
+        <strong>{% if price.is_negotiable %}Договорная{% else %}от {{ price.price_from }} ₽{% endif %}</strong>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if faqs %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for faq in faqs %}{"@type":"Question","name":"{{ faq.question|escapejs }}","acceptedAnswer":{"@type":"Answer","text":"{{ faq.answer|escapejs }}"}}{% if not forloop.last %},{% endif %}{% endfor %}]}</script>{% endif %}
+
+<section class="cta cta-banner" id="callback">
+  <div class="container cta-banner-inner">
+    <div class="cta-banner-copy">
+      <h2>Нужно решить проблему сегодня?</h2>
+      <p>Оставьте телефон в форме — подскажем ближайшее окно выезда и порядок цен.</p>
+    </div>
+    <button type="button" class="btn cta-banner-btn" data-open-sheet="lead" data-lead-type="general" data-sheet-title="Срочная заявка" data-sheet-subtitle="Напишите, что случилось, и удобный телефон для звонка.">Открыть форму</button>
+  </div>
+</section>
+{% endblock %}

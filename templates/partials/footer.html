@@ -1,0 +1,29 @@
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>{{ site_settings.company_name }}</h3>
+      <p>Прочистка канализации, сантехнические работы, диагностика и отогрев труб в Омске.</p>
+    </div>
+    <div>
+      <h4>Услуги</h4>
+      {% for service in nav_services %}<a href="{{ service.get_absolute_url }}">{{ service.title }}</a>{% endfor %}
+    </div>
+    <div>
+      <h4>Контакты</h4>
+      <a href="{{ phone_href }}">{{ site_settings.phone }}</a>
+      {% if site_settings.second_phone %}<a href="tel:{{ site_settings.second_phone }}">{{ site_settings.second_phone }}</a>{% endif %}
+      <span>{{ site_settings.work_time }}</span>
+      <span>{{ site_settings.address }}</span>
+      {% if site_settings.email %}<a href="mailto:{{ site_settings.email }}">{{ site_settings.email }}</a>{% endif %}
+      {% if site_settings.whatsapp_link %}<a href="{{ site_settings.whatsapp_link }}" target="_blank" rel="noopener">WhatsApp</a>{% endif %}
+      {% if site_settings.telegram_link %}<a href="{{ site_settings.telegram_link }}" target="_blank" rel="noopener">Telegram</a>{% endif %}
+      {% if site_settings.avito_link %}<a href="{{ site_settings.avito_link }}" target="_blank" rel="noopener">Авито</a>{% endif %}
+      <button type="button" class="footer-lead-btn" data-open-sheet="lead" data-lead-type="general" data-sheet-title="Заявка с сайта" data-sheet-subtitle="Укажите телефон и задачу — перезвоним в ближайшее время.">Оставить заявку онлайн</button>
+    </div>
+    <div>
+      <h4>Документы</h4>
+      <a href="{% url 'pages:privacy' %}">Политика конфиденциальности</a>
+      <a href="{% url 'pages:consent' %}">Согласие на обработку данных</a>
+    </div>
+  </div>
+</footer>

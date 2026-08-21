@@ -1,0 +1,57 @@
+{% load static %}
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if seo_title %}{{ seo_title }}{% else %}{{ site_settings.seo_default_title }}{% endif %}</title>
+  <meta name="description" content="{% if seo_description %}{{ seo_description }}{% else %}{{ site_settings.seo_default_description }}{% endif %}">
+  <link rel="canonical" href="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+  <meta property="og:title" content="{% if seo_title %}{{ seo_title }}{% else %}{{ site_settings.seo_default_title }}{% endif %}">
+  <meta property="og:description" content="{% if seo_description %}{{ seo_description }}{% else %}{{ site_settings.seo_default_description }}{% endif %}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ request.build_absolute_uri }}">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="{{ site_settings.company_name }}">
+  <link rel="icon" type="image/x-icon" href="{% static 'img/favicon.ico' %}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{% static 'img/favicon-32x32.png' %}">
+  <link rel="icon" type="image/png" sizes="16x16" href="{% static 'img/favicon-16x16.png' %}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{% static 'img/favicon-180x180.png' %}">
+  <link rel="stylesheet" href="{% static 'fonts/plus-jakarta-sans.css' %}">
+  <link rel="stylesheet" href="{% static 'css/site.css' %}">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":["Plumber","LocalBusiness"],"name":"{{ site_settings.company_name|escapejs }}","telephone":"{{ site_settings.phone|escapejs }}","address":{"@type":"PostalAddress","addressLocality":"{{ site_settings.city|escapejs }}","addressRegion":"Омская область","addressCountry":"RU","streetAddress":"{{ site_settings.address|escapejs }}"},"geo":{"@type":"GeoCoordinates","latitude":54.9885,"longitude":73.3242},"areaServed":"{{ site_settings.city|escapejs }}","openingHours":"{{ site_settings.opening_hours_schema|escapejs }}","url":"{{ request.scheme }}://{{ request.get_host }}","priceRange":"₽-₽₽"{% if site_settings.avito_link %},"sameAs":["{{ site_settings.avito_link|escapejs }}"]{% endif %}}</script>
+</head>
+<body>
+  {% include "partials/header.html" %}
+  {% if messages %}
+    <div class="messages container">
+      {% for message in messages %}<div class="message {{ message.tags }}">{{ message }}</div>{% endfor %}
+    </div>
+  {% endif %}
+  <main>{% block content %}{% endblock %}</main>
+  {% include "partials/footer.html" %}
+  <div class="site-sheet" id="lead-sheet" aria-hidden="true">
+    <div class="site-sheet__backdrop" data-sheet-close tabindex="-1"></div>
+    <div class="site-sheet__panel site-sheet__panel--lead" role="dialog" aria-modal="true" aria-labelledby="lead-sheet-title">
+      <button type="button" class="site-sheet__close" data-sheet-close aria-label="Закрыть окно">
+        <span aria-hidden="true"></span>
+      </button>
+      <div class="site-sheet__glow" aria-hidden="true"></div>
+      <div class="site-sheet__head">
+        <p class="site-sheet__eyebrow">АкваГидроСервис · Омск</p>
+        <h2 class="site-sheet__title" id="lead-sheet-title" data-lead-sheet-title>Заявка на выезд мастера</h2>
+        <p class="site-sheet__subtitle" data-lead-sheet-subtitle>Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости.</p>
+      </div>
+      <div class="site-sheet__body">
+        {% include "partials/lead_form.html" with lead_form=global_lead_form %}
+      </div>
+    </div>
+  </div>
+  {% block extra_sheets %}{% endblock %}
+  <a class="mobile-call" href="{{ phone_href }}" data-phone-alt="{{ site_settings.phone }}">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.4 15.4 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V19a1 1 0 0 1-1 1A17 17 0 0 1 3 3a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1L6.6 10.8Z" fill="currentColor"/></svg>
+    <span>Позвонить</span>
+  </a>
+  <script src="{% static 'js/site.js' %}" defer></script>
+</body>
+</html>

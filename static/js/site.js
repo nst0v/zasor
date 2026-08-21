@@ -1,0 +1,222 @@
+const toggle = document.querySelector("[data-menu-toggle]");
+const menu = document.querySelector("[data-menu]");
+if (toggle && menu) {
+  toggle.addEventListener("click", () => {
+    const opened = menu.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", opened);
+  });
+  document.addEventListener("click", (e) => {
+    if (!menu.contains(e.target) && !toggle.contains(e.target)) {
+      menu.classList.remove("is-open");
+    }
+  });
+  menu.querySelectorAll("a").forEach((a) => {
+    a.addEventListener("click", () => menu.classList.remove("is-open"));
+  });
+}
+
+document.querySelectorAll("[data-phone-mask]").forEach((input) => {
+  input.addEventListener("input", () => {
+    let value = input.value.replace(/\D/g, "").slice(0, 11);
+    if (value.startsWith("8")) value = "7" + value.slice(1);
+    if (!value.startsWith("7")) value = "7" + value;
+    const p = value.padEnd(11, "_");
+    input.value = `+7 (${p.slice(1, 4)}) ${p.slice(4, 7)}-${p.slice(7, 9)}-${p.slice(9, 11)}`;
+  });
+});
+
+function trapFocus(container, e) {
+  if (e.key !== "Tab" || !container) return;
+  const focusable = container.querySelectorAll(
+    'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])',
+  );
+  const list = [...focusable].filter((el) => !el.hasAttribute("disabled") && el.offsetParent !== null);
+  if (!list.length) return;
+  const first = list[0];
+  const last = list[list.length - 1];
+  if (e.shiftKey) {
+    if (document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    }
+  } else if (document.activeElement === last) {
+    e.preventDefault();
+    first.focus();
+  }
+}
+
+function initLeadSheet() {
+  const sheet = document.getElementById("lead-sheet");
+  const form = document.getElementById("site-lead-form");
+  if (!sheet || !form) return;
+
+  const titleEl = sheet.querySelector("[data-lead-sheet-title]");
+  const subtitleEl = sheet.querySelector("[data-lead-sheet-subtitle]");
+  const defaultTitle = titleEl?.textContent?.trim() || "";
+  const defaultSubtitle = subtitleEl?.textContent?.trim() || "";
+  let lastTrigger = null;
+
+  const panel = sheet.querySelector(".site-sheet__panel");
+
+  const applyCopy = (trigger) => {
+    const t = trigger?.getAttribute("data-sheet-title");
+    const s = trigger?.getAttribute("data-sheet-subtitle");
+    if (titleEl) titleEl.textContent = t != null && t !== "" ? t : defaultTitle;
+    if (subtitleEl) subtitleEl.textContent = s != null && s !== "" ? s : defaultSubtitle;
+  };
+
+  const applyFields = (trigger) => {
+    const lt = form.querySelector('[name="lead_type"]');
+    if (lt) lt.value = (trigger && trigger.getAttribute("data-lead-type")) || "general";
+    const svc = form.querySelector('[name="service"]');
+    if (!svc) return;
+    const sid = trigger?.getAttribute("data-lead-service");
+    if (sid != null && sid !== "") svc.value = sid;
+    else svc.selectedIndex = 0;
+  };
+
+  const open = (trigger) => {
+    lastTrigger = trigger || null;
+    applyCopy(trigger);
+    applyFields(trigger);
+    sheet.classList.add("is-open");
+    sheet.setAttribute("aria-hidden", "false");
+    document.body.classList.add("is-sheet-open");
+    const focusable = form.querySelector(
+      'input[name="name"], input[type="text"], input:not([type="hidden"])',
+    );
+    window.setTimeout(() => (focusable || form).focus(), 40);
+  };
+
+  const close = () => {
+    sheet.classList.remove("is-open");
+    sheet.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("is-sheet-open");
+    if (lastTrigger && typeof lastTrigger.focus === "function") {
+      window.setTimeout(() => lastTrigger.focus(), 0);
+    }
+  };
+
+  document.querySelectorAll('[data-open-sheet="lead"]').forEach((el) => {
+    el.addEventListener("click", (e) => {
+      e.preventDefault();
+      open(el);
+    });
+  });
+
+  sheet.querySelectorAll("[data-sheet-close]").forEach((el) => {
+    el.addEventListener("click", (e) => {
+      e.preventDefault();
+      close();
+    });
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && sheet.classList.contains("is-open")) {
+      e.preventDefault();
+      close();
+    }
+    if (e.key === "Tab" && sheet.classList.contains("is-open")) trapFocus(panel, e);
+  });
+}
+
+function initReviewSheet() {
+  const sheet = document.getElementById("review-sheet");
+  if (!sheet) return;
+
+  const panel = sheet.querySelector(".site-sheet__panel");
+
+  const open = () => {
+    sheet.classList.add("is-open");
+    sheet.setAttribute("aria-hidden", "false");
+    document.body.classList.add("is-sheet-open");
+    const first = sheet.querySelector('input[name="name"], input:not([type="hidden"])');
+    window.setTimeout(() => first?.focus(), 40);
+  };
+
+  const close = () => {
+    sheet.classList.remove("is-open");
+    sheet.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("is-sheet-open");
+  };
+
+  document.querySelectorAll("[data-open-review-sheet]").forEach((el) => {
+    el.addEventListener("click", (e) => {
+      e.preventDefault();
+      open();
+    });
+  });
+
+  sheet.querySelectorAll("[data-review-sheet-close]").forEach((el) => {
+    el.addEventListener("click", (e) => {
+      e.preventDefault();
+      close();
+    });
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && sheet.classList.contains("is-open")) {
+      e.preventDefault();
+      close();
+    }
+    if (e.key === "Tab" && sheet.classList.contains("is-open")) trapFocus(panel, e);
+  });
+}
+
+function initPhoneAltBtn() {
+  document.querySelectorAll("[data-phone-alt]").forEach((el) => {
+    const phone = el.getAttribute("data-phone-alt");
+    if (!phone) return;
+    const target = el.querySelector("span") || el;
+    const original = target.textContent.trim();
+
+    const swap = (text) => {
+      target.style.opacity = "0";
+      setTimeout(() => {
+        target.textContent = text;
+        target.style.opacity = "1";
+      }, 320);
+    };
+
+    const cycle = () => {
+      setTimeout(() => {
+        swap(phone);
+        setTimeout(() => {
+          swap(original);
+          cycle();
+        }, 3000);
+      }, 5000);
+    };
+    cycle();
+  });
+}
+
+initLeadSheet();
+initReviewSheet();
+initPhoneAltBtn();
+
+document.querySelectorAll(".gallery-reel").forEach((reel) => {
+  const video = reel.querySelector("video");
+  const btn = reel.querySelector(".reel-play-btn");
+  if (!video || !btn) return;
+
+  const setPlaying = (playing) => btn.classList.toggle("is-playing", playing);
+
+  btn.addEventListener("click", () => {
+    video.play().catch(() => {});
+    setPlaying(true);
+  });
+
+  video.addEventListener("click", () => {
+    if (video.paused) {
+      video.play();
+      setPlaying(true);
+    } else {
+      video.pause();
+      setPlaying(false);
+    }
+  });
+
+  video.addEventListener("pause", () => setPlaying(false));
+  video.addEventListener("ended", () => setPlaying(false));
+});

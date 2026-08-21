@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-hero"><div class="container"><h1>О компании</h1><p>Мы помогаем жителям и бизнесу Омска быстро решать проблемы с канализацией и сантехникой.</p></div></section>
+<section class="section">
+  <div class="container split">
+    <div>
+      <h2>Работаем как аварийная техническая служба</h2>
+      <p>В команде мастера, которые ежедневно сталкиваются с бытовыми засорами, промерзшими выпусками, сложными стояками, кухонными линиями кафе и наружными трассами частных домов. Мы не обещаем чудес по телефону, но быстро уточняем вводные и приезжаем с подходящим инструментом.</p>
+      <p>После прочистки проверяем уход воды, объясняем причину проблемы и даем рекомендации, чтобы засор не вернулся через неделю.</p>
+    </div>
+    <div class="benefit-grid">
+      <div class="benefit-card">
+        <span class="benefit-icon benefit-icon--speed">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="currentColor"/></svg>
+        </span>
+        <b>Выезд</b><span>Срочные заявки без выходных, ночью — по договорённости.</span>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon benefit-icon--geo">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>
+        </span>
+        <b>Омск</b><span>Выезжаем по городу и ближайшей области.</span>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon benefit-icon--tool">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.77 3.77z" fill="currentColor"/></svg>
+        </span>
+        <b>Техника</b><span>Используем механические машины, гидродинамику и камеры.</span>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon benefit-icon--price">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="currentColor"/></svg>
+        </span>
+        <b>Честность</b><span>Согласуем стоимость до начала работ.</span>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="cta cta-banner"><div class="container cta-banner-inner"><div class="cta-banner-copy"><h2>Нужен мастер?</h2><p>Оставьте заявку — дежурный специалист свяжется с вами.</p></div><button type="button" class="btn cta-banner-btn" data-open-sheet="lead" data-lead-type="general">Открыть форму</button></div></section>
+{% endblock %}

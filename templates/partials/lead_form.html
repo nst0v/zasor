@@ -1,0 +1,20 @@
+<form id="site-lead-form" class="lead-form" action="{% url 'lead_create' %}" method="post" >
+  {% csrf_token %}
+  <input type="hidden" name="next" value="{{ request.get_full_path }}">
+  {{ lead_form.website }}
+  {{ lead_form.form_time }}
+  {{ lead_form.source_page }}
+  {{ lead_form.lead_type }}
+  {% if lead_form.service %}<div class="field service-field"><label class="sr-only" for="{{ lead_form.service.id_for_label }}">Услуга</label>{{ lead_form.service }}</div>{% endif %}
+  <div class="field"><label class="sr-only" for="{{ lead_form.name.id_for_label }}">Ваше имя</label>{{ lead_form.name }}</div>
+  <div class="field"><label class="sr-only" for="{{ lead_form.phone.id_for_label }}">Телефон</label>{{ lead_form.phone }}</div>
+  <div class="field"><label class="sr-only" for="{{ lead_form.problem_description.id_for_label }}">Описание задачи</label>{{ lead_form.problem_description }}</div>
+  <div class="field field-consent">
+    <label class="consent-label">
+      <input type="checkbox" name="consent" id="id_consent_lead" required>
+      <span>Согласен(на) на <a href="{% url 'pages:consent' %}" target="_blank" rel="noopener noreferrer">обработку персональных данных</a> согласно <a href="{% url 'pages:privacy' %}" target="_blank" rel="noopener noreferrer">политике конфиденциальности</a></span>
+    </label>
+    {% if lead_form.consent.errors %}<p class="field-error">{{ lead_form.consent.errors.0 }}</p>{% endif %}
+  </div>
+  <button class="btn btn-wide" type="submit">Отправить заявку</button>
+</form>

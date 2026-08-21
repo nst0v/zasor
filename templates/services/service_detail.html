@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-hero service-hero">
+  <div class="container service-hero-grid">
+    <div>
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="{% url 'home' %}">Главная</a> / <a href="{% url 'services:list' %}">Услуги</a> / <span>{{ service.title }}</span>
+      </nav>
+      <h1>{{ service.hero_title }}</h1>
+      <p>{{ service.hero_subtitle }}</p>
+      <div class="hero-actions"><button type="button" class="btn" data-open-sheet="lead" data-lead-type="service" data-lead-service="{{ service.pk }}" data-sheet-title="Заявка: {{ service.title }}" data-sheet-subtitle="Опишите ситуацию — приедем с нужным оборудованием и согласуем цену до старта работ.">Оставить заявку</button><a class="btn btn-outline" href="{{ phone_href }}">Позвонить</a></div>
+    </div>
+    <div class="service-scene service-scene-small">
+      <div class="scene-top"><span class="badge-live">срочно</span><span class="scene-phone">Омск</span></div>
+      <div class="pipe-line"><span></span><span></span><span></span></div>
+      <div class="tool-card tool-card-a"><b>{{ service.title }}</b><small>выезд и диагностика</small></div>
+      <div class="van compact-van"><span class="van-cab"></span><span class="van-box"></span><span class="wheel wheel-a"></span><span class="wheel wheel-b"></span></div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container split">
+    <div>
+      {% if service.image %}
+      <img src="{{ service.image.url }}" alt="{{ service.title }}" class="service-detail-img" loading="lazy">
+      {% else %}
+      <div class="photo-placeholder photo-placeholder--large"></div>
+      {% endif %}
+      <h2>Что входит в работу</h2>
+      <p>{{ service.full_description|linebreaksbr }}</p>
+      <h2>Когда это нужно</h2>
+      <ul class="check-list">
+        {% for feature in service.features.all %}<li>{{ feature.text }}</li>{% empty %}<li>Когда проблема требует аккуратной диагностики и профессионального оборудования.</li>{% endfor %}
+      </ul>
+    </div>
+    <aside class="side-card side-card-cta" id="service-form">
+      <h2>Оставить заявку</h2>
+      <p class="side-card-lede">Опишите задачу — перезвоним, уточним детали и назовём стоимость до выезда.</p>
+      <button type="button" class="btn btn-wide" data-open-sheet="lead" data-lead-type="service" data-lead-service="{{ service.pk }}" data-sheet-title="Заявка: {{ service.title }}" data-sheet-subtitle="Напишите адрес или район, что не работает и когда удобно принять звонок.">Оставить заявку</button>
+      <a class="side-card-phone" href="{{ phone_href }}">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.4 15.4 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V19a1 1 0 0 1-1 1A17 17 0 0 1 3 3a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1L6.6 10.8Z" fill="currentColor"/></svg>
+        <span>{{ site_settings.phone }}</span>
+      </a>
+    </aside>
+  </div>
+</section>
+<section class="section band">
+  <div class="container section-head"><h2>Как проходит работа</h2></div>
+  <div class="container steps">
+    <div class="step"><span class="step-num"></span><span class="step-title">Осмотр</span></div>
+    <div class="step"><span class="step-num"></span><span class="step-title">Выбор метода</span></div>
+    <div class="step"><span class="step-num"></span><span class="step-title">Согласование цены</span></div>
+    <div class="step"><span class="step-num"></span><span class="step-title">Выполнение</span></div>
+    <div class="step"><span class="step-num"></span><span class="step-title">Проверка результата</span></div>
+  </div>
+</section>
+<section class="section">
+  <div class="container section-head"><h2>FAQ по услуге</h2></div>
+  <div class="container faq">
+    {% for faq in service.faqs.all %}{% if faq.is_published %}<details><summary>{{ faq.question }}</summary><p>{{ faq.answer }}</p></details>{% endif %}{% endfor %}
+  </div>
+</section>
+<section class="section compact">
+  <div class="container section-head"><h2>Связанные услуги</h2></div>
+  <div class="container rel-cards">
+    {% for item in related_services %}
+    <article class="rel-card">
+      <div class="rel-card-body">
+        <h3 class="rel-card-title">{{ item.title }}</h3>
+        <p class="rel-card-text">{{ item.short_description }}</p>
+      </div>
+      <div class="rel-card-footer">
+        <a class="rel-card-link" href="{{ item.get_absolute_url }}">
+          Подробнее
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button type="button" class="rel-card-cta" data-open-sheet="lead" data-lead-type="service" data-lead-service="{{ item.pk }}" data-sheet-title="Заявка: {{ item.title }}" data-sheet-subtitle="Кратко опишите задачу — подберём метод прочистки.">Заявка</button>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"{{ request.scheme }}://{{ request.get_host }}{% url 'home' %}"},{"@type":"ListItem","position":2,"name":"Услуги","item":"{{ request.scheme }}://{{ request.get_host }}{% url 'services:list' %}"},{"@type":"ListItem","position":3,"name":"{{ service.title|escapejs }}","item":"{{ request.scheme }}://{{ request.get_host }}{{ service.get_absolute_url }}"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"{{ service.title|escapejs }}","description":"{{ service.seo_description|default:service.short_description|escapejs }}","areaServed":"Омск","provider":{"@type":"Plumber","name":"{{ site_settings.company_name|escapejs }}","telephone":"{{ site_settings.phone|escapejs }}"}{% if review_avg and review_count %},"aggregateRating":{"@type":"AggregateRating","ratingValue":"{{ review_avg }}","reviewCount":"{{ review_count }}","bestRating":"5","worstRating":"1"}{% endif %}}</script>
+{% if service_faqs %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for faq in service_faqs %}{"@type":"Question","name":"{{ faq.question|escapejs }}","acceptedAnswer":{"@type":"Answer","text":"{{ faq.answer|escapejs }}"}}{% if not forloop.last %},{% endif %}{% endfor %}]}</script>{% endif %}
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-hero"><div class="container"><h1>Услуги</h1><p>Прочищаем, диагностируем, ремонтируем и возвращаем канализации нормальную работу.</p></div></section>
+<section class="section"><div class="container cards">
+  {% for service in services %}
+    <article class="card service-card"><h2>{{ service.title }}</h2><p>{{ service.short_description }}</p><div class="card-actions"><a class="btn btn-small btn-ghost" href="{{ service.get_absolute_url }}">Подробнее</a><button type="button" class="btn btn-small" data-open-sheet="lead" data-lead-type="service" data-lead-service="{{ service.pk }}" data-sheet-title="Заявка: {{ service.title }}" data-sheet-subtitle="Опишите симптомы — мастер свяжется и подскажет следующий шаг.">Заявка</button></div></article>
+  {% endfor %}
+</div></section>
+<section class="cta cta-banner"><div class="container cta-banner-inner"><div class="cta-banner-copy"><h2>Не знаете, какая услуга нужна?</h2><p>Опишите симптомы в форме — мастер подскажет оптимальный способ.</p></div><button type="button" class="btn cta-banner-btn" data-open-sheet="lead" data-lead-type="general" data-sheet-title="Подбор услуги" data-sheet-subtitle="Расскажите, что происходит с водой или запахом — предложим вариант решения.">Открыть форму</button></div></section>
+{% endblock %}
