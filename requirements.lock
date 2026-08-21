@@ -1,0 +1,10 @@
+asgiref==3.11.1
+Django==5.2.14
+django-environ==0.13.0
+gunicorn==26.0.0
+packaging==26.2
+pillow==12.2.0
+psycopg==3.3.4
+psycopg-binary==3.3.4
+sqlparse==0.5.5
+typing_extensions==4.15.0
