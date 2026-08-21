@@ -12,8 +12,16 @@ class LeadForm(HoneypotFormMixin, forms.ModelForm):
         model = Lead
         fields = ("lead_type", "name", "phone", "problem_description", "service", "source_page")
         widgets = {
-            "name": forms.TextInput(attrs={"placeholder": "Ваше имя"}),
-            "phone": forms.TextInput(attrs={"placeholder": "+7 (___) ___-__-__", "data-phone-mask": "1"}),
+            "name": forms.TextInput(attrs={"placeholder": "Ваше имя", "autocomplete": "name"}),
+            "phone": forms.TextInput(
+                attrs={
+                    "placeholder": "+7 (___) ___-__-__",
+                    "data-phone-mask": "1",
+                    "type": "tel",
+                    "inputmode": "tel",
+                    "autocomplete": "tel",
+                }
+            ),
             "problem_description": forms.Textarea(attrs={"placeholder": "Что случилось?", "rows": 3}),
             "service": forms.Select(),
         }

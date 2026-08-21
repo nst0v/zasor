@@ -25,6 +25,7 @@ const menu = document.querySelector("[data-menu]");
 if (toggle && menu) {
   const closeMenu = (returnFocus = false) => {
     menu.classList.remove("is-open");
+    document.body.classList.remove("is-menu-open");
     toggle.setAttribute("aria-expanded", "false");
     toggle.setAttribute("aria-label", "Открыть меню");
     if (returnFocus) toggle.focus();
@@ -32,6 +33,7 @@ if (toggle && menu) {
 
   toggle.addEventListener("click", () => {
     const opened = menu.classList.toggle("is-open");
+    document.body.classList.toggle("is-menu-open", opened);
     toggle.setAttribute("aria-expanded", opened);
     toggle.setAttribute("aria-label", opened ? "Закрыть меню" : "Открыть меню");
     if (opened) {
@@ -58,6 +60,37 @@ if (toggle && menu) {
   window.matchMedia("(min-width: 1121px)").addEventListener("change", (event) => {
     if (event.matches) closeMenu();
   });
+}
+
+const mobileCall = document.querySelector(".mobile-call");
+if (mobileCall) {
+  const mobileViewport = window.matchMedia("(max-width: 640px)");
+  const heroActions = document.querySelector(".hero-actions");
+  let mobileCallTicking = false;
+
+  const updateMobileCall = () => {
+    if (!mobileViewport.matches) {
+      mobileCall.classList.remove("is-visible");
+    } else if (heroActions) {
+      const rect = heroActions.getBoundingClientRect();
+      const actionsAreVisible = rect.bottom > 0 && rect.top < window.innerHeight;
+      mobileCall.classList.toggle("is-visible", !actionsAreVisible);
+    } else {
+      mobileCall.classList.toggle("is-visible", window.scrollY > 160);
+    }
+    mobileCallTicking = false;
+  };
+
+  const scheduleMobileCallUpdate = () => {
+    if (mobileCallTicking) return;
+    mobileCallTicking = true;
+    requestAnimationFrame(updateMobileCall);
+  };
+
+  window.addEventListener("scroll", scheduleMobileCallUpdate, { passive: true });
+  window.addEventListener("resize", scheduleMobileCallUpdate, { passive: true });
+  mobileViewport.addEventListener("change", updateMobileCall);
+  updateMobileCall();
 }
 
 document.querySelectorAll("[data-phone-mask]").forEach((input) => {

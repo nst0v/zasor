@@ -1,6 +1,6 @@
 /* ——— Design tokens ——— */
 :root {
-  --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font: "Segoe UI Variable Text", "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
   --bg: #f5f3ff;
   --bg-elevated: #ffffff;
   --text: #0f172a;
@@ -377,6 +377,7 @@ img {
 
 .burger {
   display: none;
+  flex: 0 0 48px;
   margin-left: auto;
   background: var(--bg-elevated);
   border: 1px solid var(--line-strong);
@@ -634,6 +635,10 @@ img {
   align-items: stretch;
 }
 
+.hero-grid > * {
+  min-width: 0;
+}
+
 .hero-copy {
   display: flex;
   min-width: 0;
@@ -795,7 +800,7 @@ img {
   inset: 0;
   width: 100%;
   height: 100%;
-  background-image: url("../img/hero-service-van.png");
+  background-image: url("../img/hero-service-van.webp");
   background-position: center 52%;
   background-repeat: no-repeat;
   background-size: cover;
@@ -904,8 +909,20 @@ img {
 
 @media (max-width: 640px) {
   .hero-van-card {
-    min-height: 340px;
+    width: 100%;
+    height: clamp(240px, 72vw, 290px);
+    min-height: 0;
+    aspect-ratio: auto;
     border-radius: 20px;
+  }
+
+  .hero-van-card__image {
+    background-position: center 52%;
+    transform: scale(1.035);
+  }
+
+  .hero-van-card:hover .hero-van-card__image {
+    transform: scale(1.045);
   }
 
   .hero-van-card__top {
@@ -918,16 +935,23 @@ img {
     right: 12px;
     bottom: 12px;
     left: 12px;
-    padding: 9px 6px;
+    min-height: 52px;
+    padding: 7px 4px;
   }
 
   .hero-van-features span {
-    gap: 5px;
-    padding: 2px 6px;
+    flex-direction: column;
+    gap: 3px;
+    padding: 2px 4px;
+    text-align: center;
   }
 
   .hero-van-features b {
+    overflow: visible;
     font-size: 9px;
+    line-height: 1.15;
+    text-overflow: clip;
+    white-space: normal;
   }
 }
 
@@ -2237,8 +2261,8 @@ img {
 .workflow-steps {
   position: relative;
   display: grid;
-  min-width: 900px;
-  grid-template-columns: repeat(6, minmax(132px, 1fr));
+  min-width: 720px;
+  grid-template-columns: repeat(6, minmax(112px, 1fr));
   gap: 0;
   padding: 14px 0 8px;
 }
@@ -2349,7 +2373,7 @@ img {
   font-weight: 750;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
   .section.workflow-section {
     padding: 48px 0 36px;
   }
@@ -3387,7 +3411,7 @@ img {
   }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 840px) {
   .header-actions {
     display: none;
   }
@@ -4509,5 +4533,596 @@ button.btn {
 
   .price-factor {
     padding: 18px 16px;
+  }
+}
+
+/* ——— Mobile layout hardening ——— */
+@media (max-width: 840px) {
+  body.is-menu-open {
+    overflow: hidden;
+  }
+
+  .nav {
+    max-height: calc(100dvh - 88px);
+    overscroll-behavior: contain;
+    background: #ffffff;
+  }
+
+  .header-actions {
+    display: none;
+  }
+
+  .burger {
+    margin-left: auto;
+  }
+
+  .nav-mobile-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    margin-top: 7px;
+    padding: 13px 8px 4px;
+    border-top: 1px solid rgba(15, 23, 42, 0.08);
+  }
+
+  .nav-mobile-avito,
+  .nav-mobile-phone {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .workflow-scroll {
+    overflow: visible;
+  }
+
+  .footer-grid {
+    gap: 28px 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  body {
+    padding-bottom: calc(70px + env(safe-area-inset-bottom));
+  }
+
+  .hero {
+    padding: 38px 0 34px;
+  }
+
+  .hero::before {
+    animation: none;
+    will-change: auto;
+  }
+
+  .hero-grid {
+    row-gap: 20px;
+  }
+
+  .hero-grid > *,
+  .hero-copy,
+  .hero-stack,
+  .hero-benefits {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .eyebrow {
+    margin-bottom: 12px;
+    font-size: 11px;
+    letter-spacing: 0.11em;
+  }
+
+  .hero h1,
+  .page-hero h1 {
+    overflow-wrap: break-word;
+  }
+
+  .hero h1 {
+    margin-bottom: 16px;
+    font-size: clamp(1.65rem, 7.15vw, 1.9rem);
+    line-height: 1.07;
+    letter-spacing: -0.04em;
+  }
+
+  .hero .lead {
+    max-width: none;
+    font-size: 0.96rem;
+    line-height: 1.62;
+  }
+
+  .hero-actions {
+    gap: 10px;
+    padding-top: 22px;
+  }
+
+  .hero-actions .btn {
+    min-height: 52px;
+  }
+
+  .hero-stack {
+    gap: 14px;
+  }
+
+  .hero-van-card {
+    height: clamp(240px, 62vw, 380px);
+  }
+
+  .hero-van-card__top {
+    top: 12px;
+    right: 12px;
+    left: 12px;
+  }
+
+  .hero-van-status,
+  .hero-van-location {
+    min-height: 32px;
+    padding: 7px 10px;
+    font-size: 9.5px;
+  }
+
+  .hero-van-features {
+    right: 10px;
+    bottom: 10px;
+    left: 10px;
+  }
+
+  .hero-panel-cta {
+    gap: 16px;
+    padding: 20px;
+  }
+
+  .hero-panel-cta p {
+    font-size: 13px;
+  }
+
+  .hero-benefits {
+    border-radius: 18px;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  .hero-benefit {
+    min-width: 0;
+    gap: 10px;
+    padding: 12px 16px;
+  }
+
+  .hero-benefit-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .hero-benefit-icon svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  .hero-benefit-copy b {
+    overflow: visible;
+    font-size: 12.5px;
+    text-overflow: clip;
+    white-space: normal;
+  }
+
+  .section {
+    padding: 46px 0;
+  }
+
+  .section-head {
+    gap: 12px;
+    margin-bottom: 22px;
+  }
+
+  .section-head p {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  .cards {
+    gap: 14px;
+  }
+
+  .card,
+  .side-card,
+  .contact-card {
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .card,
+  .side-card,
+  .contact-card,
+  .legal,
+  .footer {
+    overflow-wrap: anywhere;
+  }
+
+  .service-card-img {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .gallery-real-img,
+  .gallery-placeholder {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .service-card .card-actions a,
+  .service-card .card-actions-trigger,
+  .pagination a,
+  .rel-card-link,
+  .rel-card-cta {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .why-us-shell {
+    gap: 24px;
+    padding: 25px 20px 20px;
+  }
+
+  .why-us-intro h2 {
+    font-size: clamp(1.8rem, 8vw, 2rem);
+  }
+
+  .why-us-quote {
+    font-size: 13.5px;
+    line-height: 1.62;
+  }
+
+  .why-us-promise {
+    gap: 11px;
+    margin-top: 22px;
+    padding: 14px;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  .why-us-promise__icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .why-benefit-card {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    column-gap: 13px;
+    row-gap: 6px;
+    align-items: start;
+    padding: 17px;
+    border-radius: 17px;
+  }
+
+  .why-benefit-card__top {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    margin: 0;
+  }
+
+  .why-benefit-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .why-benefit-card h3 {
+    grid-column: 2;
+    margin: 1px 0 0;
+    font-size: 14.5px;
+  }
+
+  .why-benefit-card p {
+    grid-column: 2;
+    font-size: 12px;
+  }
+
+  .section.workflow-section {
+    padding: 44px 0 34px;
+  }
+
+  .workflow-head {
+    margin-bottom: 18px;
+  }
+
+  .section.assistance-section {
+    padding: 10px 0 30px;
+  }
+
+  .assistance-grid {
+    gap: 26px;
+  }
+
+  .assistance-copy h2 {
+    font-size: 1.75rem;
+  }
+
+  .assistance-copy .check-list li {
+    padding: 9px 0 9px 34px;
+    font-size: 15px;
+  }
+
+  .work-preview {
+    gap: 14px;
+  }
+
+  .work-scenario-card {
+    padding: 9px 9px 14px;
+    border-radius: 19px;
+  }
+
+  .work-scenario-media {
+    height: clamp(172px, 54vw, 210px);
+  }
+
+  .home-lower-flow > .section {
+    padding: 38px 0;
+  }
+
+  .home-lower-flow > .section:not(:last-child) {
+    padding-bottom: 24px;
+  }
+
+  .home-lower-flow > .section + .section {
+    padding-top: 24px;
+  }
+
+  .gallery-strip {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .gallery-strip--reels {
+    display: grid;
+    grid-template-columns: none;
+    grid-auto-columns: min(82vw, 300px);
+    grid-auto-flow: column;
+    gap: 14px;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    padding: 2px 2px 12px;
+    scroll-padding-inline: 2px;
+    scroll-snap-type: inline mandatory;
+    scrollbar-width: thin;
+  }
+
+  .gallery-strip--reels article {
+    scroll-snap-align: start;
+  }
+
+  .faq {
+    gap: 10px;
+  }
+
+  .faq summary {
+    min-height: 54px;
+    padding: 15px 17px;
+    font-size: 14px;
+  }
+
+  .faq p {
+    padding: 0 17px 17px;
+    font-size: 14px;
+  }
+
+  .cta {
+    padding: 52px 0;
+  }
+
+  .cta-banner-inner {
+    gap: 22px;
+  }
+
+  .footer {
+    padding: 44px 0 34px;
+  }
+
+  .footer-grid {
+    gap: 30px;
+  }
+
+  .page-hero {
+    padding: 42px 0 46px;
+  }
+
+  .page-hero h1 {
+    margin-bottom: 14px;
+    font-size: clamp(1.65rem, 7vw, 1.85rem);
+    line-height: 1.1;
+  }
+
+  .page-hero p {
+    max-width: none;
+    font-size: 0.96rem;
+    line-height: 1.6;
+  }
+
+  .breadcrumbs {
+    overflow-wrap: anywhere;
+    font-size: 12px;
+    line-height: 1.55;
+  }
+
+  .coverage-block {
+    min-height: 0;
+    padding: 32px 18px;
+  }
+
+  .legal .container {
+    padding: 20px 18px;
+    border-radius: 18px;
+  }
+
+  .legal h2 {
+    font-size: 17px;
+    line-height: 1.35;
+  }
+
+  .legal p,
+  .legal li {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .price-factors {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .price-factor {
+    min-width: 0;
+  }
+
+  .site-sheet {
+    align-items: end;
+    padding:
+      max(8px, env(safe-area-inset-top))
+      max(8px, env(safe-area-inset-right))
+      max(8px, env(safe-area-inset-bottom))
+      max(8px, env(safe-area-inset-left));
+  }
+
+  .site-sheet__panel {
+    width: 100%;
+    max-height: calc(100dvh - max(16px, calc(env(safe-area-inset-top) + env(safe-area-inset-bottom))));
+    overscroll-behavior: contain;
+    border-radius: 22px;
+    padding: 22px 18px;
+  }
+
+  .site-sheet__backdrop {
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+  }
+
+  .mobile-call {
+    left: auto;
+    right: max(12px, env(safe-area-inset-right));
+    bottom: max(12px, env(safe-area-inset-bottom));
+    width: auto;
+    min-width: 146px;
+    min-height: 50px;
+    padding: 0 18px;
+    border-radius: 999px;
+    font-size: 14px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(10px);
+    transition:
+      opacity 180ms ease,
+      visibility 180ms ease,
+      transform 180ms ease;
+  }
+
+  .mobile-call.is-visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  body.is-sheet-open .mobile-call,
+  body.is-menu-open .mobile-call {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(10px);
+  }
+
+  .mobile-call svg {
+    width: 20px;
+    height: 20px;
+    flex: 0 0 auto;
+  }
+}
+
+@media (max-width: 420px) {
+  .mobile-call {
+    width: 54px;
+    min-width: 54px;
+    min-height: 54px;
+    padding: 0;
+  }
+
+  .mobile-call span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .price-factors {
+    grid-template-columns: 1fr;
+  }
+
+  .price-factor {
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    column-gap: 12px;
+    row-gap: 3px;
+    align-items: center;
+  }
+
+  .price-factor-icon {
+    grid-row: 1 / 3;
+  }
+
+  .price-factor b,
+  .price-factor > span:last-child {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 350px) {
+  .container {
+    width: calc(100% - 24px);
+  }
+
+  .brand {
+    gap: 7px;
+  }
+
+  .brand-logo {
+    width: 36px;
+    height: 36px;
+  }
+
+  .brand b {
+    font-size: 14px;
+  }
+
+  .burger {
+    flex-basis: 46px;
+    width: 46px;
+    height: 46px;
+  }
+
+  .hero-panel-cta,
+  .card,
+  .side-card,
+  .contact-card {
+    padding: 18px;
+  }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .card:hover,
+  .why-benefit-card:hover,
+  .work-scenario-card:hover,
+  .gallery-strip article:hover,
+  .rel-card:hover,
+  .price-card:hover {
+    transform: none;
   }
 }
