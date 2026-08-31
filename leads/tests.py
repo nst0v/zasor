@@ -90,6 +90,16 @@ class LeadFormTest(TestCase):
         form = LeadForm(data=self._data(phone="8(999)1234567"))
         self.assertTrue(form.is_valid(), form.errors)
 
+    def test_phone_is_normalized(self):
+        form = LeadForm(data=self._data(phone="8 999 123 45 67"))
+        self.assertTrue(form.is_valid(), form.errors)
+        self.assertEqual(form.cleaned_data["phone"], "+7 (999) 123-45-67")
+
+    def test_invalid_phone_too_many_digits(self):
+        form = LeadForm(data=self._data(phone="+7 999 123 45 678"))
+        self.assertFalse(form.is_valid())
+        self.assertIn("phone", form.errors)
+
     def test_invalid_phone_too_few_digits(self):
         form = LeadForm(data=self._data(phone="123"))
         self.assertFalse(form.is_valid())
@@ -145,6 +155,11 @@ class LeadFormTest(TestCase):
         self.assertFalse(form.is_valid())
         self.assertIn("name", form.errors)
 
+    def test_name_whitespace_is_normalized(self):
+        form = LeadForm(data=self._data(name="  Иван   Иванов  "))
+        self.assertTrue(form.is_valid(), form.errors)
+        self.assertEqual(form.cleaned_data["name"], "Иван Иванов")
+
     # -- consent required --
 
     def test_consent_required(self):
@@ -184,6 +199,38 @@ class LeadCreateViewTest(TestCase):
         self.assertIn("Заявка #", notification)
         self.assertIn("Мария", notification)
         self.assertIn("+7 (999) 000-00-00", notification)
+        self.assertRegex(notification, r"🕒 \d{2}\.\d{2}\.\d{4} \d{2}:\d{2}")
+        self.assertIn("Тип: Общая заявка", notification)
+        self.assertNotIn("Страница:", notification)
+
+    @patch("leads.views.send_notification")
+    def test_notification_includes_problem_description_as_comment(self, send_notification_mock):
+        self._post(problem_description="Засорилась раковина")
+        notification = send_notification_mock.call_args.args[0]
+        self.assertIn("Комментарий: Засорилась раковина", notification)
+
+    @patch("leads.views.send_notification")
+    def test_valid_ajax_post_returns_success_json(self, send_notification_mock):
+        response = self.client.post(
+            reverse("lead_create"),
+            data={**BASE_LEAD_DATA, "form_time": _form_time()},
+            HTTP_X_REQUESTED_WITH="XMLHttpRequest",
+        )
+        self.assertEqual(response.status_code, 201)
+        self.assertTrue(response.json()["ok"])
+        self.assertEqual(Lead.objects.count(), 1)
+        send_notification_mock.assert_called_once()
+
+    def test_invalid_ajax_post_returns_field_errors(self):
+        response = self.client.post(
+            reverse("lead_create"),
+            data={**BASE_LEAD_DATA, "phone": "123", "form_time": _form_time()},
+            HTTP_X_REQUESTED_WITH="XMLHttpRequest",
+        )
+        self.assertEqual(response.status_code, 422)
+        self.assertFalse(response.json()["ok"])
+        self.assertIn("phone", response.json()["errors"])
+        self.assertEqual(Lead.objects.count(), 0)
 
     def test_valid_post_redirects(self):
         response = self._post()
@@ -246,3 +293,9 @@ class GlobalLeadFormContextProcessorTest(TestCase):
         response = self.client.get(reverse("home"))
         form = response.context["global_lead_form"]
         self.assertEqual(form.initial.get("source_page"), "/")
+
+    def test_lead_form_has_visible_labels_and_status_region(self):
+        response = self.client.get(reverse("home"))
+        self.assertContains(response, "Как к вам обращаться")
+        self.assertContains(response, "Телефон для связи")
+        self.assertContains(response, 'data-lead-form-status', html=False)

@@ -96,10 +96,16 @@ if (mobileCall) {
 document.querySelectorAll("[data-phone-mask]").forEach((input) => {
   input.addEventListener("input", () => {
     let value = input.value.replace(/\D/g, "").slice(0, 11);
+    if (!value) {
+      input.value = "";
+      input.setCustomValidity("");
+      return;
+    }
     if (value.startsWith("8")) value = "7" + value.slice(1);
     if (!value.startsWith("7")) value = "7" + value;
     const p = value.padEnd(11, "_");
     input.value = `+7 (${p.slice(1, 4)}) ${p.slice(4, 7)}-${p.slice(7, 9)}-${p.slice(9, 11)}`;
+    input.setCustomValidity(value.length === 11 ? "" : "Введите номер телефона полностью.");
   });
 });
 
@@ -133,8 +139,40 @@ function initLeadSheet() {
   const defaultTitle = titleEl?.textContent?.trim() || "";
   const defaultSubtitle = subtitleEl?.textContent?.trim() || "";
   let lastTrigger = null;
+  let submitting = false;
 
   const panel = sheet.querySelector(".site-sheet__panel");
+  const status = form.querySelector("[data-lead-form-status]");
+  const submitButton = form.querySelector("[data-lead-submit]");
+  const submitLabel = form.querySelector("[data-lead-submit-label]");
+
+  const clearErrors = () => {
+    form.querySelectorAll('[aria-invalid="true"]').forEach((field) => field.removeAttribute("aria-invalid"));
+    form.querySelectorAll("[data-error-for]").forEach((error) => {
+      error.hidden = true;
+      error.textContent = "";
+    });
+  };
+
+  const showStatus = (message, type) => {
+    if (!status) return;
+    status.textContent = message;
+    status.hidden = false;
+    status.classList.toggle("is-success", type === "success");
+    status.classList.toggle("is-error", type === "error");
+  };
+
+  const showErrors = (errors = {}) => {
+    Object.entries(errors).forEach(([name, messages]) => {
+      const field = form.elements.namedItem(name);
+      if (field && typeof field.setAttribute === "function") field.setAttribute("aria-invalid", "true");
+      const error = form.querySelector(`[data-error-for="${name}"]`);
+      if (error) {
+        error.textContent = Array.isArray(messages) ? messages[0] : String(messages);
+        error.hidden = false;
+      }
+    });
+  };
 
   const applyCopy = (trigger) => {
     const t = trigger?.getAttribute("data-sheet-title");
@@ -157,6 +195,11 @@ function initLeadSheet() {
     lastTrigger = trigger || null;
     applyCopy(trigger);
     applyFields(trigger);
+    if (status?.classList.contains("is-success")) {
+      status.hidden = true;
+      status.classList.remove("is-success");
+      if (submitLabel) submitLabel.textContent = "Отправить заявку";
+    }
     sheet.classList.add("is-open");
     sheet.setAttribute("aria-hidden", "false");
     document.body.classList.add("is-sheet-open");
@@ -165,6 +208,59 @@ function initLeadSheet() {
     );
     window.setTimeout(() => (focusable || form).focus(), 40);
   };
+
+  form.addEventListener("input", (event) => {
+    const name = event.target?.name;
+    if (!name) return;
+    event.target.removeAttribute("aria-invalid");
+    const error = form.querySelector(`[data-error-for="${name}"]`);
+    if (error) {
+      error.hidden = true;
+      error.textContent = "";
+    }
+  });
+
+  form.addEventListener("submit", async (event) => {
+    if (!window.fetch) return;
+    if (submitting) {
+      event.preventDefault();
+      return;
+    }
+    event.preventDefault();
+    clearErrors();
+    if (status) status.hidden = true;
+    submitting = true;
+    if (submitButton) submitButton.disabled = true;
+    if (submitLabel) submitLabel.textContent = "Отправляем…";
+
+    try {
+      const response = await fetch(form.action, {
+        method: "POST",
+        body: new FormData(form),
+        credentials: "same-origin",
+        headers: { "X-Requested-With": "XMLHttpRequest", Accept: "application/json" },
+      });
+      const data = await response.json();
+      if (!response.ok || !data.ok) {
+        showErrors(data.errors);
+        showStatus(data.message || "Не удалось отправить заявку. Проверьте поля формы.", "error");
+        const firstInvalid = form.querySelector('[aria-invalid="true"]');
+        firstInvalid?.focus();
+        return;
+      }
+
+      form.reset();
+      form.querySelector('[name="phone"]')?.setCustomValidity("");
+      showStatus(data.message || "Заявка принята. Мы скоро перезвоним.", "success");
+      if (submitLabel) submitLabel.textContent = "Заявка принята";
+    } catch (error) {
+      showStatus("Не удалось связаться с сервером. Попробуйте ещё раз или позвоните нам.", "error");
+    } finally {
+      submitting = false;
+      if (submitButton) submitButton.disabled = false;
+      if (submitLabel && !status?.classList.contains("is-success")) submitLabel.textContent = "Отправить заявку";
+    }
+  });
 
   const close = () => {
     sheet.classList.remove("is-open");
