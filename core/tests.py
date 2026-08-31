@@ -141,11 +141,16 @@ class HomeViewTest(TestCase):
         response = self.client.get(reverse("home"))
         self.assertEqual(response.status_code, 200)
 
-    def test_home_contains_yandex_verification_tag(self):
+    def test_home_contains_search_verification_tags(self):
         response = self.client.get(reverse("home"))
         self.assertContains(
             response,
             '<meta name="yandex-verification" content="78488bc349fd8cd3">',
+        )
+        self.assertContains(
+            response,
+            '<meta name="google-site-verification" '
+            'content="NsLzDYK78HwGx_ORRBlgUcAo-kxr203IO9FAw2RcBRY">',
         )
 
     def test_home_context_keys_present(self):
