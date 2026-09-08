@@ -1,0 +1,29 @@
+[Unit]
+Description=AkvaGidroServis Gunicorn
+After=network.target
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+User=pro4istka
+Group=www-data
+SupplementaryGroups=pro4istka
+WorkingDirectory=/var/www/pro4istka
+EnvironmentFile=/var/www/pro4istka/.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/var/www/pro4istka/venv/bin/gunicorn --workers 2 --bind unix:/run/pro4istka/gunicorn.sock --umask 7 --access-logfile /var/log/pro4istka/access.log --error-logfile /var/log/pro4istka/error.log --log-level warning config.wsgi:application
+ExecReload=/bin/kill -s HUP $MAINPID
+Restart=on-failure
+RestartSec=5s
+RuntimeDirectory=pro4istka
+RuntimeDirectoryMode=0755
+UMask=0007
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=full
+MemoryMax=400M
+MemorySwapMax=200M
+
+[Install]
+WantedBy=multi-user.target

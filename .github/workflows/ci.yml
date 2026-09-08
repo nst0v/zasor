@@ -1,0 +1,75 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Django and Metrica tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      SECRET_KEY: ci-only-key-for-isolated-tests-never-use-in-production
+      DEBUG: "False"
+      ALLOWED_HOSTS: localhost,127.0.0.1,testserver
+      DATABASE_URL: sqlite:///${{ runner.temp }}/ci.sqlite3
+      YANDEX_METRICA_ID: "0"
+      YANDEX_METRICA_WEBVISOR: "False"
+      NOTIFICATION_CHANNEL: telegram
+      TELEGRAM_BOT_TOKEN: ""
+      TELEGRAM_CHAT_ID: ""
+      MAX_BOT_TOKEN: ""
+      MAX_CHAT_ID: ""
+      MAX_USER_ID: ""
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - name: Check out code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.lock
+
+      - name: Set up Node.js
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: "22"
+          package-manager-cache: false
+
+      - name: Install locked Python dependencies
+        run: python -m pip install --disable-pip-version-check -r requirements.lock
+
+      - name: Check Django configuration
+        run: python manage.py check
+
+      - name: Check for missing migrations
+        run: python manage.py makemigrations --check --dry-run --noinput
+
+      - name: Build production static files
+        run: python manage.py collectstatic --noinput
+
+      - name: Run Django tests
+        run: python manage.py test --noinput
+
+      - name: Run Metrica JavaScript tests
+        run: node --test tests/js/metrica.test.cjs
+
+      - name: Check deployment scripts
+        run: |
+          bash -n scripts/deploy.sh
+          python -m unittest discover -s tests -p 'test_server_release.py'
