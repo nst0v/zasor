@@ -4,6 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include "partials/metrica.html" %}
   <meta name="yandex-verification" content="78488bc349fd8cd3">
   <meta name="google-site-verification" content="NsLzDYK78HwGx_ORRBlgUcAo-kxr203IO9FAw2RcBRY">
   <title>{% if seo_title %}{{ seo_title }}{% else %}{{ site_settings.seo_default_title }}{% endif %}</title>
@@ -23,9 +24,12 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":["Plumber","LocalBusiness"],"name":"{{ site_settings.company_name|escapejs }}","telephone":"{{ site_settings.phone|escapejs }}"{% if site_settings.email %},"email":"{{ site_settings.email|escapejs }}"{% endif %},"address":{"@type":"PostalAddress","addressLocality":"{{ site_settings.city|escapejs }}","addressRegion":"Омская область","addressCountry":"RU","streetAddress":"{{ site_settings.address|escapejs }}"},"areaServed":"{{ site_settings.city|escapejs }}","openingHours":"{{ site_settings.opening_hours_schema|escapejs }}","url":"{{ request.scheme }}://{{ request.get_host }}","priceRange":"₽-₽₽"{% if site_settings.avito_link %},"sameAs":["{{ site_settings.avito_link|escapejs }}"]{% endif %}}</script>
 </head>
 <body>
+  {% if yandex_metrica_id %}
+    <noscript><div><img src="https://mc.yandex.ru/watch/{{ yandex_metrica_id }}" style="position:absolute;left:-9999px" alt=""></div></noscript>
+  {% endif %}
   {% include "partials/header.html" %}
   {% if messages %}
-    <div class="messages container">
+    <div class="messages container ym-hide-content">
       {% for message in messages %}<div class="message {{ message.tags }}">{{ message }}</div>{% endfor %}
     </div>
   {% endif %}
@@ -53,6 +57,6 @@
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.4 15.4 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V19a1 1 0 0 1-1 1A17 17 0 0 1 3 3a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1L6.6 10.8Z" fill="currentColor"/></svg>
     <span>Позвонить</span>
   </a>
-  <script src="{% static 'js/site.js' %}?v=20260821-mobile-2" defer></script>
+  <script src="{% static 'js/site.js' %}?v=20260908-metrica-1" defer></script>
 </body>
 </html>

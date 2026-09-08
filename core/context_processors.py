@@ -1,5 +1,7 @@
 import re
 
+from django.conf import settings as django_settings
+
 from .models import SiteSettings
 
 
@@ -20,4 +22,6 @@ def site_settings(request):
         "site_settings": settings,
         "phone_href": f"tel:{phone_digits}",
         "header_hours": _opening_hours_label(settings.opening_hours_schema, settings.work_time),
+        "yandex_metrica_id": django_settings.YANDEX_METRICA_ID,
+        "yandex_metrica_webvisor": django_settings.YANDEX_METRICA_WEBVISOR,
     }

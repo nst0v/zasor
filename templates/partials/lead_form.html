@@ -1,4 +1,4 @@
-<form id="site-lead-form" class="lead-form" action="{% url 'lead_create' %}" method="post" >
+<form id="site-lead-form" class="lead-form ym-disable-keys" action="{% url 'lead_create' %}" method="post" >
   {% csrf_token %}
   <input type="hidden" name="next" value="{{ request.get_full_path }}">
   {{ lead_form.website }}

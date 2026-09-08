@@ -13,6 +13,9 @@ class HoneypotFormMixin(forms.Form):
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
+        for field in self.fields.values():
+            existing_classes = field.widget.attrs.get("class", "")
+            field.widget.attrs["class"] = f"{existing_classes} ym-disable-keys".strip()
         if not self.is_bound:
             self.initial.setdefault("form_time", signing.dumps(time.time()))
 

@@ -15,9 +15,9 @@
       <span>{{ site_settings.work_time }}</span>
       <span>{{ site_settings.address }}</span>
       {% if site_settings.email %}<a href="mailto:{{ site_settings.email }}">{{ site_settings.email }}</a>{% endif %}
-      {% if site_settings.whatsapp_link %}<a href="{{ site_settings.whatsapp_link }}" target="_blank" rel="noopener">WhatsApp</a>{% endif %}
-      {% if site_settings.telegram_link %}<a href="{{ site_settings.telegram_link }}" target="_blank" rel="noopener">Telegram</a>{% endif %}
-      {% if site_settings.avito_link %}<a href="{{ site_settings.avito_link }}" target="_blank" rel="noopener">Авито</a>{% endif %}
+      {% if site_settings.whatsapp_link %}<a href="{{ site_settings.whatsapp_link }}" data-metrica-goal="messenger_click" target="_blank" rel="noopener">WhatsApp</a>{% endif %}
+      {% if site_settings.telegram_link %}<a href="{{ site_settings.telegram_link }}" data-metrica-goal="messenger_click" target="_blank" rel="noopener">Telegram</a>{% endif %}
+      {% if site_settings.avito_link %}<a href="{{ site_settings.avito_link }}" data-metrica-goal="avito_click" target="_blank" rel="noopener">Авито</a>{% endif %}
       <button type="button" class="footer-lead-btn" data-open-sheet="lead" data-lead-type="general" data-sheet-title="Заявка с сайта" data-sheet-subtitle="Укажите телефон и задачу — перезвоним в ближайшее время.">Оставить заявку онлайн</button>
     </div>
     <div>

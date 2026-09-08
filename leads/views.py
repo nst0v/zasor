@@ -11,6 +11,7 @@ from django.views.generic import CreateView
 from core.spam import is_rate_limited
 from core.notifications import send_notification
 from .forms import LeadForm
+from .middleware import ATTRIBUTION_SESSION_KEY, source_path
 
 logger = logging.getLogger(__name__)
 
@@ -37,6 +38,15 @@ class LeadCreateView(CreateView):
     form_class = LeadForm
     http_method_names = ["post"]
 
+    def get_form_kwargs(self):
+        kwargs = super().get_form_kwargs()
+        if "data" in kwargs:
+            data = kwargs["data"].copy()
+            # Normalize before ModelForm validates the 255-character model field.
+            data["source_page"] = source_path(data.get("source_page", ""))
+            kwargs["data"] = data
+        return kwargs
+
     def form_valid(self, form):
         if is_rate_limited(self.request, "lead", limit=5, window=3600):
             message = "Слишком много заявок с вашего адреса. Попробуйте немного позже."
@@ -45,7 +55,9 @@ class LeadCreateView(CreateView):
             messages.error(self.request, message)
             next_url = self.request.POST.get("next") or self.request.META.get("HTTP_REFERER")
             return _safe_redirect(next_url, self.request, fallback="home")
-        lead = form.save()
+        lead = form.save(commit=False)
+        lead.advertising_source = self.request.session.get(ATTRIBUTION_SESSION_KEY, {}).copy()
+        lead.save()
         digits = "".join(ch for ch in lead.phone if ch.isdigit())
         tel = f"+7{digits[-10:]}" if len(digits) >= 10 else digits
         lines = [
@@ -63,7 +75,7 @@ class LeadCreateView(CreateView):
         message = "Заявка принята. Мы перезвоним в ближайшее время."
         if _wants_json(self.request):
             return JsonResponse({"ok": True, "message": message, "lead_id": lead.pk}, status=201)
-        messages.success(self.request, message)
+        messages.success(self.request, message, extra_tags="lead-success")
         next_url = self.request.POST.get("next") or lead.source_page
         return _safe_redirect(next_url, self.request, fallback="home")
 

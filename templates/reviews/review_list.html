@@ -13,7 +13,7 @@
       <p class="site-sheet__subtitle">Честный рассказ о выезде и результате — после проверки появится в общем списке.</p>
     </div>
     <div class="site-sheet__body">
-      <form class="lead-form review-sheet-form" method="post" action="{% url 'reviews:list' %}">
+      <form class="lead-form review-sheet-form ym-disable-keys" method="post" action="{% url 'reviews:list' %}">
         {% csrf_token %}
         {{ form.website }}
         {{ form.form_time }}

@@ -18,7 +18,7 @@
 
       <div class="nav-mobile-actions">
         {% if site_settings.avito_link %}
-          <a class="nav-mobile-avito" href="{{ site_settings.avito_link }}" target="_blank" rel="noopener noreferrer">
+          <a class="nav-mobile-avito" href="{{ site_settings.avito_link }}" data-metrica-goal="avito_click" target="_blank" rel="noopener noreferrer">
             <span class="avito-pin" aria-hidden="true"><img src="{% static 'img/avito-mark.png' %}" alt="" width="34" height="34"></span>
             <span>Мы на Авито</span>
           </a>
@@ -31,7 +31,7 @@
 
     <div class="header-actions">
       {% if site_settings.avito_link %}
-        <a class="header-avito" href="{{ site_settings.avito_link }}" target="_blank" rel="noopener noreferrer">
+        <a class="header-avito" href="{{ site_settings.avito_link }}" data-metrica-goal="avito_click" target="_blank" rel="noopener noreferrer">
           <span class="avito-pin" aria-hidden="true"><img src="{% static 'img/avito-mark.png' %}" alt="" width="34" height="34"></span>
           <span>Мы на Авито</span>
         </a>

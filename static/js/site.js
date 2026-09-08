@@ -203,6 +203,7 @@ function initLeadSheet() {
     sheet.classList.add("is-open");
     sheet.setAttribute("aria-hidden", "false");
     document.body.classList.add("is-sheet-open");
+    window.siteAnalytics?.reachGoal("lead_form_open");
     const focusable = form.querySelector(
       'input[name="name"], input[type="text"], input:not([type="hidden"])',
     );
@@ -249,6 +250,7 @@ function initLeadSheet() {
         return;
       }
 
+      window.siteAnalytics?.reachGoal("lead_submit");
       form.reset();
       form.querySelector('[name="phone"]')?.setCustomValidity("");
       showStatus(data.message || "Заявка принята. Мы скоро перезвоним.", "success");

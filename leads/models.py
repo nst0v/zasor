@@ -19,6 +19,7 @@ class Lead(models.Model):
     problem_description = models.TextField("Описание задачи", blank=True)
     service = models.ForeignKey(Service, on_delete=models.SET_NULL, null=True, blank=True, verbose_name="Услуга")
     source_page = models.CharField("Страница-источник", max_length=255, blank=True)
+    advertising_source = models.JSONField("Рекламный источник", default=dict, blank=True)
     is_processed = models.BooleanField("Обработана", default=False)
     created_at = models.DateTimeField("Создана", auto_now_add=True)
 

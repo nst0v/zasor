@@ -12,11 +12,11 @@
       {% if site_settings.email %}<p><b>Email:</b> <a href="mailto:{{ site_settings.email }}">{{ site_settings.email }}</a></p>{% endif %}
       {% if site_settings.whatsapp_link or site_settings.telegram_link %}
       <p><b>Мессенджеры:</b>
-        {% if site_settings.whatsapp_link %}<a href="{{ site_settings.whatsapp_link }}" target="_blank" rel="noopener">WhatsApp</a>{% endif %}
-        {% if site_settings.telegram_link %} &nbsp;<a href="{{ site_settings.telegram_link }}" target="_blank" rel="noopener">Telegram</a>{% endif %}
+        {% if site_settings.whatsapp_link %}<a href="{{ site_settings.whatsapp_link }}" data-metrica-goal="messenger_click" target="_blank" rel="noopener">WhatsApp</a>{% endif %}
+        {% if site_settings.telegram_link %} &nbsp;<a href="{{ site_settings.telegram_link }}" data-metrica-goal="messenger_click" target="_blank" rel="noopener">Telegram</a>{% endif %}
       </p>
       {% endif %}
-      {% if site_settings.avito_link %}<p><b>Авито:</b> <a href="{{ site_settings.avito_link }}" target="_blank" rel="noopener">Перейти на страницу</a></p>{% endif %}
+      {% if site_settings.avito_link %}<p><b>Авито:</b> <a href="{{ site_settings.avito_link }}" data-metrica-goal="avito_click" target="_blank" rel="noopener">Перейти на страницу</a></p>{% endif %}
       <div class="hero-actions"><a class="btn" href="{{ phone_href }}">Позвонить</a><button type="button" class="btn btn-outline" data-open-sheet="lead" data-lead-type="callback" data-sheet-title="Обратный звонок" data-sheet-subtitle="Укажите телефон — перезвоним и уточним детали выезда.">Заказать звонок</button></div>
     </div>
     <div class="coverage-block">

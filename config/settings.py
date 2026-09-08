@@ -1,6 +1,7 @@
 from pathlib import Path
 
 import environ
+from django.core.exceptions import ImproperlyConfigured
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -29,6 +30,7 @@ INSTALLED_APPS = [
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
+    "leads.middleware.LeadAttributionMiddleware",
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
     "django.contrib.auth.middleware.AuthenticationMiddleware",
@@ -97,3 +99,10 @@ TELEGRAM_CHAT_ID = env("TELEGRAM_CHAT_ID", default="")
 MAX_BOT_TOKEN = env("MAX_BOT_TOKEN", default="")
 MAX_CHAT_ID = env("MAX_CHAT_ID", default="")
 MAX_USER_ID = env("MAX_USER_ID", default="")
+
+# The site's public counter ID; local development stays out of its statistics.
+# An explicit env value wins, including 0 to disable tracking in any environment.
+YANDEX_METRICA_ID = env.int("YANDEX_METRICA_ID", default=0 if DEBUG else 112393621)
+if not 0 <= YANDEX_METRICA_ID <= 9007199254740991:
+    raise ImproperlyConfigured("YANDEX_METRICA_ID must be a positive integer, or 0 to disable.")
+YANDEX_METRICA_WEBVISOR = env.bool("YANDEX_METRICA_WEBVISOR", default=False)

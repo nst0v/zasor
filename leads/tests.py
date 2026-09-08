@@ -1,14 +1,16 @@
 import time
 from unittest.mock import patch
 
+from django.contrib.messages import get_messages
 from django.core.cache import cache
 from django.core import signing
-from django.test import TestCase
+from django.test import TestCase, modify_settings
 from django.urls import reverse
 
 from services.models import Service
 
 from .forms import LeadForm
+from .middleware import ATTRIBUTION_FIELDS, ATTRIBUTION_SESSION_KEY
 from .models import Lead
 
 
@@ -179,6 +181,9 @@ class LeadFormTest(TestCase):
 class LeadCreateViewTest(TestCase):
     def setUp(self):
         cache.clear()
+        notification_patch = patch("leads.views.send_notification")
+        notification_patch.start()
+        self.addCleanup(notification_patch.stop)
 
     def _post(self, **overrides):
         data = dict(BASE_LEAD_DATA)
@@ -274,6 +279,132 @@ class LeadCreateViewTest(TestCase):
     def test_honeypot_prevents_lead_creation(self):
         self._post(website="http://spam.ru")
         self.assertEqual(Lead.objects.count(), 0)
+
+    def test_success_message_has_conversion_marker_after_redirect(self):
+        response = self.client.post(
+            reverse("lead_create"),
+            data={**BASE_LEAD_DATA, "form_time": _form_time()},
+            follow=True,
+        )
+        success_messages = list(get_messages(response.wsgi_request))
+        self.assertEqual(Lead.objects.count(), 1)
+        self.assertEqual(len(success_messages), 1)
+        self.assertEqual(success_messages[0].extra_tags, "lead-success")
+
+    def test_invalid_and_spam_forms_have_no_conversion_marker(self):
+        for overrides in ({"phone": "123"}, {"website": "https://spam.example"}):
+            with self.subTest(overrides=overrides):
+                response = self.client.post(
+                    reverse("lead_create"),
+                    data={**BASE_LEAD_DATA, "form_time": _form_time(), **overrides},
+                    follow=True,
+                )
+                feedback = list(get_messages(response.wsgi_request))
+                self.assertTrue(feedback)
+                self.assertTrue(all("lead-success" not in message.tags for message in feedback))
+        self.assertEqual(Lead.objects.count(), 0)
+
+    @patch("leads.views.is_rate_limited", return_value=True)
+    def test_rate_limited_form_has_no_conversion_marker(self, rate_limit_mock):
+        response = self._post()
+        feedback = list(get_messages(response.wsgi_request))
+        self.assertTrue(feedback)
+        self.assertTrue(all("lead-success" not in message.tags for message in feedback))
+        self.assertEqual(Lead.objects.count(), 0)
+
+    def test_ajax_success_does_not_leave_redirect_conversion_marker(self):
+        response = self.client.post(
+            reverse("lead_create"),
+            data={**BASE_LEAD_DATA, "form_time": _form_time()},
+            HTTP_X_REQUESTED_WITH="XMLHttpRequest",
+        )
+        self.assertEqual(response.status_code, 201)
+        self.assertEqual(list(get_messages(response.wsgi_request)), [])
+
+    def test_long_source_page_query_does_not_prevent_valid_lead(self):
+        response = self._post(source_page="/uslugi/?utm_campaign=" + "x" * 1000 + "&phone=secret#form")
+        self.assertEqual(response.status_code, 302)
+        self.assertEqual(Lead.objects.get().source_page, "/uslugi/")
+
+    def test_source_path_is_bounded_and_next_keeps_its_query(self):
+        response = self._post(source_page="/" + "a" * 500, next="/uslugi/?utm_campaign=same#form")
+        self.assertEqual(Lead.objects.get().source_page, "/" + "a" * 254)
+        self.assertRedirects(response, "/uslugi/?utm_campaign=same#form", fetch_redirect_response=False)
+
+    def test_malformed_source_page_is_safe(self):
+        response = self._post(source_page="http://[broken/?token=secret")
+        self.assertRedirects(response, "/", fetch_redirect_response=False)
+        self.assertEqual(Lead.objects.get().source_page, "")
+
+
+@modify_settings(MIDDLEWARE={"append": "leads.middleware.LeadAttributionMiddleware"})
+class LeadAttributionTest(TestCase):
+    def setUp(self):
+        cache.clear()
+        notification_patch = patch("leads.views.send_notification")
+        notification_patch.start()
+        self.addCleanup(notification_patch.stop)
+
+    def _submit(self):
+        return self.client.post(
+            reverse("lead_create"),
+            data={**BASE_LEAD_DATA, "form_time": _form_time()},
+            HTTP_X_REQUESTED_WITH="XMLHttpRequest",
+        )
+
+    def test_campaign_survives_navigation_and_is_saved_with_lead(self):
+        campaign = {
+            "utm_source": "yandex", "utm_medium": "cpc", "utm_campaign": "search_omsk",
+            "utm_content": "ad_123", "utm_term": "прочистка канализации", "yclid": "987654321",
+        }
+        self.client.get(reverse("home"), campaign)
+        self.client.get(reverse("pages:contacts"), {"tab": "phone", "email": "private@example.com"})
+        response = self._submit()
+        self.assertEqual(response.status_code, 201)
+        self.assertEqual(Lead.objects.get().advertising_source, {**campaign, "landing_path": "/"})
+
+    def test_new_campaign_replaces_all_old_fields(self):
+        self.client.get(reverse("home"), {"utm_source": "yandex", "utm_campaign": "old", "yclid": "123"})
+        self.client.get(reverse("pages:contacts"), {"utm_campaign": "new"})
+        self._submit()
+        self.assertEqual(
+            Lead.objects.get().advertising_source,
+            {"utm_campaign": "new", "landing_path": reverse("pages:contacts")},
+        )
+
+    def test_only_allowed_query_fields_are_saved_and_values_are_bounded(self):
+        self.client.get(reverse("home"), {
+            **{key: "x" * 1000 for key in ATTRIBUTION_FIELDS},
+            "name": "Иван", "phone": "+79991234567", "token": "secret", "email": "private@example.com",
+        })
+        self._submit()
+        self.assertEqual(
+            Lead.objects.get().advertising_source,
+            {**{key: "x" * 255 for key in ATTRIBUTION_FIELDS}, "landing_path": "/"},
+        )
+
+    def test_yclid_alone_is_an_advertising_visit(self):
+        self.client.get(reverse("home"), {"yclid": "12345"})
+        self._submit()
+        self.assertEqual(Lead.objects.get().advertising_source, {"yclid": "12345", "landing_path": "/"})
+
+    def test_untagged_visit_does_not_create_attribution(self):
+        self.client.get(reverse("home"), {"phone": "private", "utm_source": " "})
+        self.assertNotIn(ATTRIBUTION_SESSION_KEY, self.client.session)
+        self._submit()
+        self.assertEqual(Lead.objects.get().advertising_source, {})
+
+    def test_attribution_is_not_shared_between_visitors(self):
+        from django.test import Client
+
+        self.client.get(reverse("home"), {"utm_campaign": "first_visitor"})
+        other_visitor = Client()
+        other_visitor.post(
+            reverse("lead_create"),
+            data={**BASE_LEAD_DATA, "form_time": _form_time()},
+            HTTP_X_REQUESTED_WITH="XMLHttpRequest",
+        )
+        self.assertEqual(Lead.objects.get().advertising_source, {})
 
 
 # ---------------------------------------------------------------------------
