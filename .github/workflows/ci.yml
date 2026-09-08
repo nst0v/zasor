@@ -21,7 +21,7 @@ jobs:
       SECRET_KEY: ci-only-key-for-isolated-tests-never-use-in-production
       DEBUG: "False"
       ALLOWED_HOSTS: localhost,127.0.0.1,testserver
-      DATABASE_URL: sqlite:///${{ runner.temp }}/ci.sqlite3
+      DATABASE_URL: sqlite:////tmp/zasor-ci.sqlite3
       YANDEX_METRICA_ID: "0"
       YANDEX_METRICA_WEBVISOR: "False"
       NOTIFICATION_CHANNEL: telegram
