@@ -66,8 +66,8 @@ jobs:
       - name: Run Django tests
         run: python manage.py test --noinput
 
-      - name: Run Metrica JavaScript tests
-        run: node --test tests/js/metrica.test.cjs
+      - name: Run JavaScript tests
+        run: node --test tests/js/*.test.cjs
 
       - name: Check deployment scripts
         run: |

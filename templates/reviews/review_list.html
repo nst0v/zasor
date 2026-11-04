@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block extra_sheets %}
-<div class="site-sheet site-sheet--review" id="review-sheet" aria-hidden="true">
+<div class="site-sheet site-sheet--review{% if review_form_open %} is-open{% endif %}" id="review-sheet" aria-hidden="{% if review_form_open %}false{% else %}true{% endif %}" data-open-on-load="{{ review_form_open|yesno:'true,false' }}">
   <div class="site-sheet__backdrop" data-review-sheet-close tabindex="-1"></div>
   <div class="site-sheet__panel site-sheet__panel--review" role="dialog" aria-modal="true" aria-labelledby="review-sheet-title">
     <button type="button" class="site-sheet__close" data-review-sheet-close aria-label="Закрыть окно">
@@ -17,15 +17,34 @@
         {% csrf_token %}
         {{ form.website }}
         {{ form.form_time }}
-        <div class="field">{{ form.name }}</div>
-        <div class="field">{{ form.rating }}</div>
-        <div class="field">{{ form.text }}</div>
+        {% if form.errors %}
+          <div class="lead-form__status is-error" role="alert">
+            <p>Отзыв пока не отправлен. Проверьте отмеченные поля.</p>
+            {{ form.non_field_errors }}
+            {% for hidden in form.hidden_fields %}{{ hidden.errors }}{% endfor %}
+          </div>
+        {% endif %}
+        <div class="field">
+          <label class="field-label" for="{{ form.name.id_for_label }}">Ваше имя</label>
+          {{ form.name }}
+          {% if form.name.errors %}<p class="field-error" id="review-name-error" data-review-error-for="name">{{ form.name.errors.0 }}</p>{% endif %}
+        </div>
+        <div class="field">
+          <label class="field-label" for="{{ form.rating.id_for_label }}">Оценка</label>
+          {{ form.rating }}
+          {% if form.rating.errors %}<p class="field-error" id="review-rating-error" data-review-error-for="rating">{{ form.rating.errors.0 }}</p>{% endif %}
+        </div>
+        <div class="field">
+          <label class="field-label" for="{{ form.text.id_for_label }}">Текст отзыва</label>
+          {{ form.text }}
+          {% if form.text.errors %}<p class="field-error" id="review-text-error" data-review-error-for="text">{{ form.text.errors.0 }}</p>{% endif %}
+        </div>
         <div class="field field-consent">
           <label class="consent-label">
-            <input type="checkbox" name="consent" id="id_consent_review" required>
+            <input type="checkbox" name="consent" id="id_consent_review" required{% if form.consent.value %} checked{% endif %}>
             <span>Согласен(на) на <a href="{% url 'pages:consent' %}" target="_blank" rel="noopener noreferrer">обработку персональных данных</a> согласно <a href="{% url 'pages:privacy' %}" target="_blank" rel="noopener noreferrer">политике конфиденциальности</a></span>
           </label>
-          {% if form.consent.errors %}<p class="field-error">{{ form.consent.errors.0 }}</p>{% endif %}
+          {% if form.consent.errors %}<p class="field-error" id="review-consent-error" data-review-error-for="consent">{{ form.consent.errors.0 }}</p>{% endif %}
         </div>
         <button class="btn btn-wide" type="submit">Отправить отзыв</button>
         <p class="form-note">После проверки модератором отзыв появится на сайте.</p>
@@ -40,7 +59,7 @@
   <div class="container split">
     <div class="review-list">
       {% for review in reviews %}
-        <article class="card"><b>{{ review.name }}</b><span class="stars">★★★★★</span><p>{{ review.text }}</p></article>
+        <article class="card"><b>{{ review.name }}</b><span class="stars" role="img" aria-label="Оценка: {{ review.rating }} из 5"><span aria-hidden="true">{% for star in "12345" %}{% if forloop.counter <= review.rating %}★{% else %}☆{% endif %}{% endfor %}</span></span><p>{{ review.text }}</p></article>
       {% empty %}<p>Отзывы скоро появятся.</p>{% endfor %}
       {% if is_paginated %}<div class="pagination">{% if page_obj.has_previous %}<a href="?page={{ page_obj.previous_page_number }}">Назад</a>{% endif %}<span>{{ page_obj.number }} / {{ page_obj.paginator.num_pages }}</span>{% if page_obj.has_next %}<a href="?page={{ page_obj.next_page_number }}">Вперед</a>{% endif %}</div>{% endif %}
     </div>
@@ -48,7 +67,7 @@
       <h2>Оставить отзыв</h2>
       <p>Расскажите, как прошёл выезд и результат — форма откроется в отдельном окне.</p>
       <button type="button" class="btn btn-wide" data-open-review-sheet>Написать отзыв</button>
-      <p class="form-note">Средняя оценка и текст появятся на сайте после проверки.</p>
+      <p class="form-note">Ваша оценка и текст появятся на сайте после проверки.</p>
     </aside>
   </div>
 </section>

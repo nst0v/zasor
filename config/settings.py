@@ -8,9 +8,21 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 env = environ.Env(DEBUG=(bool, False))
 env.read_env(BASE_DIR / ".env")
 
-SECRET_KEY = env("SECRET_KEY", default="dev-only-secret-key")
 DEBUG = env("DEBUG", default=False)
+SECRET_KEY = env("SECRET_KEY", default="dev-only-secret-key" if DEBUG else "")
+if not DEBUG and SECRET_KEY in {"", "dev-only-secret-key", "replace-with-a-local-development-key"}:
+    raise ImproperlyConfigured("Set a private SECRET_KEY before running with DEBUG=False.")
 ALLOWED_HOSTS = env.list("ALLOWED_HOSTS", default=["127.0.0.1", "localhost"])
+
+SESSION_COOKIE_SECURE = env.bool("SESSION_COOKIE_SECURE", default=not DEBUG)
+CSRF_COOKIE_SECURE = env.bool("CSRF_COOKIE_SECURE", default=not DEBUG)
+
+# Only the immediate, trusted nginx peer may supply the client address. Gunicorn
+# leaves REMOTE_ADDR empty for Unix sockets; the limiter represents it as "unix".
+RATE_LIMIT_TRUSTED_PROXIES = env.list(
+    "RATE_LIMIT_TRUSTED_PROXIES",
+    default=[] if DEBUG else ["unix", "127.0.0.1", "::1"],
+)
 
 INSTALLED_APPS = [
     "django.contrib.admin",

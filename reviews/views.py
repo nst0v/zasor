@@ -19,19 +19,31 @@ class ReviewListView(ListView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        context["form"] = ReviewForm()
+        context.setdefault("form", ReviewForm())
         context["seo_title"] = "Отзывы клиентов о прочистке канализации в Омске"
         context["seo_description"] = "Отзывы частных и коммерческих клиентов о сантехнических работах, прочистке и диагностике канализации."
         return context
 
+    def _render_form_errors(self, form, *, status=422):
+        if "form_time" in form.errors:
+            # Keep the input and original error, but let the next attempt use a
+            # fresh token instead of repeatedly submitting an expired one.
+            form.data = form.data.copy()
+            form.data["form_time"] = ReviewForm().initial["form_time"]
+        self.object_list = self.get_queryset()
+        return self.render_to_response(
+            self.get_context_data(form=form, review_form_open=True),
+            status=status,
+        )
+
     def post(self, request, *args, **kwargs):
-        if is_rate_limited(request, "review", limit=3, window=3600):
-            messages.error(request, "Слишком много отзывов с вашего адреса. Попробуйте позже.")
-            return redirect("reviews:list")
         form = ReviewForm(request.POST)
+        if is_rate_limited(request, "review", limit=3, window=3600):
+            form.add_error(None, "Слишком много отзывов с вашего адреса. Попробуйте позже.")
+            return self._render_form_errors(form, status=429)
         if form.is_valid():
             review = form.save()
-            stars = "⭐" * review.rating
+            stars = "⭐" * min(5, max(1, review.rating))
             send_notification(
                 f"{stars} <b>Новый отзыв</b>\n"
                 f"👤 {escape(review.name)}  •  🌟 {review.rating}/5\n"
@@ -39,5 +51,5 @@ class ReviewListView(ListView):
             )
             messages.success(request, "Спасибо! Отзыв появится на сайте после проверки.")
         else:
-            messages.error(request, "Проверьте поля формы.")
+            return self._render_form_errors(form)
         return redirect("reviews:list")

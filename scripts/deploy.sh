@@ -13,7 +13,7 @@ if [[ ! -f "$zasor_key" ]]; then
   echo "Deploy identity is missing: $zasor_key" >&2
   exit 1
 fi
-node --test tests/js/metrica.test.cjs
+node --test tests/js/*.test.cjs
 python3 -m unittest discover -s tests -p 'test_server_release.py'
 git archive --format=tar.gz "$zasor_revision" | ssh -T \
   -i "$zasor_key" -o IdentitiesOnly=yes -o BatchMode=yes \

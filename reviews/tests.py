@@ -3,7 +3,10 @@ from unittest.mock import patch
 
 from django.core import signing
 from django.core.cache import cache
-from django.test import TestCase
+from django.core.exceptions import ValidationError
+from django.db import IntegrityError, connection, transaction
+from django.db.migrations.executor import MigrationExecutor
+from django.test import TestCase, TransactionTestCase
 from django.urls import reverse
 
 from .forms import ReviewForm
@@ -51,15 +54,23 @@ class ReviewModelTest(TestCase):
         """Модель объявляет ordering по -created_at."""
         self.assertEqual(Review._meta.ordering, ("-created_at",))
 
+    def test_full_clean_rejects_out_of_range_rating(self):
+        for rating in (0, 6, 1000000000):
+            with self.subTest(rating=rating), self.assertRaises(ValidationError):
+                Review(name="Клиент", text="Отзыв", rating=rating).full_clean()
+
+    def test_database_rejects_out_of_range_rating_without_form_validation(self):
+        for rating in (0, 6):
+            with self.subTest(rating=rating):
+                with self.assertRaises(IntegrityError), transaction.atomic():
+                    Review.objects.create(name="Клиент", text="Отзыв", rating=rating)
+
 
 # ---------------------------------------------------------------------------
 # ReviewForm
 # ---------------------------------------------------------------------------
 
 class ReviewFormTest(TestCase):
-    def setUp(self):
-        cache.clear()
-
     def _data(self, **overrides):
         d = dict(BASE_REVIEW_DATA)
         d["form_time"] = _form_time()
@@ -95,9 +106,20 @@ class ReviewFormTest(TestCase):
         self.assertEqual(Review.objects.count(), 0)
 
     def test_valid_rating_choices(self):
-        for rating in (3, 4, 5):
+        for rating in (1, 2, 3, 4, 5):
             form = ReviewForm(data=self._data(rating=rating))
             self.assertTrue(form.is_valid(), f"Оценка {rating} должна быть валидной: {form.errors}")
+
+    def test_out_of_range_rating_is_rejected_on_server(self):
+        for rating in (-1, 0, 6, 1000000000, 9223372036854775807):
+            with self.subTest(rating=rating):
+                form = ReviewForm(data=self._data(rating=rating))
+                self.assertFalse(form.is_valid())
+                self.assertIn("rating", form.errors)
+
+    def test_review_field_ids_do_not_collide_with_global_lead_form(self):
+        form = ReviewForm()
+        self.assertEqual(form["name"].id_for_label, "id_review_name")
 
     def test_saved_review_not_published_by_default(self):
         form = ReviewForm(data=self._data())
@@ -192,10 +214,62 @@ class ReviewListViewPostTest(TestCase):
         self._post(name="")  # имя обязательно
         self.assertEqual(Review.objects.count(), 0)
 
-    def test_invalid_post_redirects_to_review_list(self):
+    def test_invalid_post_preserves_input_and_errors_in_open_form(self):
         response = self._post(name="")
-        self.assertRedirects(response, reverse("reviews:list"), fetch_redirect_response=False)
+        self.assertEqual(response.status_code, 422)
+        form = response.context["form"]
+        self.assertTrue(form.is_bound)
+        self.assertIn("name", form.errors)
+        self.assertEqual(form["text"].value(), BASE_REVIEW_DATA["text"])
+        self.assertTrue(form["consent"].value())
+        self.assertTrue(response.context["review_form_open"])
+        self.assertContains(response, BASE_REVIEW_DATA["text"], status_code=422)
+
+    @patch("reviews.views.send_notification")
+    def test_large_rating_does_not_save_review_or_generate_notification(self, send_notification):
+        response = self._post(rating=1000000000)
+        self.assertEqual(response.status_code, 422)
+        self.assertIn("rating", response.context["form"].errors)
+        self.assertEqual(Review.objects.count(), 0)
+        send_notification.assert_not_called()
+
+    def test_bad_antispam_token_is_reported_and_replaced_for_retry(self):
+        response = self._post(form_time="tampered")
+        self.assertEqual(response.status_code, 422)
+        form = response.context["form"]
+        self.assertIn("form_time", form.errors)
+        self.assertEqual(form["text"].value(), BASE_REVIEW_DATA["text"])
+        self.assertAlmostEqual(signing.loads(form["form_time"].value()), time.time(), delta=5)
+
+    @patch("reviews.views.is_rate_limited", return_value=True)
+    def test_rate_limit_preserves_review_in_open_form(self, is_rate_limited):
+        response = self._post()
+        self.assertEqual(response.status_code, 429)
+        form = response.context["form"]
+        self.assertEqual(form["text"].value(), BASE_REVIEW_DATA["text"])
+        self.assertTrue(form.non_field_errors())
+        self.assertTrue(response.context["review_form_open"])
+        self.assertEqual(Review.objects.count(), 0)
 
     def test_honeypot_prevents_review_creation(self):
         self._post(website="http://spam.ru")
         self.assertEqual(Review.objects.count(), 0)
+
+
+class ReviewRatingMigrationTest(TransactionTestCase):
+    def test_legacy_invalid_rating_stops_migration_without_changing_data(self):
+        old_target = [("reviews", "0001_initial")]
+        new_target = [("reviews", "0002_validate_review_rating")]
+        executor = MigrationExecutor(connection)
+        executor.migrate(old_target)
+        old_apps = executor.loader.project_state(old_target).apps
+        old_review = old_apps.get_model("reviews", "Review")
+        review = old_review.objects.create(name="Клиент", text="Отзыв", rating=1000000000)
+        try:
+            with self.assertRaisesMessage(RuntimeError, "No ratings have been changed"):
+                MigrationExecutor(connection).migrate(new_target)
+            self.assertEqual(old_review.objects.get(pk=review.pk).rating, 1000000000)
+        finally:
+            # Restore the full test schema even if the assertion fails.
+            old_review.objects.filter(pk=review.pk).update(rating=5)
+            MigrationExecutor(connection).migrate(new_target)

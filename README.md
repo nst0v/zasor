@@ -4,7 +4,7 @@ Django-сайт компании «АкваГидроСервис». Исход�
 
 ## Локальный запуск
 
-Требуется Python 3.10 или новее.
+Требуется Python 3.12 или новее.
 
 ```bash
 python -m venv .venv
@@ -16,7 +16,7 @@ python -m venv .venv
 python -m pip install -r requirements.lock
 ```
 
-`requirements.lock` фиксирует версии, работающие на production. `requirements.txt` хранит допустимые диапазоны прямых зависимостей.
+`requirements.lock` фиксирует проверяемые версии проекта. `requirements.txt` хранит допустимые диапазоны прямых зависимостей. Перед публикацией этих версий нужно отдельно подготовить серверное окружение Python 3.12+; прежний Python 3.10 не поддерживает Pillow 13.
 
 Скопируйте `.env.example` в `.env`, затем выполните:
 
@@ -32,10 +32,10 @@ python manage.py test
 python manage.py check
 ```
 
-Проверка событий аналитики (Node.js 18+):
+Проверка JavaScript: события аналитики и ввод телефона (Node.js 18+):
 
 ```bash
-node --test tests/js/metrica.test.cjs
+node --test tests/js/*.test.cjs
 ```
 
 ## Метрика и реклама

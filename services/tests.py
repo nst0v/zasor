@@ -1,3 +1,6 @@
+import json
+import re
+
 from django.test import TestCase
 from django.urls import reverse
 
@@ -202,6 +205,21 @@ class ServiceDetailViewTest(TestCase):
     def test_uses_correct_template(self):
         response = self.client.get(reverse("services:detail", kwargs={"slug": "gidro"}))
         self.assertTemplateUsed(response, "services/service_detail.html")
+
+    def test_service_schema_does_not_claim_company_reviews(self):
+        from reviews.models import Review
+
+        Review.objects.create(name="Клиент", text="Отзыв о компании", rating=4, is_published=True)
+        response = self.client.get(self.service.get_absolute_url())
+        blocks = re.findall(
+            r'<script type="application/ld\+json">(.*?)</script>',
+            response.content.decode(),
+            flags=re.DOTALL,
+        )
+        schemas = [json.loads(block) for block in blocks]
+        service_schema = next(schema for schema in schemas if schema.get("@type") == "Service")
+        self.assertEqual(service_schema["name"], self.service.title)
+        self.assertNotIn("aggregateRating", service_schema)
 
 
 # ---------------------------------------------------------------------------

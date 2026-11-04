@@ -94,18 +94,28 @@ if (mobileCall) {
 }
 
 document.querySelectorAll("[data-phone-mask]").forEach((input) => {
-  input.addEventListener("input", () => {
-    let value = input.value.replace(/\D/g, "").slice(0, 11);
-    if (!value) {
-      input.value = "";
-      input.setCustomValidity("");
-      return;
+  const subscriberDigits = () => {
+    const digits = input.value.replace(/\D/g, "");
+    if (digits.length === 10) return digits;
+    if (digits.length === 11 && /^[78]/.test(digits)) return digits.slice(1);
+    return null;
+  };
+
+  const validatePhone = () => {
+    input.setCustomValidity(
+      !input.value.trim() || subscriberDigits() ? "" : "Введите номер телефона полностью.",
+    );
+  };
+
+  // Leave native typing, selection, deletion and autofill intact. Format only
+  // after editing, and never truncate an invalid or incomplete number.
+  input.addEventListener("input", validatePhone);
+  input.addEventListener("blur", () => {
+    const digits = subscriberDigits();
+    if (digits) {
+      input.value = `+7 (${digits.slice(0, 3)}) ${digits.slice(3, 6)}-${digits.slice(6, 8)}-${digits.slice(8, 10)}`;
     }
-    if (value.startsWith("8")) value = "7" + value.slice(1);
-    if (!value.startsWith("7")) value = "7" + value;
-    const p = value.padEnd(11, "_");
-    input.value = `+7 (${p.slice(1, 4)}) ${p.slice(4, 7)}-${p.slice(7, 9)}-${p.slice(9, 11)}`;
-    input.setCustomValidity(value.length === 11 ? "" : "Введите номер телефона полностью.");
+    validatePhone();
   });
 });
 
@@ -301,12 +311,23 @@ function initReviewSheet() {
   if (!sheet) return;
 
   const panel = sheet.querySelector(".site-sheet__panel");
+  const form = sheet.querySelector("form");
+  let lastTrigger = null;
 
-  const open = () => {
+  sheet.querySelectorAll("[data-review-error-for]").forEach((error) => {
+    const field = form?.elements.namedItem(error.dataset.reviewErrorFor);
+    if (!field || typeof field.setAttribute !== "function") return;
+    field.setAttribute("aria-invalid", "true");
+    field.setAttribute("aria-describedby", error.id);
+  });
+
+  const open = (trigger = null) => {
+    lastTrigger = trigger;
     sheet.classList.add("is-open");
     sheet.setAttribute("aria-hidden", "false");
     document.body.classList.add("is-sheet-open");
-    const first = sheet.querySelector('input[name="name"], input:not([type="hidden"])');
+    const first = sheet.querySelector('[aria-invalid="true"]')
+      || sheet.querySelector('input[name="name"], input:not([type="hidden"])');
     window.setTimeout(() => first?.focus(), 40);
   };
 
@@ -314,12 +335,13 @@ function initReviewSheet() {
     sheet.classList.remove("is-open");
     sheet.setAttribute("aria-hidden", "true");
     document.body.classList.remove("is-sheet-open");
+    lastTrigger?.focus();
   };
 
   document.querySelectorAll("[data-open-review-sheet]").forEach((el) => {
     el.addEventListener("click", (e) => {
       e.preventDefault();
-      open();
+      open(el);
     });
   });
 
@@ -337,6 +359,8 @@ function initReviewSheet() {
     }
     if (e.key === "Tab" && sheet.classList.contains("is-open")) trapFocus(panel, e);
   });
+
+  if (sheet.dataset.openOnLoad === "true") open();
 }
 
 initLeadSheet();

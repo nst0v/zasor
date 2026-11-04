@@ -1,7 +1,5 @@
-from django.db.models import Avg, Count
 from django.views.generic import DetailView, ListView, TemplateView
 
-from reviews.models import Review
 from .models import PriceItem, Service
 
 
@@ -32,9 +30,6 @@ class ServiceDetailView(DetailView):
         context["seo_title"] = service.seo_title or service.hero_title
         context["seo_description"] = service.seo_description or service.short_description
         context["service_faqs"] = service.faqs.filter(is_published=True)
-        stats = Review.objects.filter(is_published=True).aggregate(avg=Avg("rating"), count=Count("id"))
-        context["review_avg"] = round(stats["avg"], 1) if stats["avg"] else None
-        context["review_count"] = stats["count"]
         return context
 
 
