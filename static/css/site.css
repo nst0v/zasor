@@ -3389,6 +3389,32 @@ img {
   color: #c4b5fd;
 }
 
+.footer-bottom {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: right;
+}
+
+.footer-bottom p {
+  font-size: 13px;
+}
+
+.footer-bottom a {
+  display: inline;
+  margin: 0;
+  font-size: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-bottom a:focus-visible {
+  outline: 2px solid #a5b4fc;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
 .mobile-call {
   display: none;
 }
@@ -4975,6 +5001,10 @@ button.btn {
 
   .footer-grid {
     gap: 30px;
+  }
+
+  .footer-bottom {
+    text-align: left;
   }
 
   .page-hero {

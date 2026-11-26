@@ -20,7 +20,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="{% static 'img/favicon-32x32.png' %}">
   <link rel="icon" type="image/png" sizes="16x16" href="{% static 'img/favicon-16x16.png' %}">
   <link rel="apple-touch-icon" sizes="180x180" href="{% static 'img/favicon-180x180.png' %}">
-  <link rel="stylesheet" href="{% static 'css/site.css' %}?v=20260821-mobile-3">
+  <link rel="stylesheet" href="{% static 'css/site.css' %}?v=20261126-footer-credit">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":["Plumber","LocalBusiness"],"name":"{{ site_settings.company_name|escapejs }}","telephone":"{{ site_settings.phone|escapejs }}"{% if site_settings.email %},"email":"{{ site_settings.email|escapejs }}"{% endif %},"address":{"@type":"PostalAddress","addressLocality":"{{ site_settings.city|escapejs }}","addressRegion":"Омская область","addressCountry":"RU","streetAddress":"{{ site_settings.address|escapejs }}"},"areaServed":"{{ site_settings.city|escapejs }}","openingHours":"{{ site_settings.opening_hours_schema|escapejs }}","url":"{{ request.scheme }}://{{ request.get_host }}","priceRange":"₽-₽₽"{% if site_settings.avito_link %},"sameAs":["{{ site_settings.avito_link|escapejs }}"]{% endif %}}</script>
 </head>
 <body>
