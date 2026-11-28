@@ -1,0 +1,33 @@
+<section class="section" id="request-without-js">
+  <div class="container">
+    <h2>Оставить заявку</h2>
+    <p>Укажите телефон и опишите задачу — перезвоним и уточним детали выезда. Также можно <a href="{{ phone_href }}">позвонить {{ site_settings.phone }}</a>.</p>
+    <form class="lead-form" action="{% url 'lead_create' %}" method="post">
+      {% csrf_token %}
+      <input type="hidden" name="next" value="{{ request.path }}#request-without-js">
+      <input type="hidden" name="source_page" value="{{ request.path }}">
+      <input type="hidden" name="lead_type" value="general">
+      <input type="hidden" name="form_time" value="{{ global_lead_form.form_time.value }}">
+      <input type="text" name="website" tabindex="-1" autocomplete="off" hidden>
+      <div class="field">
+        <label class="field-label" for="fallback-name">Как к вам обращаться</label>
+        <input id="fallback-name" name="name" autocomplete="name" minlength="2" maxlength="120" required>
+      </div>
+      <div class="field">
+        <label class="field-label" for="fallback-phone">Телефон для связи</label>
+        <input id="fallback-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="32" required>
+      </div>
+      <div class="field">
+        <label class="field-label" for="fallback-problem">Что произошло (необязательно)</label>
+        <textarea id="fallback-problem" name="problem_description" rows="3"></textarea>
+      </div>
+      <div class="field field-consent">
+        <label class="consent-label" for="fallback-consent">
+          <input id="fallback-consent" type="checkbox" name="consent" required>
+          <span>Согласен(на) на <a href="{% url 'pages:consent' %}">обработку персональных данных</a> согласно <a href="{% url 'pages:privacy' %}">политике конфиденциальности</a></span>
+        </label>
+      </div>
+      <button class="btn" type="submit">Отправить заявку</button>
+    </form>
+  </div>
+</section>

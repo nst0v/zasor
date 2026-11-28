@@ -1,0 +1,21 @@
+# REG.RU public document root. Keep built-in www/HTTP redirects disabled in
+# ISPmanager so these rules consolidate page variants in one hop.
+Options -Indexes +FollowSymLinks
+
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
+    RewriteCond %{HTTP_HOST} !^xn--80aafbeghwdm3cxacme\.xn--p1ai$ [NC]
+    RewriteRule ^ https://xn--80aafbeghwdm3cxacme.xn--p1ai%{REQUEST_URI} [R=301,L]
+
+    # REG.RU terminates TLS at the frontend; honor its HTTPS indication too.
+    RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !^https$ [NC]
+    RewriteRule ^ https://xn--80aafbeghwdm3cxacme.xn--p1ai%{REQUEST_URI} [R=301,L]
+</IfModule>

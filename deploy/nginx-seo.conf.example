@@ -1,0 +1,62 @@
+# Фрагменты для ручного объединения с действующим nginx/vhost.
+# /etc/nginx/sites-available/pro4istka — путь из docs/PRODUCTION.md,
+# не подтверждённый текущим аудитом: публичный сервер сообщает Passenger.
+# Сначала установите фактическое приложение, vhost и доступный способ настройки.
+# Это НЕ самостоятельная конфигурация и НЕ файл для include целиком.
+# Сначала сохраните резервную копию действующей конфигурации. Используйте её
+# listen, ssl_certificate, ssl_certificate_key, ACME root/alias и proxy_pass.
+# Не создавайте второй location / или /static/ в том же server: замените текущий.
+# После объединения: sudo nginx -t && sudo systemctl reload nginx.
+
+# 1. В действующем HTTP server (listen 80) перечислите оба имени:
+# server_name xn--80aafbeghwdm3cxacme.xn--p1ai www.xn--80aafbeghwdm3cxacme.xn--p1ai;
+# Оставьте существующий location /.well-known/acme-challenge/ с его root/alias
+# или include Certbot БЕЗ ИЗМЕНЕНИЙ: это исключение для продления сертификата.
+# Не ставьте return на уровне HTTP server: он перехватит и ACME-запросы.
+# Если ACME сейчас задаётся обычным prefix location, используйте ^~:
+# location ^~ /.well-known/acme-challenge/ { ... существующие директивы ... }
+# В этом же HTTP server замените только основной location:
+location / {
+    return 301 https://xn--80aafbeghwdm3cxacme.xn--p1ai$request_uri;
+}
+
+# 2. В ОТДЕЛЬНОМ существующем HTTPS server для www (listen 443 ssl):
+# server_name www.xn--80aafbeghwdm3cxacme.xn--p1ai;
+# Сохраните действующие TLS-директивы. Сертификат должен покрывать www;
+# HTTPS-соединение проверяет сертификат ещё до получения редиректа.
+# Замените его основной location на этот же прямой переход:
+# location / {
+#     return 301 https://xn--80aafbeghwdm3cxacme.xn--p1ai$request_uri;
+# }
+# Если www и основной домен сейчас в одном TLS server, сначала разделите их,
+# сохранив подтверждённые пути сертификатов и прочие действующие настройки.
+# $request_uri сохраняет путь, UTM и yclid; явный hostname исключает :443
+# и цепочку http www -> https www -> https без www.
+
+# 3. В основном HTTPS server:
+# server_name xn--80aafbeghwdm3cxacme.xn--p1ai;
+# Существующий обработчик приложения (proxy_pass/Passenger) оставьте на месте.
+# Добавьте или согласуйте с уже существующими gzip-директивами:
+gzip on;
+gzip_vary on;
+gzip_min_length 1024;
+gzip_comp_level 5;
+gzip_types text/plain text/css text/javascript application/javascript
+           application/json application/ld+json application/xml text/xml
+           image/svg+xml;
+# text/html nginx сжимает автоматически; JPEG/WebP/AVIF/MP4 повторно не сжимать.
+
+# В СУЩЕСТВУЮЩИЙ location /static/ (сохраните его alias/root) добавьте:
+# expires 7d;
+# Не ставьте immutable на всю static: доступны и изменяемые исходные имена.
+# ManifestStaticFilesStorage также создаёт имена с хэшем; длительный immutable
+# допустим для них отдельным подтверждённым правилом, но не для всех файлов.
+# Не добавляйте второй Cache-Control через add_header одновременно с expires.
+# Не применяйте этот кэш к HTML, формам, /admin/, /zayavka/ или всему /media/.
+
+# Необязательный первый этап HSTS, только в основном TLS server после проверки
+# HTTPS на всех публичных страницах. Не включайте includeSubDomains/preload
+# без отдельной проверки всех поддоменов и процедуры отката.
+# add_header Strict-Transport-Security "max-age=86400" always;
+# В nginx add_header в location отменяет унаследованные add_header server;
+# сохраните и проверьте существующие защитные заголовки на HTML И /static/.

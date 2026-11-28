@@ -1,0 +1,72 @@
+{
+  "verified_at_utc": "2026-11-28T12:48:45.436549+00:00",
+  "release": "seo-20261128-7ac89e45c598",
+  "runtime_files_sha256_verified": 139,
+  "environment_preserved": true,
+  "media_path_preserved": true,
+  "static_path_verified": true,
+  "python": "3.12.13",
+  "django": "5.2.19",
+  "database_engine": "django.db.backends.mysql",
+  "database_version": [
+    8,
+    0,
+    25
+  ],
+  "mysql_options": {
+    "charset": "utf8mb4",
+    "init_command": "SET sql_mode='STRICT_TRANS_TABLES'"
+  },
+  "debug": false,
+  "metrica_id": 112393621,
+  "webvisor": false,
+  "counts_after": {
+    "leads": 26,
+    "reviews": 8,
+    "services": 7,
+    "job_examples": 4
+  },
+  "pending_migrations": [],
+  "domain": "xn--80aafbeghwdm3cxacme.xn--p1ai",
+  "hosting": "REG.RU/ISPmanager/Passenger",
+  "host_ip": "31.31.196.9",
+  "backup_directory": "/var/www/u3568610/data/backups/akvagidroservice/seo-20261128T123707Z",
+  "original_source_archive_sha256": "7ac89e45c5983e99a09398a7e851fce2c06ea49b06283516d1b2c063663c2129",
+  "source_cutover_at_utc": "2026-11-28T12:41:37.860787+00:00",
+  "schema_changed": false,
+  "data_restore_performed": false,
+  "staging_get_checks": 18,
+  "local_django_tests": 221,
+  "local_js_tests": 11,
+  "legacy_release_tests": 19,
+  "panel_changes": {
+    "redirect_www": "off_www",
+    "redirect_http": "off",
+    "srv_gzip": "on",
+    "static_extensions_added": [
+      "webp",
+      "avif",
+      "woff",
+      "woff2",
+      "ico"
+    ],
+    "cache_control_max_age": 3888000
+  },
+  "http_rules": "deploy/regru.htaccess",
+  "public_checks": "docs/seo-production-validation-2026-11-28.json",
+  "invalid_lead_validation": {
+    "status": 422,
+    "created_lead": false,
+    "checked_fields": [
+      "consent",
+      "form_time",
+      "name",
+      "phone"
+    ]
+  },
+  "analytics_dashboard_delivery_verified": false,
+  "documentation_updated_after_cutover": true,
+  "backup_integrity_verified": true,
+  "production_env_mode": "0600",
+  "temporary_mysql_credentials_removed": true
+}

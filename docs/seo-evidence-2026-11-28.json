@@ -1,0 +1,4384 @@
+{
+  "checked_at_utc": "2026-11-28T12:09:28.905464+00:00",
+  "method": "Python urllib read-only GET, Accept-Encoding identity; HTML parsed without JavaScript; one request per URL, no form submissions. Timings are simple network observations, not Core Web Vitals.",
+  "robots": {
+    "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/robots.txt",
+    "status": 200,
+    "elapsed_seconds": 0.04,
+    "bytes": 84,
+    "headers": {
+      "content-type": "text/plain",
+      "content-length": "84",
+      "referrer-policy": "same-origin",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "cross-origin-opener-policy": "same-origin"
+    },
+    "body": "User-agent: *\nAllow: /\nSitemap: https://xn--80aafbeghwdm3cxacme.xn--p1ai/sitemap.xml"
+  },
+  "sitemap": {
+    "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/sitemap.xml",
+    "status": 200,
+    "elapsed_seconds": 1.073,
+    "bytes": 2435,
+    "headers": {
+      "content-type": "application/xml",
+      "content-length": "2435",
+      "vary": "Accept-Encoding",
+      "x-robots-tag": "noindex, noodp, noarchive",
+      "referrer-policy": "same-origin",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "cross-origin-opener-policy": "same-origin"
+    },
+    "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\">\n<url><loc>https://xn--80aafbeghwdm3cxacme.xn--p1ai/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url><url><loc>https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url><url><loc>https://xn--80aafbeghwdm3cxacme.xn--p1ai/ceny/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://xn--80aafbeghwdm3cxacme.xn--p1ai/kontakty/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://xn--80aafbeghwdm3cxacme.xn--p1ai/otzyvy/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url><url><loc>https://xn--80aafbeghwdm3cxacme.xn--p1ai/o-kompanii/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url><url><loc>https://xn--80aafbeghwdm3cxacme.xn--p1ai/politika-konfidencialnosti/</loc><changefreq>weekly</changefreq><priority>0.3</priority></url><url><loc>https://xn--80aafbeghwdm3cxacme.xn--p1ai/soglasie-na-obrabotku-personalnyh-dannyh/</loc><changefreq>weekly</changefreq><priority>0.3</priority></url><url><loc>https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/</loc><lastmod>2026-05-12</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url><loc>https://xn--80aafbeghwdm3cxacme.xn--p1ai/mekhanicheskaya-prochistka/</loc><lastmod>2026-05-12</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url><loc>https://xn--80aafbeghwdm3cxacme.xn--p1ai/videoinspetsiya-kanalizacionnyh-trub/</loc><lastmod>2026-05-12</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url><loc>https://xn--80aafbeghwdm3cxacme.xn--p1ai/santehnik-v-kvartire/</loc><lastmod>2026-05-12</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url><loc>https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-kanalizacii/</loc><lastmod>2026-05-12</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url><loc>https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-vodoprovoda-parogeneratorom/</loc><lastmod>2026-05-12</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url><loc>https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-livnevoy-kanalizacii/</loc><lastmod>2026-05-12</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>\n</urlset>\n"
+  },
+  "pages": [
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+      "status": 200,
+      "elapsed_seconds": 0.078,
+      "bytes": 46785,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "46785",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "title": "Прочистка канализации, устранение засоров и сантехник в Омске",
+      "title_length": 61,
+      "description": "Срочный выезд по Омску: устранение засоров, гидродинамическая и механическая прочистка, видеоинспекция, отогрев труб и сантехнические работы.",
+      "description_length": 141,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Прочистка канализации, устранение засоров и сантехнические работы в Омске"
+        },
+        {
+          "tag": "h2",
+          "text": "Вызвать мастера"
+        },
+        {
+          "tag": "h2",
+          "text": "Основные услуги"
+        },
+        {
+          "tag": "h3",
+          "text": "Гидродинамическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Механическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Видеоинспекция канализационных труб"
+        },
+        {
+          "tag": "h3",
+          "text": "Сантехник в квартире"
+        },
+        {
+          "tag": "h3",
+          "text": "Отогрев канализации"
+        },
+        {
+          "tag": "h3",
+          "text": "Отогрев водопровода парогенератором"
+        },
+        {
+          "tag": "h3",
+          "text": "Отогрев ливневой канализации"
+        },
+        {
+          "tag": "h2",
+          "text": "Почему нас выбирают"
+        },
+        {
+          "tag": "h3",
+          "text": "Быстро реагируем"
+        },
+        {
+          "tag": "h3",
+          "text": "Знаем разные объекты"
+        },
+        {
+          "tag": "h3",
+          "text": "Привозим нужную технику"
+        },
+        {
+          "tag": "h3",
+          "text": "Согласовываем цену"
+        },
+        {
+          "tag": "h2",
+          "text": "Как мы работаем"
+        },
+        {
+          "tag": "h2",
+          "text": "Когда нужна помощь"
+        },
+        {
+          "tag": "h3",
+          "text": "Кухонные выпуски"
+        },
+        {
+          "tag": "h3",
+          "text": "Частные дома"
+        },
+        {
+          "tag": "h3",
+          "text": "Коммерческие кухни"
+        },
+        {
+          "tag": "h3",
+          "text": "Наружные трассы"
+        },
+        {
+          "tag": "h2",
+          "text": "Примеры задач"
+        },
+        {
+          "tag": "h3",
+          "text": "Засор на кухни"
+        },
+        {
+          "tag": "h3",
+          "text": "Промёрзший выпуск"
+        },
+        {
+          "tag": "h3",
+          "text": "Диагностика камерой"
+        },
+        {
+          "tag": "h3",
+          "text": "Прочистка стояка"
+        },
+        {
+          "tag": "h2",
+          "text": "Отзывы"
+        },
+        {
+          "tag": "h2",
+          "text": "Вопросы и ответы"
+        },
+        {
+          "tag": "h2",
+          "text": "Примерные цены"
+        },
+        {
+          "tag": "h2",
+          "text": "Механическая прочистка засора"
+        },
+        {
+          "tag": "h2",
+          "text": "Гидродинамическая промывка"
+        },
+        {
+          "tag": "h2",
+          "text": "Видеоинспекция труб"
+        },
+        {
+          "tag": "h2",
+          "text": "Вызов сантехника"
+        },
+        {
+          "tag": "h2",
+          "text": "Отогрев канализации"
+        },
+        {
+          "tag": "h2",
+          "text": "Нужно решить проблему сегодня?"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 839,
+      "html_sha256": "92c05431ced9fcdaacae33186686b8f2c4eae16403a3bfd6c3f3428eec2417fd",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "questions": [
+            "Вы работаете ночью?",
+            "Можно ли вызвать мастера в частный дом?",
+            "Что влияет на цену?",
+            "Вы даете рекомендации после прочистки?",
+            "Нужно ли заранее покупать материалы?",
+            "Можно ли оплатить после выполнения?"
+          ],
+          "content_sha256": "a55ec615bbe07c95b44aadfa5478e27f2f300999363859fa300c71513f18ba12"
+        }
+      ],
+      "image_count": 15,
+      "missing_dimension_content_images": [
+        {
+          "src": "/media/services/Gidrodinamika-v-ofise-300x225.webp",
+          "alt": "Гидродинамическая прочистка",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/mex4istka.jpg",
+          "alt": "Механическая прочистка",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/cf570ada7f5073aeb7c72b42cbbfca20b0664edc.jpg",
+          "alt": "Видеоинспекция канализационных труб",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/ustanovka-santehniki.jpg",
+          "alt": "Сантехник в квартире",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/promerzanie-naruzhnoj-kanalizaczii.webp",
+          "alt": "Отогрев канализации",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/photo_5472199703236646252_y_1.jpg",
+          "alt": "Отогрев водопровода парогенератором",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/23-obledenenie-vodostoka-image_thumb.jpg",
+          "alt": "Отогрев ливневой канализации",
+          "class": "service-card-img",
+          "loading": "lazy"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "class": "brand-logo",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/media/services/Gidrodinamika-v-ofise-300x225.webp",
+          "alt": "Гидродинамическая прочистка",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/mex4istka.jpg",
+          "alt": "Механическая прочистка",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/cf570ada7f5073aeb7c72b42cbbfca20b0664edc.jpg",
+          "alt": "Видеоинспекция канализационных труб",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/ustanovka-santehniki.jpg",
+          "alt": "Сантехник в квартире",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/promerzanie-naruzhnoj-kanalizaczii.webp",
+          "alt": "Отогрев канализации",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/photo_5472199703236646252_y_1.jpg",
+          "alt": "Отогрев водопровода парогенератором",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/23-obledenenie-vodostoka-image_thumb.jpg",
+          "alt": "Отогрев ливневой канализации",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/static/img/work-scenarios/rakovina.aba61def2919.webp",
+          "alt": "Кухонная раковина и канализационный выпуск",
+          "width": "1254",
+          "height": "1254",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/static/img/work-scenarios/house.91e9eab21985.webp",
+          "alt": "Частный дом и машина для обслуживания канализации",
+          "width": "1254",
+          "height": "1254",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/static/img/work-scenarios/commerce.773a2103cb65.webp",
+          "alt": "Прочистка канализации на коммерческой кухне",
+          "width": "1254",
+          "height": "1254",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/static/img/work-scenarios/road.68bc68697e1c.webp",
+          "alt": "Прочистка наружной канализационной трассы",
+          "width": "1254",
+          "height": "1254",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/",
+      "status": 200,
+      "elapsed_seconds": 0.113,
+      "bytes": 21428,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "21428",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "title": "Услуги прочистки канализации и сантехника в Омске",
+      "title_length": 49,
+      "description": "Гидродинамическая и механическая прочистка, видеоинспекция труб, сантехник на дом и отогрев канализации в Омске.",
+      "description_length": 112,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h2",
+          "text": "Гидродинамическая прочистка"
+        },
+        {
+          "tag": "h2",
+          "text": "Механическая прочистка"
+        },
+        {
+          "tag": "h2",
+          "text": "Видеоинспекция канализационных труб"
+        },
+        {
+          "tag": "h2",
+          "text": "Сантехник в квартире"
+        },
+        {
+          "tag": "h2",
+          "text": "Отогрев канализации"
+        },
+        {
+          "tag": "h2",
+          "text": "Отогрев водопровода парогенератором"
+        },
+        {
+          "tag": "h2",
+          "text": "Отогрев ливневой канализации"
+        },
+        {
+          "tag": "h2",
+          "text": "Не знаете, какая услуга нужна?"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 296,
+      "html_sha256": "9d94c8db576e998ed7d4873bd25e7b8eb8e34a8afc2240f91124dea464906796",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        }
+      ],
+      "image_count": 4,
+      "missing_dimension_content_images": [],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/ceny/",
+      "status": 200,
+      "elapsed_seconds": 0.083,
+      "bytes": 26608,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "26608",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "title": "Цены на прочистку канализации и сантехнические работы в Омске",
+      "title_length": 61,
+      "description": "Ориентировочная стоимость прочистки канализации, видеоинспекции, отогрева труб и вызова сантехника в Омске.",
+      "description_length": 107,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/ceny/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/ceny/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Цены на услуги"
+        },
+        {
+          "tag": "h2",
+          "text": "Механическая прочистка засора"
+        },
+        {
+          "tag": "h2",
+          "text": "Гидродинамическая промывка"
+        },
+        {
+          "tag": "h2",
+          "text": "Видеоинспекция труб"
+        },
+        {
+          "tag": "h2",
+          "text": "Вызов сантехника"
+        },
+        {
+          "tag": "h2",
+          "text": "Отогрев канализации"
+        },
+        {
+          "tag": "h2",
+          "text": "Отогрев водопровода парогенератором"
+        },
+        {
+          "tag": "h2",
+          "text": "Отогрев ливневой канализации"
+        },
+        {
+          "tag": "h2",
+          "text": "Что влияет на стоимость"
+        },
+        {
+          "tag": "h2",
+          "text": "Узнать стоимость под вашу задачу"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 369,
+      "html_sha256": "bb01e160ae8c527b236d8b020733b78a7b29b924ad4dda80c0d4678382b32c0e",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        }
+      ],
+      "image_count": 4,
+      "missing_dimension_content_images": [],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/kontakty/",
+      "status": 200,
+      "elapsed_seconds": 0.091,
+      "bytes": 18726,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "18726",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "title": "Контакты службы прочистки канализации в Омске",
+      "title_length": 45,
+      "description": "Адрес, электронная почта, телефон, график работы и форма заявки на прочистку канализации, отогрев труб и вызов сантехника.",
+      "description_length": 122,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/kontakty/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/kontakty/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h2",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h2",
+          "text": "Оставить заявку"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 245,
+      "html_sha256": "61993dc523dd02aed5de8e00c1386fe5a8e91bd406468e8e70a1efd56aa6ebc6",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        }
+      ],
+      "image_count": 4,
+      "missing_dimension_content_images": [],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otzyvy/",
+      "status": 200,
+      "elapsed_seconds": 0.077,
+      "bytes": 21627,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "21627",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "title": "Отзывы клиентов о прочистке канализации в Омске",
+      "title_length": 47,
+      "description": "Отзывы частных и коммерческих клиентов о сантехнических работах, прочистке и диагностике канализации.",
+      "description_length": 101,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otzyvy/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otzyvy/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Отзывы"
+        },
+        {
+          "tag": "h2",
+          "text": "Оставить отзыв"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        },
+        {
+          "tag": "h2",
+          "text": "Ваш отзыв"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 2,
+      "text_words": 342,
+      "html_sha256": "bc609c77c86b0ca2a707ea1656c1dc24598f4631cb817249fcc0cb23312b51ee",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        }
+      ],
+      "image_count": 4,
+      "missing_dimension_content_images": [],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/o-kompanii/",
+      "status": 200,
+      "elapsed_seconds": 0.057,
+      "bytes": 18591,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "18591",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "title": "О компании - аварийная сантехническая служба в Омске",
+      "title_length": 52,
+      "description": "Рассказываем о команде, оборудовании и подходе к прочистке канализации и сантехническим работам в Омске.",
+      "description_length": 104,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/o-kompanii/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/o-kompanii/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "О компании"
+        },
+        {
+          "tag": "h2",
+          "text": "Работаем как аварийная техническая служба"
+        },
+        {
+          "tag": "h2",
+          "text": "Нужен мастер?"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 280,
+      "html_sha256": "d421ff8de0bd337b076ae4a8300c6aa15ea51e374f0b07480722eed3bed47731",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        }
+      ],
+      "image_count": 4,
+      "missing_dimension_content_images": [],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/politika-konfidencialnosti/",
+      "status": 200,
+      "elapsed_seconds": 0.078,
+      "bytes": 26541,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "26541",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "cross-origin-opener-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Политика конфиденциальности",
+      "title_length": 27,
+      "description": "Политика обработки персональных данных посетителей сайта.",
+      "description_length": 57,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/politika-konfidencialnosti/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/politika-konfidencialnosti/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Политика конфиденциальности"
+        },
+        {
+          "tag": "h2",
+          "text": "1. Оператор персональных данных"
+        },
+        {
+          "tag": "h2",
+          "text": "2. Категории обрабатываемых данных"
+        },
+        {
+          "tag": "h2",
+          "text": "3. Цели обработки персональных данных"
+        },
+        {
+          "tag": "h2",
+          "text": "4. Правовое основание обработки"
+        },
+        {
+          "tag": "h2",
+          "text": "5. Состав операций с персональными данными"
+        },
+        {
+          "tag": "h2",
+          "text": "6. Хранение и сроки обработки"
+        },
+        {
+          "tag": "h2",
+          "text": "7. Передача данных третьим лицам"
+        },
+        {
+          "tag": "h2",
+          "text": "8. Права субъекта персональных данных"
+        },
+        {
+          "tag": "h2",
+          "text": "9. Отзыв согласия"
+        },
+        {
+          "tag": "h2",
+          "text": "10. Файлы cookie и аналитика"
+        },
+        {
+          "tag": "h2",
+          "text": "11. Меры по защите персональных данных"
+        },
+        {
+          "tag": "h2",
+          "text": "12. Актуальность политики"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 859,
+      "html_sha256": "e0e59d2d103bc61bc7cc1bab3d95eb7377cf418caefbe0fea4c3d4018894fcdf",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru",
+        "yandex.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        }
+      ],
+      "image_count": 4,
+      "missing_dimension_content_images": [],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/soglasie-na-obrabotku-personalnyh-dannyh/",
+      "status": 200,
+      "elapsed_seconds": 0.066,
+      "bytes": 21593,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "21593",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "title": "Согласие на обработку персональных данных",
+      "title_length": 41,
+      "description": "Условия согласия на обработку персональных данных при отправке форм на сайте.",
+      "description_length": 77,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/soglasie-na-obrabotku-personalnyh-dannyh/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/soglasie-na-obrabotku-personalnyh-dannyh/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Согласие на обработку персональных данных"
+        },
+        {
+          "tag": "h2",
+          "text": "1. Перечень персональных данных"
+        },
+        {
+          "tag": "h2",
+          "text": "2. Цели обработки"
+        },
+        {
+          "tag": "h2",
+          "text": "3. Перечень операций с персональными данными"
+        },
+        {
+          "tag": "h2",
+          "text": "4. Срок действия согласия"
+        },
+        {
+          "tag": "h2",
+          "text": "5. Отзыв согласия"
+        },
+        {
+          "tag": "h2",
+          "text": "6. Последствия отзыва"
+        },
+        {
+          "tag": "h2",
+          "text": "7. Права субъекта персональных данных"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 563,
+      "html_sha256": "2d3dd8a2d8541b45023b3259aecf5e28fb6c7e37f9a572a8e5d642d954ffd2d7",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        }
+      ],
+      "image_count": 4,
+      "missing_dimension_content_images": [],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/",
+      "status": 200,
+      "elapsed_seconds": 0.074,
+      "bytes": 26014,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "26014",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "title": "Гидродинамическая прочистка в Омске",
+      "title_length": 35,
+      "description": "Промываем трубы водой под давлением, удаляем жир, ил, песок и плотные отложения.",
+      "description_length": 80,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Гидродинамическая прочистка канализации в Омске"
+        },
+        {
+          "tag": "h2",
+          "text": "Что входит в работу"
+        },
+        {
+          "tag": "h2",
+          "text": "Когда это нужно"
+        },
+        {
+          "tag": "h2",
+          "text": "Оставить заявку"
+        },
+        {
+          "tag": "h2",
+          "text": "Как проходит работа"
+        },
+        {
+          "tag": "h2",
+          "text": "FAQ по услуге"
+        },
+        {
+          "tag": "h2",
+          "text": "Связанные услуги"
+        },
+        {
+          "tag": "h3",
+          "text": "Механическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Видеоинспекция канализационных труб"
+        },
+        {
+          "tag": "h3",
+          "text": "Сантехник в квартире"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 393,
+      "html_sha256": "e411ef9f9a1e34ba53a2d3f9f9414bef78e85dadb7857581a960feda0f85b1de",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "items": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Услуги",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Гидродинамическая прочистка",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/"
+            }
+          ]
+        },
+        {
+          "type": "Service",
+          "keys": [
+            "@context",
+            "@type",
+            "areaServed",
+            "description",
+            "name",
+            "provider"
+          ]
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "questions": [
+            "Сколько времени занимает работа?",
+            "Назовете цену до начала?"
+          ],
+          "content_sha256": "ce87cb74e8bebc3ccbefb09905fa3e5a6f57d95bf7f4aab422ee144ef4956ad9"
+        }
+      ],
+      "image_count": 5,
+      "missing_dimension_content_images": [
+        {
+          "src": "/media/services/Gidrodinamika-v-ofise-300x225.webp",
+          "alt": "Гидродинамическая прочистка",
+          "class": "service-detail-img",
+          "loading": "lazy"
+        }
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/mekhanicheskaya-prochistka/",
+      "status": 200,
+      "elapsed_seconds": 0.082,
+      "bytes": 25861,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "25861",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "title": "Механическая прочистка в Омске",
+      "title_length": 30,
+      "description": "Устраняем локальные засоры тросовыми машинами и ручным инструментом без лишнего демонтажа.",
+      "description_length": 90,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/mekhanicheskaya-prochistka/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/mekhanicheskaya-prochistka/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Механическая прочистка засоров в Омске"
+        },
+        {
+          "tag": "h2",
+          "text": "Что входит в работу"
+        },
+        {
+          "tag": "h2",
+          "text": "Когда это нужно"
+        },
+        {
+          "tag": "h2",
+          "text": "Оставить заявку"
+        },
+        {
+          "tag": "h2",
+          "text": "Как проходит работа"
+        },
+        {
+          "tag": "h2",
+          "text": "FAQ по услуге"
+        },
+        {
+          "tag": "h2",
+          "text": "Связанные услуги"
+        },
+        {
+          "tag": "h3",
+          "text": "Гидродинамическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Видеоинспекция канализационных труб"
+        },
+        {
+          "tag": "h3",
+          "text": "Сантехник в квартире"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 386,
+      "html_sha256": "785142a8de5ac30917cacac53749c3fd2810c2c24edbe0c62482b3ea585647e4",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "items": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Услуги",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Механическая прочистка",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/mekhanicheskaya-prochistka/"
+            }
+          ]
+        },
+        {
+          "type": "Service",
+          "keys": [
+            "@context",
+            "@type",
+            "areaServed",
+            "description",
+            "name",
+            "provider"
+          ]
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "questions": [
+            "Сколько времени занимает работа?",
+            "Назовете цену до начала?"
+          ],
+          "content_sha256": "ce87cb74e8bebc3ccbefb09905fa3e5a6f57d95bf7f4aab422ee144ef4956ad9"
+        }
+      ],
+      "image_count": 5,
+      "missing_dimension_content_images": [
+        {
+          "src": "/media/services/mex4istka.jpg",
+          "alt": "Механическая прочистка",
+          "class": "service-detail-img",
+          "loading": "lazy"
+        }
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/videoinspetsiya-kanalizacionnyh-trub/",
+      "status": 200,
+      "elapsed_seconds": 0.104,
+      "bytes": 26010,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "26010",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "title": "Видеоинспекция канализационных труб в Омске",
+      "title_length": 43,
+      "description": "Проверяем состояние труб камерой, находим засоры, провалы, трещины и ошибки монтажа.",
+      "description_length": 84,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/videoinspetsiya-kanalizacionnyh-trub/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Видеоинспекция канализационных труб в Омске"
+        },
+        {
+          "tag": "h2",
+          "text": "Что входит в работу"
+        },
+        {
+          "tag": "h2",
+          "text": "Когда это нужно"
+        },
+        {
+          "tag": "h2",
+          "text": "Оставить заявку"
+        },
+        {
+          "tag": "h2",
+          "text": "Как проходит работа"
+        },
+        {
+          "tag": "h2",
+          "text": "FAQ по услуге"
+        },
+        {
+          "tag": "h2",
+          "text": "Связанные услуги"
+        },
+        {
+          "tag": "h3",
+          "text": "Гидродинамическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Механическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Сантехник в квартире"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 377,
+      "html_sha256": "11a325e0958cc21c142eba7d51e2eee8a97d4384decfbfb73779a1b366f836fa",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "items": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Услуги",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Видеоинспекция канализационных труб",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/videoinspetsiya-kanalizacionnyh-trub/"
+            }
+          ]
+        },
+        {
+          "type": "Service",
+          "keys": [
+            "@context",
+            "@type",
+            "areaServed",
+            "description",
+            "name",
+            "provider"
+          ]
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "questions": [
+            "Сколько времени занимает работа?",
+            "Назовете цену до начала?"
+          ],
+          "content_sha256": "ce87cb74e8bebc3ccbefb09905fa3e5a6f57d95bf7f4aab422ee144ef4956ad9"
+        }
+      ],
+      "image_count": 5,
+      "missing_dimension_content_images": [
+        {
+          "src": "/media/services/cf570ada7f5073aeb7c72b42cbbfca20b0664edc.jpg",
+          "alt": "Видеоинспекция канализационных труб",
+          "class": "service-detail-img",
+          "loading": "lazy"
+        }
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/santehnik-v-kvartire/",
+      "status": 200,
+      "elapsed_seconds": 0.077,
+      "bytes": 25619,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "25619",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "title": "Сантехник в квартире в Омске",
+      "title_length": 28,
+      "description": "Устраняем протечки, меняем сифоны, смесители, арматуру, подключаем сантехнику и чистим сливы.",
+      "description_length": 93,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/santehnik-v-kvartire/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/santehnik-v-kvartire/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Сантехник в квартиру в Омске"
+        },
+        {
+          "tag": "h2",
+          "text": "Что входит в работу"
+        },
+        {
+          "tag": "h2",
+          "text": "Когда это нужно"
+        },
+        {
+          "tag": "h2",
+          "text": "Оставить заявку"
+        },
+        {
+          "tag": "h2",
+          "text": "Как проходит работа"
+        },
+        {
+          "tag": "h2",
+          "text": "FAQ по услуге"
+        },
+        {
+          "tag": "h2",
+          "text": "Связанные услуги"
+        },
+        {
+          "tag": "h3",
+          "text": "Гидродинамическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Механическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Видеоинспекция канализационных труб"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 375,
+      "html_sha256": "27305fe7ee22a8098b681fab5f195fc23454b0b33f2566cfa4bed730090edc4a",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "items": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Услуги",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Сантехник в квартире",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/santehnik-v-kvartire/"
+            }
+          ]
+        },
+        {
+          "type": "Service",
+          "keys": [
+            "@context",
+            "@type",
+            "areaServed",
+            "description",
+            "name",
+            "provider"
+          ]
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "questions": [
+            "Сколько времени занимает работа?",
+            "Назовете цену до начала?"
+          ],
+          "content_sha256": "ce87cb74e8bebc3ccbefb09905fa3e5a6f57d95bf7f4aab422ee144ef4956ad9"
+        }
+      ],
+      "image_count": 5,
+      "missing_dimension_content_images": [
+        {
+          "src": "/media/services/ustanovka-santehniki.jpg",
+          "alt": "Сантехник в квартире",
+          "class": "service-detail-img",
+          "loading": "lazy"
+        }
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-kanalizacii/",
+      "status": 200,
+      "elapsed_seconds": 0.073,
+      "bytes": 25677,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "25677",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "title": "Отогрев канализации в Омске",
+      "title_length": 27,
+      "description": "Отогреваем промерзшие участки канализации и помогаем снизить риск повторного замерзания.",
+      "description_length": 88,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-kanalizacii/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-kanalizacii/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Отогрев канализации в Омске"
+        },
+        {
+          "tag": "h2",
+          "text": "Что входит в работу"
+        },
+        {
+          "tag": "h2",
+          "text": "Когда это нужно"
+        },
+        {
+          "tag": "h2",
+          "text": "Оставить заявку"
+        },
+        {
+          "tag": "h2",
+          "text": "Как проходит работа"
+        },
+        {
+          "tag": "h2",
+          "text": "FAQ по услуге"
+        },
+        {
+          "tag": "h2",
+          "text": "Связанные услуги"
+        },
+        {
+          "tag": "h3",
+          "text": "Гидродинамическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Механическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Видеоинспекция канализационных труб"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 377,
+      "html_sha256": "7f3868cf243944692c83525012b02c9a972fcd886b03e83fb171d612a80925c9",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "items": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Услуги",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Отогрев канализации",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-kanalizacii/"
+            }
+          ]
+        },
+        {
+          "type": "Service",
+          "keys": [
+            "@context",
+            "@type",
+            "areaServed",
+            "description",
+            "name",
+            "provider"
+          ]
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "questions": [
+            "Сколько времени занимает работа?",
+            "Назовете цену до начала?"
+          ],
+          "content_sha256": "ce87cb74e8bebc3ccbefb09905fa3e5a6f57d95bf7f4aab422ee144ef4956ad9"
+        }
+      ],
+      "image_count": 5,
+      "missing_dimension_content_images": [
+        {
+          "src": "/media/services/promerzanie-naruzhnoj-kanalizaczii.webp",
+          "alt": "Отогрев канализации",
+          "class": "service-detail-img",
+          "loading": "lazy"
+        }
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-vodoprovoda-parogeneratorom/",
+      "status": 200,
+      "elapsed_seconds": 0.067,
+      "bytes": 26207,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "26207",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "title": "Отогрев водопровода парогенератором в Омске",
+      "title_length": 43,
+      "description": "Отогреваем замерзший водопровод парогенератором — безопасно для труб, без демонтажа.",
+      "description_length": 84,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-vodoprovoda-parogeneratorom/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-vodoprovoda-parogeneratorom/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Отогрев водопровода парогенератором в Омске"
+        },
+        {
+          "tag": "h2",
+          "text": "Что входит в работу"
+        },
+        {
+          "tag": "h2",
+          "text": "Когда это нужно"
+        },
+        {
+          "tag": "h2",
+          "text": "Оставить заявку"
+        },
+        {
+          "tag": "h2",
+          "text": "Как проходит работа"
+        },
+        {
+          "tag": "h2",
+          "text": "FAQ по услуге"
+        },
+        {
+          "tag": "h2",
+          "text": "Связанные услуги"
+        },
+        {
+          "tag": "h3",
+          "text": "Гидродинамическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Механическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Видеоинспекция канализационных труб"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 388,
+      "html_sha256": "d10526cb4ceec98202980fdd701c1cc8272ca6eaea8e3107a4b615ee6bb816d4",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "items": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Услуги",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Отогрев водопровода парогенератором",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-vodoprovoda-parogeneratorom/"
+            }
+          ]
+        },
+        {
+          "type": "Service",
+          "keys": [
+            "@context",
+            "@type",
+            "areaServed",
+            "description",
+            "name",
+            "provider"
+          ]
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "questions": [
+            "Сколько времени занимает работа?",
+            "Назовете цену до начала?"
+          ],
+          "content_sha256": "ce87cb74e8bebc3ccbefb09905fa3e5a6f57d95bf7f4aab422ee144ef4956ad9"
+        }
+      ],
+      "image_count": 5,
+      "missing_dimension_content_images": [
+        {
+          "src": "/media/services/photo_5472199703236646252_y_1.jpg",
+          "alt": "Отогрев водопровода парогенератором",
+          "class": "service-detail-img",
+          "loading": "lazy"
+        }
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-livnevoy-kanalizacii/",
+      "status": 200,
+      "elapsed_seconds": 0.068,
+      "bytes": 25862,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "25862",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "title": "Отогрев ливневой канализации в Омске",
+      "title_length": 36,
+      "description": "Отогреваем промерзшие ливнёвки, восстанавливаем отвод талых и дождевых вод.",
+      "description_length": 75,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-livnevoy-kanalizacii/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-livnevoy-kanalizacii/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Отогрев ливневой канализации в Омске"
+        },
+        {
+          "tag": "h2",
+          "text": "Что входит в работу"
+        },
+        {
+          "tag": "h2",
+          "text": "Когда это нужно"
+        },
+        {
+          "tag": "h2",
+          "text": "Оставить заявку"
+        },
+        {
+          "tag": "h2",
+          "text": "Как проходит работа"
+        },
+        {
+          "tag": "h2",
+          "text": "FAQ по услуге"
+        },
+        {
+          "tag": "h2",
+          "text": "Связанные услуги"
+        },
+        {
+          "tag": "h3",
+          "text": "Гидродинамическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Механическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Видеоинспекция канализационных труб"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 389,
+      "html_sha256": "622ae07b6157c7a13b820f4622f682b5bc49ac77e0c192b16a098d48e83ce4ec",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "items": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Услуги",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Отогрев ливневой канализации",
+              "item": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-livnevoy-kanalizacii/"
+            }
+          ]
+        },
+        {
+          "type": "Service",
+          "keys": [
+            "@context",
+            "@type",
+            "areaServed",
+            "description",
+            "name",
+            "provider"
+          ]
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "questions": [
+            "Сколько времени занимает работа?",
+            "Назовете цену до начала?"
+          ],
+          "content_sha256": "ce87cb74e8bebc3ccbefb09905fa3e5a6f57d95bf7f4aab422ee144ef4956ad9"
+        }
+      ],
+      "image_count": 5,
+      "missing_dimension_content_images": [
+        {
+          "src": "/media/services/23-obledenenie-vodostoka-image_thumb.jpg",
+          "alt": "Отогрев ливневой канализации",
+          "class": "service-detail-img",
+          "loading": "lazy"
+        }
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/?utm_source=seo-audit&utm_medium=diagnostic",
+      "status": 200,
+      "elapsed_seconds": 0.093,
+      "bytes": 46926,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "46926",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "title": "Прочистка канализации, устранение засоров и сантехник в Омске",
+      "title_length": 61,
+      "description": "Срочный выезд по Омску: устранение засоров, гидродинамическая и механическая прочистка, видеоинспекция, отогрев труб и сантехнические работы.",
+      "description_length": 141,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/?utm_source=seo-audit&utm_medium=diagnostic"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Прочистка канализации, устранение засоров и сантехнические работы в Омске"
+        },
+        {
+          "tag": "h2",
+          "text": "Вызвать мастера"
+        },
+        {
+          "tag": "h2",
+          "text": "Основные услуги"
+        },
+        {
+          "tag": "h3",
+          "text": "Гидродинамическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Механическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Видеоинспекция канализационных труб"
+        },
+        {
+          "tag": "h3",
+          "text": "Сантехник в квартире"
+        },
+        {
+          "tag": "h3",
+          "text": "Отогрев канализации"
+        },
+        {
+          "tag": "h3",
+          "text": "Отогрев водопровода парогенератором"
+        },
+        {
+          "tag": "h3",
+          "text": "Отогрев ливневой канализации"
+        },
+        {
+          "tag": "h2",
+          "text": "Почему нас выбирают"
+        },
+        {
+          "tag": "h3",
+          "text": "Быстро реагируем"
+        },
+        {
+          "tag": "h3",
+          "text": "Знаем разные объекты"
+        },
+        {
+          "tag": "h3",
+          "text": "Привозим нужную технику"
+        },
+        {
+          "tag": "h3",
+          "text": "Согласовываем цену"
+        },
+        {
+          "tag": "h2",
+          "text": "Как мы работаем"
+        },
+        {
+          "tag": "h2",
+          "text": "Когда нужна помощь"
+        },
+        {
+          "tag": "h3",
+          "text": "Кухонные выпуски"
+        },
+        {
+          "tag": "h3",
+          "text": "Частные дома"
+        },
+        {
+          "tag": "h3",
+          "text": "Коммерческие кухни"
+        },
+        {
+          "tag": "h3",
+          "text": "Наружные трассы"
+        },
+        {
+          "tag": "h2",
+          "text": "Примеры задач"
+        },
+        {
+          "tag": "h3",
+          "text": "Засор на кухни"
+        },
+        {
+          "tag": "h3",
+          "text": "Промёрзший выпуск"
+        },
+        {
+          "tag": "h3",
+          "text": "Диагностика камерой"
+        },
+        {
+          "tag": "h3",
+          "text": "Прочистка стояка"
+        },
+        {
+          "tag": "h2",
+          "text": "Отзывы"
+        },
+        {
+          "tag": "h2",
+          "text": "Вопросы и ответы"
+        },
+        {
+          "tag": "h2",
+          "text": "Примерные цены"
+        },
+        {
+          "tag": "h2",
+          "text": "Механическая прочистка засора"
+        },
+        {
+          "tag": "h2",
+          "text": "Гидродинамическая промывка"
+        },
+        {
+          "tag": "h2",
+          "text": "Видеоинспекция труб"
+        },
+        {
+          "tag": "h2",
+          "text": "Вызов сантехника"
+        },
+        {
+          "tag": "h2",
+          "text": "Отогрев канализации"
+        },
+        {
+          "tag": "h2",
+          "text": "Нужно решить проблему сегодня?"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 839,
+      "html_sha256": "a55f6898bc1d541eb11c0accc1677ec539b0746a64d188c52ddb8c5a2fa6ed93",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "questions": [
+            "Вы работаете ночью?",
+            "Можно ли вызвать мастера в частный дом?",
+            "Что влияет на цену?",
+            "Вы даете рекомендации после прочистки?",
+            "Нужно ли заранее покупать материалы?",
+            "Можно ли оплатить после выполнения?"
+          ],
+          "content_sha256": "a55ec615bbe07c95b44aadfa5478e27f2f300999363859fa300c71513f18ba12"
+        }
+      ],
+      "image_count": 15,
+      "missing_dimension_content_images": [
+        {
+          "src": "/media/services/Gidrodinamika-v-ofise-300x225.webp",
+          "alt": "Гидродинамическая прочистка",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/mex4istka.jpg",
+          "alt": "Механическая прочистка",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/cf570ada7f5073aeb7c72b42cbbfca20b0664edc.jpg",
+          "alt": "Видеоинспекция канализационных труб",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/ustanovka-santehniki.jpg",
+          "alt": "Сантехник в квартире",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/promerzanie-naruzhnoj-kanalizaczii.webp",
+          "alt": "Отогрев канализации",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/photo_5472199703236646252_y_1.jpg",
+          "alt": "Отогрев водопровода парогенератором",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/23-obledenenie-vodostoka-image_thumb.jpg",
+          "alt": "Отогрев ливневой канализации",
+          "class": "service-card-img",
+          "loading": "lazy"
+        }
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/?etext=seo-audit",
+      "status": 200,
+      "elapsed_seconds": 0.115,
+      "bytes": 46833,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "46833",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "cross-origin-opener-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Прочистка канализации, устранение засоров и сантехник в Омске",
+      "title_length": 61,
+      "description": "Срочный выезд по Омску: устранение засоров, гидродинамическая и механическая прочистка, видеоинспекция, отогрев труб и сантехнические работы.",
+      "description_length": 141,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/?etext=seo-audit"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Прочистка канализации, устранение засоров и сантехнические работы в Омске"
+        },
+        {
+          "tag": "h2",
+          "text": "Вызвать мастера"
+        },
+        {
+          "tag": "h2",
+          "text": "Основные услуги"
+        },
+        {
+          "tag": "h3",
+          "text": "Гидродинамическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Механическая прочистка"
+        },
+        {
+          "tag": "h3",
+          "text": "Видеоинспекция канализационных труб"
+        },
+        {
+          "tag": "h3",
+          "text": "Сантехник в квартире"
+        },
+        {
+          "tag": "h3",
+          "text": "Отогрев канализации"
+        },
+        {
+          "tag": "h3",
+          "text": "Отогрев водопровода парогенератором"
+        },
+        {
+          "tag": "h3",
+          "text": "Отогрев ливневой канализации"
+        },
+        {
+          "tag": "h2",
+          "text": "Почему нас выбирают"
+        },
+        {
+          "tag": "h3",
+          "text": "Быстро реагируем"
+        },
+        {
+          "tag": "h3",
+          "text": "Знаем разные объекты"
+        },
+        {
+          "tag": "h3",
+          "text": "Привозим нужную технику"
+        },
+        {
+          "tag": "h3",
+          "text": "Согласовываем цену"
+        },
+        {
+          "tag": "h2",
+          "text": "Как мы работаем"
+        },
+        {
+          "tag": "h2",
+          "text": "Когда нужна помощь"
+        },
+        {
+          "tag": "h3",
+          "text": "Кухонные выпуски"
+        },
+        {
+          "tag": "h3",
+          "text": "Частные дома"
+        },
+        {
+          "tag": "h3",
+          "text": "Коммерческие кухни"
+        },
+        {
+          "tag": "h3",
+          "text": "Наружные трассы"
+        },
+        {
+          "tag": "h2",
+          "text": "Примеры задач"
+        },
+        {
+          "tag": "h3",
+          "text": "Засор на кухни"
+        },
+        {
+          "tag": "h3",
+          "text": "Промёрзший выпуск"
+        },
+        {
+          "tag": "h3",
+          "text": "Диагностика камерой"
+        },
+        {
+          "tag": "h3",
+          "text": "Прочистка стояка"
+        },
+        {
+          "tag": "h2",
+          "text": "Отзывы"
+        },
+        {
+          "tag": "h2",
+          "text": "Вопросы и ответы"
+        },
+        {
+          "tag": "h2",
+          "text": "Примерные цены"
+        },
+        {
+          "tag": "h2",
+          "text": "Механическая прочистка засора"
+        },
+        {
+          "tag": "h2",
+          "text": "Гидродинамическая промывка"
+        },
+        {
+          "tag": "h2",
+          "text": "Видеоинспекция труб"
+        },
+        {
+          "tag": "h2",
+          "text": "Вызов сантехника"
+        },
+        {
+          "tag": "h2",
+          "text": "Отогрев канализации"
+        },
+        {
+          "tag": "h2",
+          "text": "Нужно решить проблему сегодня?"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 839,
+      "html_sha256": "3b53c59ac21b2adf94ba14ad04d300ae7b51eb929a0762f75c1a04d2fae023f8",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "questions": [
+            "Вы работаете ночью?",
+            "Можно ли вызвать мастера в частный дом?",
+            "Что влияет на цену?",
+            "Вы даете рекомендации после прочистки?",
+            "Нужно ли заранее покупать материалы?",
+            "Можно ли оплатить после выполнения?"
+          ],
+          "content_sha256": "a55ec615bbe07c95b44aadfa5478e27f2f300999363859fa300c71513f18ba12"
+        }
+      ],
+      "image_count": 15,
+      "missing_dimension_content_images": [
+        {
+          "src": "/media/services/Gidrodinamika-v-ofise-300x225.webp",
+          "alt": "Гидродинамическая прочистка",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/mex4istka.jpg",
+          "alt": "Механическая прочистка",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/cf570ada7f5073aeb7c72b42cbbfca20b0664edc.jpg",
+          "alt": "Видеоинспекция канализационных труб",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/ustanovka-santehniki.jpg",
+          "alt": "Сантехник в квартире",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/promerzanie-naruzhnoj-kanalizaczii.webp",
+          "alt": "Отогрев канализации",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/photo_5472199703236646252_y_1.jpg",
+          "alt": "Отогрев водопровода парогенератором",
+          "class": "service-card-img",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/23-obledenenie-vodostoka-image_thumb.jpg",
+          "alt": "Отогрев ливневой канализации",
+          "class": "service-card-img",
+          "loading": "lazy"
+        }
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi",
+      "status": 301,
+      "elapsed_seconds": 0.059,
+      "bytes": 0,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "0",
+        "referrer-policy": "same-origin",
+        "cross-origin-opener-policy": "same-origin",
+        "x-content-type-options": "nosniff",
+        "location": "/uslugi/"
+      },
+      "title": "",
+      "title_length": 0,
+      "description": null,
+      "description_length": 0,
+      "canonical": [],
+      "meta": {},
+      "headings": [],
+      "styles": [],
+      "form_count": 0,
+      "text_words": 0,
+      "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "internal_link_paths": [],
+      "external_link_hosts": [],
+      "json_ld_summary": [],
+      "image_count": 0,
+      "missing_dimension_content_images": [],
+      "script_sources": []
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/__seo-audit-missing-page__/",
+      "status": 404,
+      "elapsed_seconds": 0.113,
+      "bytes": 15801,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "15801",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "title": "Прочистка канализации в Омске",
+      "title_length": 29,
+      "description": "Срочная прочистка канализации, отогрев труб, видеоинспекция и вызов сантехника в Омске.",
+      "description_length": 87,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/__seo-audit-missing-page__/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/__seo-audit-missing-page__/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Страница не найдена"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 185,
+      "html_sha256": "657428995e15acffde023d2ca13d75338b775064c4c2d5ed9af01b3ab719bd01",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        }
+      ],
+      "image_count": 4,
+      "missing_dimension_content_images": [],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/admin/",
+      "status": 200,
+      "elapsed_seconds": 0.029,
+      "bytes": 143,
+      "headers": {
+        "content-type": "text/html",
+        "content-length": "143",
+        "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
+        "cache-control": "no-cache"
+      },
+      "title": "",
+      "title_length": 0,
+      "description": null,
+      "description_length": 0,
+      "canonical": [],
+      "meta": {},
+      "headings": [],
+      "styles": [],
+      "form_count": 0,
+      "text_words": 0,
+      "html_sha256": "5cae7906f3e91261e83c0063ba6b8fbb65b1525b42aa9ea220599ae0fec59f27",
+      "internal_link_paths": [],
+      "external_link_hosts": [],
+      "json_ld_summary": [],
+      "image_count": 0,
+      "missing_dimension_content_images": [],
+      "script_sources": []
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/leads/submit/",
+      "status": 404,
+      "elapsed_seconds": 0.06,
+      "bytes": 15706,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "15706",
+        "vary": "Accept-Encoding",
+        "referrer-policy": "same-origin",
+        "cross-origin-opener-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Прочистка канализации в Омске",
+      "title_length": 29,
+      "description": "Срочная прочистка канализации, отогрев труб, видеоинспекция и вызов сантехника в Омске.",
+      "description_length": 87,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/leads/submit/"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "og:url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/leads/submit/"
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Страница не найдена"
+        },
+        {
+          "tag": "h3",
+          "text": "АкваГидроСервис"
+        },
+        {
+          "tag": "h4",
+          "text": "Услуги"
+        },
+        {
+          "tag": "h4",
+          "text": "Контакты"
+        },
+        {
+          "tag": "h4",
+          "text": "Документы"
+        },
+        {
+          "tag": "h2",
+          "text": "Заявка на выезд мастера"
+        }
+      ],
+      "styles": [
+        {
+          "rel": "stylesheet",
+          "href": "/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit"
+        }
+      ],
+      "form_count": 1,
+      "text_words": 185,
+      "html_sha256": "a24242a3907afeaf091aaca4be731f1026c0fa7cbdc5d1004b04f159ae16d3b8",
+      "internal_link_paths": [
+        "/",
+        "/ceny/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/kontakty/",
+        "/mekhanicheskaya-prochistka/",
+        "/o-kompanii/",
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otzyvy/",
+        "/politika-konfidencialnosti/",
+        "/santehnik-v-kvartire/",
+        "/soglasie-na-obrabotku-personalnyh-dannyh/",
+        "/uslugi/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "external_link_hosts": [
+        "webprizma.ru",
+        "www.avito.ru"
+      ],
+      "json_ld_summary": [
+        {
+          "type": [
+            "Plumber",
+            "LocalBusiness"
+          ],
+          "keys": [
+            "@context",
+            "@type",
+            "address",
+            "areaServed",
+            "name",
+            "openingHours",
+            "priceRange",
+            "url"
+          ]
+        }
+      ],
+      "image_count": 4,
+      "missing_dimension_content_images": [],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.097efc6b3f99.js?v=20260908-metrica-1"
+      ]
+    },
+    {
+      "url": "http://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+      "status": 301,
+      "elapsed_seconds": 0.024,
+      "bytes": 162,
+      "headers": {
+        "content-type": "text/html",
+        "content-length": "162",
+        "location": "https://xn--80aafbeghwdm3cxacme.xn--p1ai:443/"
+      },
+      "title": "301 Moved Permanently",
+      "title_length": 21,
+      "description": null,
+      "description_length": 0,
+      "canonical": [],
+      "meta": {},
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "301 Moved Permanently"
+        }
+      ],
+      "styles": [],
+      "form_count": 0,
+      "text_words": 7,
+      "html_sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+      "internal_link_paths": [],
+      "external_link_hosts": [],
+      "json_ld_summary": [],
+      "image_count": 0,
+      "missing_dimension_content_images": [],
+      "script_sources": []
+    },
+    {
+      "url": "https://www.xn--80aafbeghwdm3cxacme.xn--p1ai/",
+      "status": 301,
+      "elapsed_seconds": 0.027,
+      "bytes": 162,
+      "headers": {
+        "content-type": "text/html",
+        "content-length": "162",
+        "location": "http://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+      },
+      "title": "301 Moved Permanently",
+      "title_length": 21,
+      "description": null,
+      "description_length": 0,
+      "canonical": [],
+      "meta": {},
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "301 Moved Permanently"
+        }
+      ],
+      "styles": [],
+      "form_count": 0,
+      "text_words": 7,
+      "html_sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+      "internal_link_paths": [],
+      "external_link_hosts": [],
+      "json_ld_summary": [],
+      "image_count": 0,
+      "missing_dimension_content_images": [],
+      "script_sources": []
+    },
+    {
+      "url": "http://www.xn--80aafbeghwdm3cxacme.xn--p1ai/",
+      "status": 301,
+      "elapsed_seconds": 0.02,
+      "bytes": 162,
+      "headers": {
+        "content-type": "text/html",
+        "content-length": "162",
+        "location": "https://www.xn--80aafbeghwdm3cxacme.xn--p1ai:443/"
+      },
+      "title": "301 Moved Permanently",
+      "title_length": 21,
+      "description": null,
+      "description_length": 0,
+      "canonical": [],
+      "meta": {},
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "301 Moved Permanently"
+        }
+      ],
+      "styles": [],
+      "form_count": 0,
+      "text_words": 7,
+      "html_sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+      "internal_link_paths": [],
+      "external_link_hosts": [],
+      "json_ld_summary": [],
+      "image_count": 0,
+      "missing_dimension_content_images": [],
+      "script_sources": []
+    }
+  ],
+  "additional_link_targets": [],
+  "assets": [
+    {
+      "url": "https://mc.yandex.ru/watch/112393621",
+      "status": 302,
+      "elapsed_seconds": 0.038,
+      "bytes": 0,
+      "headers": {
+        "expires": "Sat, 28-Nov-2026 12:09:28 GMT",
+        "location": "/watch/112393621/1?redirnss=1",
+        "last-modified": "Sat, 28-Nov-2026 12:09:28 GMT",
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "private, no-cache, no-store, must-revalidate, max-age=0"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/23-obledenenie-vodostoka-image_thumb.jpg",
+      "status": 200,
+      "elapsed_seconds": 0.03,
+      "bytes": 20520,
+      "headers": {
+        "content-type": "image/jpeg",
+        "content-length": "20520",
+        "last-modified": "Tue, 19 May 2026 15:13:25 GMT",
+        "etag": "\"6a0c7e15-5028\"",
+        "expires": "Tue, 12 Jan 2027 12:09:28 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/Gidrodinamika-v-ofise-300x225.webp",
+      "status": 200,
+      "elapsed_seconds": 0.052,
+      "bytes": 6794,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "6794",
+        "last-modified": "Tue, 19 May 2026 15:13:25 GMT",
+        "etag": "\"1a8a-6522d1edbef40\""
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/cf570ada7f5073aeb7c72b42cbbfca20b0664edc.jpg",
+      "status": 200,
+      "elapsed_seconds": 0.043,
+      "bytes": 44052,
+      "headers": {
+        "content-type": "image/jpeg",
+        "content-length": "44052",
+        "last-modified": "Tue, 19 May 2026 15:13:25 GMT",
+        "etag": "\"6a0c7e15-ac14\"",
+        "expires": "Tue, 12 Jan 2027 12:09:28 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/mex4istka.jpg",
+      "status": 200,
+      "elapsed_seconds": 0.042,
+      "bytes": 114455,
+      "headers": {
+        "content-type": "image/jpeg",
+        "content-length": "114455",
+        "last-modified": "Tue, 19 May 2026 15:13:25 GMT",
+        "etag": "\"6a0c7e15-1bf17\"",
+        "expires": "Tue, 12 Jan 2027 12:09:28 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/photo_5472199703236646252_y_1.jpg",
+      "status": 200,
+      "elapsed_seconds": 0.048,
+      "bytes": 85461,
+      "headers": {
+        "content-type": "image/jpeg",
+        "content-length": "85461",
+        "last-modified": "Tue, 19 May 2026 15:13:25 GMT",
+        "etag": "\"6a0c7e15-14dd5\"",
+        "expires": "Tue, 12 Jan 2027 12:09:28 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/promerzanie-naruzhnoj-kanalizaczii.webp",
+      "status": 200,
+      "elapsed_seconds": 0.073,
+      "bytes": 83602,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "83602",
+        "last-modified": "Tue, 19 May 2026 15:13:25 GMT",
+        "etag": "\"14692-6522d1edbef40\""
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/ustanovka-santehniki.jpg",
+      "status": 200,
+      "elapsed_seconds": 0.034,
+      "bytes": 49041,
+      "headers": {
+        "content-type": "image/jpeg",
+        "content-length": "49041",
+        "last-modified": "Tue, 19 May 2026 15:13:25 GMT",
+        "etag": "\"6a0c7e15-bf91\"",
+        "expires": "Tue, 12 Jan 2027 12:09:28 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit",
+      "status": 200,
+      "elapsed_seconds": 0.044,
+      "bytes": 97850,
+      "headers": {
+        "content-type": "text/css",
+        "content-length": "97850",
+        "last-modified": "Thu, 26 Nov 2026 11:49:31 GMT",
+        "vary": "Accept-Encoding",
+        "etag": "\"6b081ccb-17e3a\"",
+        "expires": "Tue, 12 Jan 2027 12:09:28 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/avito-mark.80f9732199ce.png",
+      "status": 200,
+      "elapsed_seconds": 0.047,
+      "bytes": 21881,
+      "headers": {
+        "content-type": "image/png",
+        "content-length": "21881",
+        "last-modified": "Sun, 15 Nov 2026 22:50:48 GMT",
+        "etag": "\"6afa3748-5579\"",
+        "expires": "Tue, 12 Jan 2027 12:09:28 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/logo.fd7b3adeac59.png",
+      "status": 200,
+      "elapsed_seconds": 0.045,
+      "bytes": 14533,
+      "headers": {
+        "content-type": "image/png",
+        "content-length": "14533",
+        "last-modified": "Sun, 15 Nov 2026 22:50:48 GMT",
+        "etag": "\"6afa3748-38c5\"",
+        "expires": "Tue, 12 Jan 2027 12:09:28 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/work-scenarios/commerce.773a2103cb65.webp",
+      "status": 200,
+      "elapsed_seconds": 0.143,
+      "bytes": 426622,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "426622",
+        "last-modified": "Sun, 15 Nov 2026 22:50:48 GMT",
+        "etag": "\"6827e-660587e0e3a7f\""
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/work-scenarios/house.91e9eab21985.webp",
+      "status": 200,
+      "elapsed_seconds": 0.13,
+      "bytes": 341112,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "341112",
+        "last-modified": "Sun, 15 Nov 2026 22:50:48 GMT",
+        "etag": "\"53478-660587e0e78ff\""
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/work-scenarios/rakovina.aba61def2919.webp",
+      "status": 200,
+      "elapsed_seconds": 0.106,
+      "bytes": 151144,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "151144",
+        "last-modified": "Sun, 15 Nov 2026 22:50:48 GMT",
+        "etag": "\"24e68-660587e0e7517\""
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/work-scenarios/road.68bc68697e1c.webp",
+      "status": 200,
+      "elapsed_seconds": 0.156,
+      "bytes": 531618,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "531618",
+        "last-modified": "Sun, 15 Nov 2026 22:50:48 GMT",
+        "etag": "\"81ca2-660587e0e424f\""
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/js/metrica.c01a57f50655.js",
+      "status": 200,
+      "elapsed_seconds": 0.035,
+      "bytes": 1282,
+      "headers": {
+        "content-type": "application/javascript",
+        "content-length": "1282",
+        "last-modified": "Thu, 26 Nov 2026 11:49:31 GMT",
+        "vary": "Accept-Encoding",
+        "etag": "\"6b081ccb-502\"",
+        "expires": "Tue, 12 Jan 2027 12:09:28 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/js/site.097efc6b3f99.js?v=20260908-metrica-1",
+      "status": 200,
+      "elapsed_seconds": 0.036,
+      "bytes": 13304,
+      "headers": {
+        "content-type": "application/javascript",
+        "content-length": "13304",
+        "last-modified": "Thu, 26 Nov 2026 11:49:31 GMT",
+        "vary": "Accept-Encoding",
+        "etag": "\"6b081ccb-33f8\"",
+        "expires": "Tue, 12 Jan 2027 12:09:28 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    }
+  ],
+  "limitations": [
+    "No authenticated Yandex Webmaster/Search Console/Metrica/Direct data accessed.",
+    "No field CWV or verified ranking positions.",
+    "Index coverage cannot be established from site: search alone."
+  ],
+  "css_dependency_assets": [
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/hero-service-van.71aec8821816.webp",
+      "status": 200,
+      "bytes": 60594,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "60594",
+        "etag": "\"ecb2-660587e0f0987\""
+      }
+    }
+  ],
+  "lighthouse_mobile": {
+    "lighthouse_version": "13.6.0",
+    "fetch_time_utc": "2026-11-28T12:11:06.878Z",
+    "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+    "environment": {
+      "networkUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36",
+      "hostUserAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "benchmarkIndex": 3190.5,
+      "credits": {
+        "axe-core": "4.14.0"
+      }
+    },
+    "form_factor": "mobile",
+    "throttling_method": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "category_scores": {
+      "performance": 0.99,
+      "accessibility": 0.97,
+      "best-practices": 0.77,
+      "seo": 1
+    },
+    "metrics": {
+      "first-contentful-paint": {
+        "numericValue": 998.013,
+        "numericUnit": "millisecond",
+        "displayValue": "1.0 s",
+        "score": 1
+      },
+      "largest-contentful-paint": {
+        "numericValue": 998.013,
+        "numericUnit": "millisecond",
+        "displayValue": "1.0 s",
+        "score": 1
+      },
+      "speed-index": {
+        "numericValue": 1203.7521343741503,
+        "numericUnit": "millisecond",
+        "displayValue": "1.2 s",
+        "score": 1
+      },
+      "total-blocking-time": {
+        "numericValue": 125,
+        "numericUnit": "millisecond",
+        "displayValue": "130 ms",
+        "score": 0.96
+      },
+      "cumulative-layout-shift": {
+        "numericValue": 0,
+        "numericUnit": "unitless",
+        "displayValue": "0",
+        "score": 1
+      },
+      "interactive": {
+        "numericValue": 2260.61,
+        "numericUnit": "millisecond",
+        "displayValue": "2.3 s",
+        "score": 0.99
+      },
+      "total-byte-weight": {
+        "numericValue": 1548196,
+        "numericUnit": "byte",
+        "displayValue": "Total size was 1,512 KiB",
+        "score": 1
+      }
+    },
+    "warnings": [],
+    "interpretation": "One laboratory navigation of the live homepage before repository changes. TBT is not INP. Scores are not field CWV or ranking signals.",
+    "command": "CHROME_PATH=/opt/google/chrome/chrome npx lighthouse https://xn--80aafbeghwdm3cxacme.xn--p1ai/ --chrome-flags=\"--headless --no-sandbox --disable-dev-shm-usage\" --only-categories=performance,accessibility,best-practices,seo --output=json",
+    "findings": {
+      "color-contrast": {
+        "score": 0,
+        "displayValue": null,
+        "items": [
+          {
+            "node": {
+              "selector": "header.site-header > div.container > button.burger > small.burger-label",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #6366f1, background color: #ffffff, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          },
+          {
+            "node": {
+              "selector": "main > section.section > div.container > p",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #64748b, background color: #f5f3ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          },
+          {
+            "node": {
+              "selector": "div.container > article.card > div.card-actions > button.card-actions-trigger",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #6366f1, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          },
+          {
+            "node": {
+              "selector": "div.container > article.card > div.card-actions > button.card-actions-trigger",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #6366f1, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          },
+          {
+            "node": {
+              "selector": "div.container > article.card > div.card-actions > button.card-actions-trigger",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #6366f1, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          },
+          {
+            "node": {
+              "selector": "div.container > article.card > div.card-actions > button.card-actions-trigger",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #6366f1, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          },
+          {
+            "node": {
+              "selector": "div.container > article.card > div.card-actions > button.card-actions-trigger",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #6366f1, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          },
+          {
+            "node": {
+              "selector": "div.container > article.card > div.card-actions > button.card-actions-trigger",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #6366f1, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          },
+          {
+            "node": {
+              "selector": "div.container > article.card > div.card-actions > button.card-actions-trigger",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #6366f1, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          },
+          {
+            "node": {
+              "selector": "section.section > div.container > div > span.workflow-kicker",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.07 (foreground color: #6366f1, background color: #f5f3ff, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          }
+        ]
+      },
+      "cache-insight": {
+        "score": 0.5,
+        "displayValue": "Est savings of 215 KiB",
+        "items": [
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/promerzanie-naruzhnoj-kanalizaczii.webp",
+            "cacheLifetimeMs": 0,
+            "totalBytes": 83839,
+            "wastedBytes": 83839
+          },
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/hero-service-van.71aec8821816.webp",
+            "cacheLifetimeMs": 0,
+            "totalBytes": 60804,
+            "wastedBytes": 60804
+          },
+          {
+            "url": "https://mc.yandex.ru/metrika/tag.js?id=112393621",
+            "cacheLifetimeMs": 3600000,
+            "totalBytes": 71548,
+            "wastedBytes": 57238.4
+          },
+          {
+            "url": "https://mc.yandex.ru/metrika/tag_phono.js",
+            "cacheLifetimeMs": 3600000,
+            "totalBytes": 13697,
+            "wastedBytes": 10957.6
+          },
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/Gidrodinamika-v-ofise-300x225.webp",
+            "cacheLifetimeMs": 0,
+            "totalBytes": 6939,
+            "wastedBytes": 6939
+          },
+          {
+            "url": "https://mc.yandex.ru/metrika/advert.gif",
+            "cacheLifetimeMs": 3600000,
+            "totalBytes": 430,
+            "wastedBytes": 344
+          }
+        ]
+      },
+      "image-delivery-insight": {
+        "score": 0.5,
+        "displayValue": "Est savings of 212 KiB",
+        "items": [
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/mex4istka.jpg",
+            "totalBytes": 114455,
+            "wastedBytes": 90927,
+            "node": {
+              "selector": "section.section > div.container > article.card > img.service-card-img"
+            }
+          },
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/photo_5472199703236646252_y_1.jpg",
+            "totalBytes": 85461,
+            "wastedBytes": 55294,
+            "node": {
+              "selector": "section.section > div.container > article.card > img.service-card-img"
+            }
+          },
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/promerzanie-naruzhnoj-kanalizaczii.webp",
+            "totalBytes": 83602,
+            "wastedBytes": 32731,
+            "node": {
+              "selector": "section.section > div.container > article.card > img.service-card-img"
+            }
+          },
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/ustanovka-santehniki.jpg",
+            "totalBytes": 49041,
+            "wastedBytes": 14754,
+            "node": {
+              "selector": "section.section > div.container > article.card > img.service-card-img"
+            }
+          },
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/logo.fd7b3adeac59.png",
+            "totalBytes": 14533,
+            "wastedBytes": 13725,
+            "node": {
+              "selector": "header.site-header > div.container > a.brand > img.brand-logo"
+            }
+          },
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/cf570ada7f5073aeb7c72b42cbbfca20b0664edc.jpg",
+            "totalBytes": 44052,
+            "wastedBytes": 9588,
+            "node": {
+              "selector": "section.section > div.container > article.card > img.service-card-img"
+            }
+          }
+        ]
+      },
+      "render-blocking-insight": {
+        "score": 0.5,
+        "displayValue": null,
+        "items": [
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/css/site.093d6bb2d9ba.css?v=20261126-footer-credit",
+            "totalBytes": 18639,
+            "wastedMs": 165
+          }
+        ]
+      },
+      "total-byte-weight": {
+        "score": 1,
+        "displayValue": "Total size was 1,512 KiB",
+        "items": [
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/examples/videos/5192925389999081697.mp4",
+            "totalBytes": 541326
+          },
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/examples/videos/5368641719078251489.mp4",
+            "totalBytes": 393831
+          },
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/mex4istka.jpg",
+            "totalBytes": 114751
+          },
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/photo_5472199703236646252_y_1.jpg",
+            "totalBytes": 85729
+          },
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/promerzanie-naruzhnoj-kanalizaczii.webp",
+            "totalBytes": 83839
+          },
+          {
+            "url": "https://mc.yandex.ru/metrika/tag.js?id=112393621",
+            "totalBytes": 71548
+          },
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/hero-service-van.71aec8821816.webp",
+            "totalBytes": 60804
+          },
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/ustanovka-santehniki.jpg",
+            "totalBytes": 49263
+          },
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/cf570ada7f5073aeb7c72b42cbbfca20b0664edc.jpg",
+            "totalBytes": 44274
+          },
+          {
+            "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/avito-mark.80f9732199ce.png",
+            "totalBytes": 22075
+          }
+        ]
+      },
+      "third_party_cookies": {
+        "score": 0,
+        "displayValue": "6 cookies found",
+        "interpretation": "Third-party cookies from analytics, not proof of a search penalty."
+      }
+    }
+  },
+  "compression_probe": {
+    "request": "HEAD with Accept-Encoding: gzip, br",
+    "html_content_encoding": "gzip",
+    "css_content_encoding": "gzip",
+    "brotli_observed": false,
+    "note": "No brotli response in this probe; gzip works."
+  },
+  "redirect_chains": [
+    {
+      "input": "https://www.xn--80aafbeghwdm3cxacme.xn--p1ai/",
+      "steps": [
+        {
+          "status": 301,
+          "location": "http://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+        },
+        {
+          "status": 301,
+          "location": "https://xn--80aafbeghwdm3cxacme.xn--p1ai:443/"
+        },
+        {
+          "status": 200
+        }
+      ],
+      "checked_with": "curl -I -L"
+    }
+  ],
+  "pagespeed_api": {
+    "status": 429,
+    "error": "RESOURCE_EXHAUSTED; daily quota for unauthenticated/shared project exceeded. Used local Lighthouse instead."
+  },
+  "search_visibility_probe": {
+    "queries": [
+      "site:аквагидросервис.рф",
+      "site:xn--80aafbeghwdm3cxacme.xn--p1ai",
+      "\"АкваГидроСервис\" \"Омск\"",
+      "\"аквагидросервис.рф\""
+    ],
+    "observation": "The available web search returned no target-site results for these queries.",
+    "interpretation": "This does not establish zero indexed pages. The supplied Webmaster screenshot reports impressions/clicks and a homepage URL. Authenticated index exports are required."
+  },
+  "competitor_comparison": {
+    "method": "Read public commercial pages discovered through web search; not a measurement of Yandex/Google ranking positions. Statements below describe published site content, not independently verified service capabilities.",
+    "pages": [
+      {
+        "name": "КаналАква",
+        "url": "https://kanalaqua.ru/",
+        "observed": [
+          "Service navigation includes clogged plumbing fixtures, storm drains, pumps, plumbing repairs and thawing.",
+          "Homepage publishes starting prices for apartment, electromechanical and hydrodynamic cleaning; emergency/night offer and named client companies."
+        ],
+        "action_for_target": "Add a factual service-specific price block and real documented completed work; do not copy competitors’ service promises."
+      },
+      {
+        "name": "Прочистка.ру, Омск",
+        "url": "https://omsk.prochistka.ru/",
+        "observed": [
+          "Separate landing pages by object and problem, including private homes, restaurants, outdoor pipes and storm drains.",
+          "Navigation includes prices, cooperation, blog and reviews."
+        ],
+        "action_for_target": "Prioritize useful object-specific pages only after demand is measured and actual service capability is confirmed."
+      },
+      {
+        "name": "ГидроКанал, Омск",
+        "url": "https://hydrokanal.ru/omsk/",
+        "observed": [
+          "Service pages for mechanical, hydrodynamic, outdoor/storm drain cleaning and diagnostics.",
+          "Homepage separates object types and publishes example starting prices, equipment/process details.",
+          "Price block on the Omsk page mentions MKAD: competitor content also contains localization errors."
+        ],
+        "action_for_target": "Explain equipment/process and price composition with local Omsk conditions; avoid template geography errors."
+      },
+      {
+        "name": "Засор Омск Сервис",
+        "url": "https://zasor.omsk-services.ru/",
+        "observed": [
+          "Homepage states operation since 2009 and describes equipment brands and pipeline limits.",
+          "Links cover concrete, construction debris, tile glue and other specific blockage materials; offers an informational letter for companies."
+        ],
+        "action_for_target": "Publish only owner-confirmed experience/equipment data and a factual business service proposal with working examples."
+      }
+    ]
+  },
+  "redaction_note": "Company telephone/email/street-address values removed from retained JSON-LD; no cookies, form submissions, lead data or authenticated analytics exported.",
+  "official_guidance_checked": [
+    {
+      "url": "https://developers.google.com/search/updates#may-2026",
+      "observation": "May 8, 2026 update states FAQ rich results no longer appear starting May 7, 2026; June 15 notes removal of corresponding documentation. Do not promise FAQ rich snippets."
+    },
+    {
+      "url": "https://yandex.ru/support/webmaster/ru/robot-workings/clean-param",
+      "observation": "Clean-param can consolidate non-content query variants; UTM tracking parameters may be removed automatically. Absence of an explicit UTM Clean-param rule is not a proven indexing blocker."
+    }
+  ],
+  "content_verification": {
+    "date": "2026-11-28",
+    "method": "Read-only GET /otzyvy/; exact text comparison with review literals in seed_site.py; no review author data stored.",
+    "seed_review_text_matches": 6,
+    "total_seed_review_texts": 6,
+    "interpretation": "Text match does not establish whether reviews are genuine."
+  }
+}

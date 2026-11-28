@@ -253,10 +253,19 @@ function initLeadSheet() {
       });
       const data = await response.json();
       if (!response.ok || !data.ok) {
+        if (typeof data.form_time === "string") {
+          const timingField = form.elements.namedItem("form_time");
+          if (timingField) {
+            // Keep the user's fields intact; retries always require a click.
+            // Also update reset's value so success cannot restore an old token.
+            timingField.value = data.form_time;
+            timingField.defaultValue = data.form_time;
+          }
+        }
         showErrors(data.errors);
         showStatus(data.message || "Не удалось отправить заявку. Проверьте поля формы.", "error");
-        const firstInvalid = form.querySelector('[aria-invalid="true"]');
-        firstInvalid?.focus();
+        const firstInvalid = form.querySelector('[aria-invalid="true"]:not([type="hidden"])');
+        (firstInvalid || status)?.focus();
         return;
       }
 

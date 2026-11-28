@@ -1,11 +1,12 @@
 {% extends "base.html" %}
-{% load static %}
+{% load static seo_tags %}
+{% block preload %}<link rel="preload" as="image" type="image/webp" href="{% static 'img/hero-service-van.webp' %}" fetchpriority="high">{% endblock %}
 {% block content %}
 <section class="hero">
   <div class="container hero-grid">
     <div class="hero-copy">
       <div class="eyebrow">Омск и область · аварийный выезд</div>
-      <h1>Прочистка канализации, устранение засоров и сантехнические работы в Омске</h1>
+      <h1>Прочистка канализации и устранение засоров в Омске</h1>
       <p class="lead">Устраняем засоры, промываем трубы оборудованием, делаем видеоинспекцию и отогреваем канализацию. Быстро выезжаем, называем цену до начала работ, оставляем после себя порядок.</p>
       <div class="hero-actions">
         <button type="button" class="btn" data-open-sheet="lead" data-lead-type="general">Оставить заявку</button>
@@ -29,7 +30,7 @@
         <div class="hero-panel-cta__copy">
           <span class="hero-panel-cta__label">Заявка на выезд</span>
           <h2>Вызвать мастера</h2>
-          <p>Опишите проблему — перезвоним, уточним детали и назовём стоимость до выезда.</p>
+          <p>Опишите проблему — перезвоним, уточним детали и назовём ориентир по стоимости до выезда.</p>
         </div>
         <button type="button" class="btn btn-wide hero-panel-cta__button" data-open-sheet="lead" data-lead-type="general">
           <span>Оставить заявку</span>
@@ -66,13 +67,13 @@
     {% for service in services %}
       <article class="card service-card">
         {% if service.image %}
-        <img src="{{ service.image.url }}" alt="{{ service.title }}" class="service-card-img" loading="lazy">
+        <img src="{{ service.image.url }}" alt="{{ service.title }}" class="service-card-img" width="1600" height="900" loading="lazy" decoding="async">
         {% else %}
         <div class="photo-placeholder"></div>
         {% endif %}
-        <h3>{{ service.title }}</h3>
+        <h3><a href="{{ service.get_absolute_url }}">{{ service.title }}</a></h3>
         <p>{{ service.short_description }}</p>
-        <div class="card-actions"><a href="{{ service.get_absolute_url }}">Подробнее</a><button type="button" class="card-actions-trigger" data-open-sheet="lead" data-lead-type="service" data-lead-service="{{ service.pk }}" data-sheet-title="Заявка: {{ service.title }}" data-sheet-subtitle="Кратко опишите объект и симптомы — подготовим нужное оборудование.">Оставить заявку</button></div>
+        <div class="card-actions"><a href="{{ service.get_absolute_url }}" aria-label="Об услуге: {{ service.title }}">Об услуге</a><button type="button" class="card-actions-trigger" data-open-sheet="lead" data-lead-type="service" data-lead-service="{{ service.pk }}" data-sheet-title="Заявка: {{ service.title }}" data-sheet-subtitle="Кратко опишите объект и симптомы — подготовим нужное оборудование.">Оставить заявку</button></div>
       </article>
     {% endfor %}
   </div>
@@ -158,19 +159,19 @@
     </div>
     <div class="work-preview">
       <article class="work-scenario-card">
-        <div class="work-scenario-media"><img src="{% static 'img/work-scenarios/rakovina.webp' %}" alt="Кухонная раковина и канализационный выпуск" width="1254" height="1254" loading="lazy" decoding="async"></div>
+        <div class="work-scenario-media"><img src="{% static 'img/work-scenarios/rakovina-640.webp' %}" srcset="{% static 'img/work-scenarios/rakovina-320.webp' %} 320w, {% static 'img/work-scenarios/rakovina-640.webp' %} 640w, {% static 'img/work-scenarios/rakovina.webp' %} 1254w" sizes="(max-width: 640px) calc(100vw - 62px), (max-width: 1000px) calc((100vw - 78px) / 2), 280px" alt="Кухонная раковина и канализационный выпуск" width="1254" height="1254" loading="lazy" decoding="async"></div>
         <div class="work-scenario-caption"><h3>Кухонные выпуски</h3></div>
       </article>
       <article class="work-scenario-card">
-        <div class="work-scenario-media"><img src="{% static 'img/work-scenarios/house.webp' %}" alt="Частный дом и машина для обслуживания канализации" width="1254" height="1254" loading="lazy" decoding="async"></div>
+        <div class="work-scenario-media"><img src="{% static 'img/work-scenarios/house-640.webp' %}" srcset="{% static 'img/work-scenarios/house-320.webp' %} 320w, {% static 'img/work-scenarios/house-640.webp' %} 640w, {% static 'img/work-scenarios/house.webp' %} 1254w" sizes="(max-width: 640px) calc(100vw - 62px), (max-width: 1000px) calc((100vw - 78px) / 2), 280px" alt="Частный дом и машина для обслуживания канализации" width="1254" height="1254" loading="lazy" decoding="async"></div>
         <div class="work-scenario-caption"><h3>Частные дома</h3></div>
       </article>
       <article class="work-scenario-card">
-        <div class="work-scenario-media"><img src="{% static 'img/work-scenarios/commerce.webp' %}" alt="Прочистка канализации на коммерческой кухне" width="1254" height="1254" loading="lazy" decoding="async"></div>
+        <div class="work-scenario-media"><img src="{% static 'img/work-scenarios/commerce-640.webp' %}" srcset="{% static 'img/work-scenarios/commerce-320.webp' %} 320w, {% static 'img/work-scenarios/commerce-640.webp' %} 640w, {% static 'img/work-scenarios/commerce.webp' %} 1254w" sizes="(max-width: 640px) calc(100vw - 62px), (max-width: 1000px) calc((100vw - 78px) / 2), 280px" alt="Прочистка канализации на коммерческой кухне" width="1254" height="1254" loading="lazy" decoding="async"></div>
         <div class="work-scenario-caption"><h3>Коммерческие кухни</h3></div>
       </article>
       <article class="work-scenario-card">
-        <div class="work-scenario-media"><img src="{% static 'img/work-scenarios/road.webp' %}" alt="Прочистка наружной канализационной трассы" width="1254" height="1254" loading="lazy" decoding="async"></div>
+        <div class="work-scenario-media"><img src="{% static 'img/work-scenarios/road-640.webp' %}" srcset="{% static 'img/work-scenarios/road-320.webp' %} 320w, {% static 'img/work-scenarios/road-640.webp' %} 640w, {% static 'img/work-scenarios/road.webp' %} 1254w" sizes="(max-width: 640px) calc(100vw - 62px), (max-width: 1000px) calc((100vw - 78px) / 2), 280px" alt="Прочистка наружной канализационной трассы" width="1254" height="1254" loading="lazy" decoding="async"></div>
         <div class="work-scenario-caption"><h3>Наружные трассы</h3></div>
       </article>
     </div>
@@ -186,7 +187,7 @@
     <article>
       {% if example.video_file %}
       <div class="gallery-reel">
-        <video src="{{ example.video_file.url }}" loop muted playsinline preload="metadata"></video>
+        <video src="{{ example.video_file.url }}" loop muted playsinline preload="none" aria-label="{{ example.title }}"></video>
         <button class="reel-play-btn" aria-label="Воспроизвести">
           <span class="reel-play-circle">
             <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,3 20,12 6,21"/></svg>
@@ -198,7 +199,7 @@
         <iframe src="{{ example.embed_url }}" loading="lazy" allowfullscreen title="{{ example.title }}"></iframe>
       </div>
       {% elif example.image %}
-      <img src="{{ example.image.url }}" alt="{{ example.title }}" class="gallery-real-img" loading="lazy">
+      <img src="{{ example.image.url }}" alt="{{ example.title }}" class="gallery-real-img" width="1200" height="900" loading="lazy" decoding="async">
       {% else %}
       <span class="gallery-placeholder gallery-color-{{ forloop.counter }}"></span>
       {% endif %}
@@ -231,7 +232,7 @@
     {% for price in prices %}
     <div class="price-row">
       <div>
-        <h2>{{ price.title }}</h2>
+        <h3>{{ price.title }}</h3>
         {% if price.description %}<p>{{ price.description }}</p>{% endif %}
       </div>
       <div style="text-align:right">
@@ -244,7 +245,7 @@
 {% endif %}
 </div>
 
-{% if faqs %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for faq in faqs %}{"@type":"Question","name":"{{ faq.question|escapejs }}","acceptedAnswer":{"@type":"Answer","text":"{{ faq.answer|escapejs }}"}}{% if not forloop.last %},{% endif %}{% endfor %}]}</script>{% endif %}
+{% if faqs %}<script type="application/ld+json">{% faq_schema faqs %}</script>{% endif %}
 
 <section class="cta cta-banner" id="callback">
   <div class="container cta-banner-inner">

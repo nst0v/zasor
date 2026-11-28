@@ -28,11 +28,25 @@ class HoneypotFormMixin(forms.Form):
     def clean_form_time(self):
         token = self.cleaned_data.get("form_time", "")
         if not token:
-            raise forms.ValidationError("Форма заполнена слишком быстро.")
+            raise forms.ValidationError(
+                f"Не удалось проверить форму. Повторите отправку через {_MIN_FILL_SECONDS} секунды.",
+                code="missing_token",
+            )
         try:
             ts = signing.loads(token, max_age=_TOKEN_MAX_AGE)
+        except signing.SignatureExpired:
+            raise forms.ValidationError(
+                f"Срок действия формы истёк. Повторите отправку через {_MIN_FILL_SECONDS} секунды.",
+                code="expired_token",
+            )
         except signing.BadSignature:
-            raise forms.ValidationError("Форма заполнена слишком быстро.")
+            raise forms.ValidationError(
+                f"Не удалось проверить подлинность формы. Повторите отправку через {_MIN_FILL_SECONDS} секунды.",
+                code="invalid_token",
+            )
         if (time.time() - ts) < _MIN_FILL_SECONDS:
-            raise forms.ValidationError("Форма заполнена слишком быстро. Попробуйте ещё раз.")
+            raise forms.ValidationError(
+                f"Форма заполнена слишком быстро. Подождите {_MIN_FILL_SECONDS} секунды и отправьте её ещё раз.",
+                code="too_fast",
+            )
         return token

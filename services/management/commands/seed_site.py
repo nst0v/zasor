@@ -1,4 +1,5 @@
-from django.core.management.base import BaseCommand
+from django.core.management.base import BaseCommand, CommandError
+from django.db import transaction
 
 from core.models import SiteSettings
 from reviews.models import Review
@@ -73,42 +74,52 @@ SERVICES = [
 
 
 class Command(BaseCommand):
-    help = "Create starter content for the service website."
+    help = "Create starter content in an empty database; demo reviews and cases stay unpublished."
 
+    @transaction.atomic
     def handle(self, *args, **options):
-        SiteSettings.objects.update_or_create(
+        # This command is only for initial setup. A repeat run must never replace
+        # editorial content, customer reviews, prices or contact details.
+        existing = [
+            model._meta.label
+            for model in (SiteSettings, Service, ServiceFAQ, PriceItem, Review, JobExample)
+            if model.objects.exists()
+        ]
+        if existing:
+            raise CommandError(
+                "Начальное заполнение отменено: в базе уже есть контент "
+                f"({', '.join(existing)}). Существующие данные не изменены. "
+                "Редактируйте их через административную панель; "
+                "seed_site предназначен только для пустой базы."
+            )
+
+        SiteSettings.objects.create(
             pk=1,
-            defaults={
-                "company_name": "АкваГидроСервис",
-                "phone": "+7 (904) 582-89-52",
-                "city": "Омск",
-                "address": "г. Омск, ул. Комбинатская, д. 12",
-                "work_time": "Без выходных, ночью по договорённости",
-                "email": "Salkusan1985@gmail.com",
-                "seo_default_title": "Прочистка канализации в Омске",
-                "seo_default_description": "Срочная прочистка канализации, отогрев труб, видеоинспекция и вызов сантехника в Омске.",
-            },
+            company_name="АкваГидроСервис",
+            phone="+7 (904) 582-89-52",
+            city="Омск",
+            address="г. Омск, ул. Комбинатская, д. 12",
+            work_time="Без выходных, ночью по договорённости",
+            email="Salkusan1985@gmail.com",
+            seo_default_title="Прочистка канализации в Омске",
+            seo_default_description="Срочная прочистка канализации, отогрев труб, видеоинспекция и вызов сантехника в Омске.",
         )
 
         for index, data in enumerate(SERVICES, start=1):
-            service, _ = Service.objects.update_or_create(
+            service = Service.objects.create(
                 slug=data["slug"],
-                defaults={
-                    "title": data["title"],
-                    "short_description": data["short"],
-                    "full_description": data["full"],
-                    "hero_title": data["hero"],
-                    "hero_subtitle": data["subtitle"],
-                    "seo_title": f"{data['title']} в Омске",
-                    "seo_description": data["short"],
-                    "sort_order": index,
-                    "is_published": True,
-                },
+                title=data["title"],
+                short_description=data["short"],
+                full_description=data["full"],
+                hero_title=data["hero"],
+                hero_subtitle=data["subtitle"],
+                seo_title=f"{data['title']} в Омске",
+                seo_description=data["short"],
+                sort_order=index,
+                is_published=True,
             )
-            service.features.all().delete()
             for order, text in enumerate(data["features"], start=1):
                 ServiceFeature.objects.create(service=service, text=text, sort_order=order)
-            service.faqs.all().delete()
             ServiceFAQ.objects.create(service=service, question="Сколько времени занимает работа?", answer="Чаще всего от 30 минут до 2 часов. Срок зависит от доступа, длины участка и характера проблемы.", sort_order=1)
             ServiceFAQ.objects.create(service=service, question="Назовете цену до начала?", answer="Да. После уточнения вводных и осмотра мастер согласует стоимость, затем приступает к работе.", sort_order=2)
 
@@ -120,7 +131,6 @@ class Command(BaseCommand):
             ("Нужно ли заранее покупать материалы?", "Обычно нет. Если материалы потребуются, мастер согласует их с вами отдельно."),
             ("Можно ли оплатить после выполнения?", "Да, расчет производится после согласования объема и выполнения работ."),
         ]
-        ServiceFAQ.objects.filter(service__isnull=True).delete()
         for order, (question, answer) in enumerate(common_faq, start=1):
             ServiceFAQ.objects.create(question=question, answer=answer, sort_order=order, is_published=True)
 
@@ -133,7 +143,6 @@ class Command(BaseCommand):
             ("Отогрев водопровода парогенератором", 4500, "за работу", "Безопасный отогрев замерзшего водопровода без демонтажа."),
             ("Отогрев ливневой канализации", 4000, "за работу", "Восстановление ливнёвки после промерзания."),
         ]
-        PriceItem.objects.all().delete()
         for order, (title, price, unit, description) in enumerate(prices, start=1):
             PriceItem.objects.create(title=title, price_from=price, unit=unit, description=description, sort_order=order, is_negotiable=True)
 
@@ -145,9 +154,8 @@ class Command(BaseCommand):
             ("Сергей", "Работали в кафе, промывали жирную линию. Сделали ночью, утром кухня открылась без задержки."),
             ("Наталья", "Сантехник заменил сифон и устранил течь под мойкой. Быстро, чисто, без лишних разговоров."),
         ]
-        Review.objects.all().delete()
         for name, text in reviews:
-            Review.objects.create(name=name, text=text, rating=5, is_published=True)
+            Review.objects.create(name=name, text=text, rating=5, is_published=False)
 
         job_examples = [
             ("Засор после кухни", "Жир и налёт перекрывали проход — вода возвращалась в мойку. Промыли линию гидродинамикой, убрали отложения со стенок трубы."),
@@ -157,8 +165,10 @@ class Command(BaseCommand):
             ("Отогрев водопровода", "В частном доме замёрз участок водопровода в неотапливаемом подполье. Восстановили подачу воды парогенератором без демонтажа."),
             ("Прочистка в кафе", "Ночной выезд на объект: жировая пробка в трёхметровой линии кухонного слива. Промыли гидродинамикой, утром кухня работала штатно."),
         ]
-        JobExample.objects.all().delete()
         for order, (title, description) in enumerate(job_examples, start=1):
-            JobExample.objects.create(title=title, description=description, sort_order=order, is_published=True)
+            JobExample.objects.create(title=title, description=description, sort_order=order, is_published=False)
 
-        self.stdout.write(self.style.SUCCESS("Starter content created."))
+        self.stdout.write(self.style.SUCCESS(
+            "Начальный контент создан. Демонстрационные отзывы и примеры работ "
+            "сохранены как черновики: замените их подтверждёнными материалами перед публикацией."
+        ))

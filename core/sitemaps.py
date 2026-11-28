@@ -1,7 +1,10 @@
+from urllib.parse import urlsplit
+
 from django.contrib.sitemaps import Sitemap
 from django.urls import reverse
 
 from services.models import Service
+from .seo import public_url
 
 _STATIC_PRIORITIES = {
     "home": 1.0,
@@ -15,7 +18,17 @@ _STATIC_PRIORITIES = {
 }
 
 
-class StaticViewSitemap(Sitemap):
+class PublicSitemap(Sitemap):
+    protocol = "https"
+
+    def get_urls(self, page=1, site=None, protocol=None):
+        urls = super().get_urls(page=page, site=site, protocol="https")
+        for entry in urls:
+            entry["location"] = public_url(urlsplit(entry["location"]).path)
+        return urls
+
+
+class StaticViewSitemap(PublicSitemap):
     changefreq = "weekly"
 
     def items(self):
@@ -28,7 +41,7 @@ class StaticViewSitemap(Sitemap):
         return reverse(item)
 
 
-class ServiceSitemap(Sitemap):
+class ServiceSitemap(PublicSitemap):
     changefreq = "weekly"
     priority = 0.9
 

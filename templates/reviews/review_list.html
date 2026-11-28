@@ -54,7 +54,7 @@
 </div>
 {% endblock %}
 {% block content %}
-<section class="page-hero"><div class="container"><h1>Отзывы</h1><p>Публикуем отзывы после модерации, чтобы на странице оставались реальные обращения клиентов.</p></div></section>
+<section class="page-hero"><div class="container"><h1>Отзывы{% if page_obj.number > 1 %} — страница {{ page_obj.number }}{% endif %}</h1><p>Публикуем отзывы после модерации, чтобы на странице оставались реальные обращения клиентов.</p></div></section>
 <section class="section">
   <div class="container split">
     <div class="review-list">

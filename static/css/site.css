@@ -5,10 +5,10 @@
   --bg-elevated: #ffffff;
   --text: #0f172a;
   --text-soft: #475569;
-  --muted: #64748b;
+  --muted: #59677d;
   --line: rgba(99, 102, 241, 0.1);
   --line-strong: rgba(99, 102, 241, 0.15);
-  --accent: #6366f1;
+  --accent: #4f46e5;
   --accent-2: #06b6d4;
   --accent-glow: rgba(99, 102, 241, 0.45);
   --navy: #0b1220;
@@ -49,6 +49,32 @@ body {
 a {
   color: inherit;
   text-decoration: none;
+}
+
+:where(a, button, input, textarea, select, summary):focus-visible {
+  outline: 3px solid #4338ca;
+  outline-offset: 3px;
+}
+
+.text-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 200;
+  top: 8px;
+  left: 8px;
+  padding: 12px 18px;
+  color: #fff;
+  background: #3730a3;
+  border-radius: 8px;
+  transform: translateY(-160%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
 }
 
 img {
@@ -3157,6 +3183,25 @@ img {
   text-decoration: underline;
 }
 
+.breadcrumbs-site {
+  padding-top: 16px;
+  margin-bottom: 0;
+}
+
+.breadcrumbs-site ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.breadcrumbs-site li + li::before {
+  content: "/";
+  margin-right: 10px;
+}
+
 /* Prices & reviews */
 .price-list {
   display: grid;
@@ -3179,7 +3224,8 @@ img {
   box-shadow: var(--shadow-soft);
 }
 
-.price-row h2 {
+.price-row h2,
+.price-row h3 {
   margin: 0;
   font-size: 1.15rem;
 }
@@ -3809,6 +3855,8 @@ body.is-sheet-open {
   visibility: visible;
   opacity: 1;
   pointer-events: auto;
+  /* Inputs must be focusable immediately, before the opening animation ends. */
+  transition: opacity 0.32s var(--ease-out);
 }
 
 .site-sheet__backdrop {

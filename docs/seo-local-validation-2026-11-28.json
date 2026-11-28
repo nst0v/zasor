@@ -1,0 +1,818 @@
+{
+  "checked_at_utc": "2026-11-28T12:25:18.533Z",
+  "method": "Local Django DEBUG=True, analytics disabled, temporary SQLite copy, Playwright Chrome. GET only; no forms submitted; original database untouched.",
+  "checks": [
+    {
+      "path": "/",
+      "width": 320,
+      "jsEnabled": true,
+      "status": 200,
+      "viewport": 320,
+      "scroll_width": 320,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [],
+      "breadcrumbs_schema_count": 0,
+      "metrica_script": false,
+      "videos": [],
+      "lead_open": {
+        "aria_hidden": "false",
+        "class_open": true,
+        "focus_inside": true
+      },
+      "tab_focus_inside": true,
+      "tab_wraps_to_first": true,
+      "shift_tab_wraps_to_last": true,
+      "lead_closed": {
+        "aria_hidden": "true",
+        "class_open": false
+      },
+      "focus_returned": true
+    },
+    {
+      "path": "/kontakty/",
+      "width": 320,
+      "jsEnabled": true,
+      "status": 200,
+      "viewport": 320,
+      "scroll_width": 320,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [
+        {
+          "text": "Главная",
+          "current": false,
+          "href": "/"
+        },
+        {
+          "text": "Контакты",
+          "current": true,
+          "href": null
+        }
+      ],
+      "breadcrumbs_schema_count": 1,
+      "metrica_script": false,
+      "videos": [],
+      "lead_open": {
+        "aria_hidden": "false",
+        "class_open": true,
+        "focus_inside": true
+      },
+      "tab_focus_inside": true,
+      "tab_wraps_to_first": true,
+      "shift_tab_wraps_to_last": true,
+      "lead_closed": {
+        "aria_hidden": "true",
+        "class_open": false
+      },
+      "focus_returned": true
+    },
+    {
+      "path": "/gidrodinamicheskaya-prochistka/",
+      "width": 320,
+      "jsEnabled": true,
+      "status": 200,
+      "viewport": 320,
+      "scroll_width": 320,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [
+        {
+          "text": "Главная",
+          "current": false,
+          "href": "/"
+        },
+        {
+          "text": "Услуги",
+          "current": false,
+          "href": "/uslugi/"
+        },
+        {
+          "text": "Гидродинамическая прочистка",
+          "current": true,
+          "href": null
+        }
+      ],
+      "breadcrumbs_schema_count": 1,
+      "metrica_script": false,
+      "videos": [],
+      "lead_open": {
+        "aria_hidden": "false",
+        "class_open": true,
+        "focus_inside": true
+      },
+      "tab_focus_inside": true,
+      "tab_wraps_to_first": true,
+      "shift_tab_wraps_to_last": true,
+      "lead_closed": {
+        "aria_hidden": "true",
+        "class_open": false
+      },
+      "focus_returned": true
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "jsEnabled": true,
+      "status": 200,
+      "viewport": 390,
+      "scroll_width": 390,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [],
+      "breadcrumbs_schema_count": 0,
+      "metrica_script": false,
+      "videos": [],
+      "lead_open": {
+        "aria_hidden": "false",
+        "class_open": true,
+        "focus_inside": true
+      },
+      "tab_focus_inside": true,
+      "tab_wraps_to_first": true,
+      "shift_tab_wraps_to_last": true,
+      "lead_closed": {
+        "aria_hidden": "true",
+        "class_open": false
+      },
+      "focus_returned": true,
+      "colors": [
+        {
+          "selector": ".burger-label",
+          "color": "rgb(79, 70, 229)",
+          "background": "rgb(255, 255, 255)",
+          "font_size": "9px",
+          "ratio": 6.29
+        },
+        {
+          "selector": ".card-actions-trigger",
+          "color": "rgb(79, 70, 229)",
+          "background": "rgb(255, 255, 255)",
+          "font_size": "16px",
+          "ratio": 6.29
+        },
+        {
+          "selector": ".section-head p",
+          "color": "rgb(89, 103, 125)",
+          "background": "rgb(245, 243, 255)",
+          "font_size": "14px",
+          "ratio": 5.23
+        },
+        {
+          "selector": ".workflow-kicker",
+          "color": "rgb(79, 70, 229)",
+          "background": "rgb(245, 243, 255)",
+          "font_size": "10px",
+          "ratio": 5.73
+        }
+      ]
+    },
+    {
+      "path": "/kontakty/",
+      "width": 390,
+      "jsEnabled": true,
+      "status": 200,
+      "viewport": 390,
+      "scroll_width": 390,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [
+        {
+          "text": "Главная",
+          "current": false,
+          "href": "/"
+        },
+        {
+          "text": "Контакты",
+          "current": true,
+          "href": null
+        }
+      ],
+      "breadcrumbs_schema_count": 1,
+      "metrica_script": false,
+      "videos": [],
+      "lead_open": {
+        "aria_hidden": "false",
+        "class_open": true,
+        "focus_inside": true
+      },
+      "tab_focus_inside": true,
+      "tab_wraps_to_first": true,
+      "shift_tab_wraps_to_last": true,
+      "lead_closed": {
+        "aria_hidden": "true",
+        "class_open": false
+      },
+      "focus_returned": true
+    },
+    {
+      "path": "/gidrodinamicheskaya-prochistka/",
+      "width": 390,
+      "jsEnabled": true,
+      "status": 200,
+      "viewport": 390,
+      "scroll_width": 390,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [
+        {
+          "text": "Главная",
+          "current": false,
+          "href": "/"
+        },
+        {
+          "text": "Услуги",
+          "current": false,
+          "href": "/uslugi/"
+        },
+        {
+          "text": "Гидродинамическая прочистка",
+          "current": true,
+          "href": null
+        }
+      ],
+      "breadcrumbs_schema_count": 1,
+      "metrica_script": false,
+      "videos": [],
+      "lead_open": {
+        "aria_hidden": "false",
+        "class_open": true,
+        "focus_inside": true
+      },
+      "tab_focus_inside": true,
+      "tab_wraps_to_first": true,
+      "shift_tab_wraps_to_last": true,
+      "lead_closed": {
+        "aria_hidden": "true",
+        "class_open": false
+      },
+      "focus_returned": true
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "jsEnabled": true,
+      "status": 200,
+      "viewport": 1440,
+      "scroll_width": 1440,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [],
+      "breadcrumbs_schema_count": 0,
+      "metrica_script": false,
+      "videos": [],
+      "lead_open": {
+        "aria_hidden": "false",
+        "class_open": true,
+        "focus_inside": true
+      },
+      "tab_focus_inside": true,
+      "tab_wraps_to_first": true,
+      "shift_tab_wraps_to_last": true,
+      "lead_closed": {
+        "aria_hidden": "true",
+        "class_open": false
+      },
+      "focus_returned": true
+    },
+    {
+      "path": "/kontakty/",
+      "width": 1440,
+      "jsEnabled": true,
+      "status": 200,
+      "viewport": 1440,
+      "scroll_width": 1440,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [
+        {
+          "text": "Главная",
+          "current": false,
+          "href": "/"
+        },
+        {
+          "text": "Контакты",
+          "current": true,
+          "href": null
+        }
+      ],
+      "breadcrumbs_schema_count": 1,
+      "metrica_script": false,
+      "videos": [],
+      "lead_open": {
+        "aria_hidden": "false",
+        "class_open": true,
+        "focus_inside": true
+      },
+      "tab_focus_inside": true,
+      "tab_wraps_to_first": true,
+      "shift_tab_wraps_to_last": true,
+      "lead_closed": {
+        "aria_hidden": "true",
+        "class_open": false
+      },
+      "focus_returned": true
+    },
+    {
+      "path": "/gidrodinamicheskaya-prochistka/",
+      "width": 1440,
+      "jsEnabled": true,
+      "status": 200,
+      "viewport": 1440,
+      "scroll_width": 1440,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [
+        {
+          "text": "Главная",
+          "current": false,
+          "href": "/"
+        },
+        {
+          "text": "Услуги",
+          "current": false,
+          "href": "/uslugi/"
+        },
+        {
+          "text": "Гидродинамическая прочистка",
+          "current": true,
+          "href": null
+        }
+      ],
+      "breadcrumbs_schema_count": 1,
+      "metrica_script": false,
+      "videos": [],
+      "lead_open": {
+        "aria_hidden": "false",
+        "class_open": true,
+        "focus_inside": true
+      },
+      "tab_focus_inside": true,
+      "tab_wraps_to_first": true,
+      "shift_tab_wraps_to_last": true,
+      "lead_closed": {
+        "aria_hidden": "true",
+        "class_open": false
+      },
+      "focus_returned": true
+    },
+    {
+      "path": "/",
+      "width": 320,
+      "jsEnabled": false,
+      "status": 200,
+      "viewport": 320,
+      "scroll_width": 320,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [],
+      "breadcrumbs_schema_count": 0,
+      "metrica_script": false,
+      "videos": [],
+      "noscript_form_visible": true,
+      "noscript_phone_required": true,
+      "noscript_consent_unchecked": true
+    },
+    {
+      "path": "/kontakty/",
+      "width": 320,
+      "jsEnabled": false,
+      "status": 200,
+      "viewport": 320,
+      "scroll_width": 320,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [
+        {
+          "text": "Главная",
+          "current": false,
+          "href": "/"
+        },
+        {
+          "text": "Контакты",
+          "current": true,
+          "href": null
+        }
+      ],
+      "breadcrumbs_schema_count": 1,
+      "metrica_script": false,
+      "videos": [],
+      "noscript_form_visible": true,
+      "noscript_phone_required": true,
+      "noscript_consent_unchecked": true
+    },
+    {
+      "path": "/gidrodinamicheskaya-prochistka/",
+      "width": 320,
+      "jsEnabled": false,
+      "status": 200,
+      "viewport": 320,
+      "scroll_width": 320,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [
+        {
+          "text": "Главная",
+          "current": false,
+          "href": "/"
+        },
+        {
+          "text": "Услуги",
+          "current": false,
+          "href": "/uslugi/"
+        },
+        {
+          "text": "Гидродинамическая прочистка",
+          "current": true,
+          "href": null
+        }
+      ],
+      "breadcrumbs_schema_count": 1,
+      "metrica_script": false,
+      "videos": [],
+      "noscript_form_visible": true,
+      "noscript_phone_required": true,
+      "noscript_consent_unchecked": true
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "jsEnabled": false,
+      "status": 200,
+      "viewport": 390,
+      "scroll_width": 390,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [],
+      "breadcrumbs_schema_count": 0,
+      "metrica_script": false,
+      "videos": [],
+      "noscript_form_visible": true,
+      "noscript_phone_required": true,
+      "noscript_consent_unchecked": true
+    },
+    {
+      "path": "/kontakty/",
+      "width": 390,
+      "jsEnabled": false,
+      "status": 200,
+      "viewport": 390,
+      "scroll_width": 390,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [
+        {
+          "text": "Главная",
+          "current": false,
+          "href": "/"
+        },
+        {
+          "text": "Контакты",
+          "current": true,
+          "href": null
+        }
+      ],
+      "breadcrumbs_schema_count": 1,
+      "metrica_script": false,
+      "videos": [],
+      "noscript_form_visible": true,
+      "noscript_phone_required": true,
+      "noscript_consent_unchecked": true
+    },
+    {
+      "path": "/gidrodinamicheskaya-prochistka/",
+      "width": 390,
+      "jsEnabled": false,
+      "status": 200,
+      "viewport": 390,
+      "scroll_width": 390,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [
+        {
+          "text": "Главная",
+          "current": false,
+          "href": "/"
+        },
+        {
+          "text": "Услуги",
+          "current": false,
+          "href": "/uslugi/"
+        },
+        {
+          "text": "Гидродинамическая прочистка",
+          "current": true,
+          "href": null
+        }
+      ],
+      "breadcrumbs_schema_count": 1,
+      "metrica_script": false,
+      "videos": [],
+      "noscript_form_visible": true,
+      "noscript_phone_required": true,
+      "noscript_consent_unchecked": true
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "jsEnabled": false,
+      "status": 200,
+      "viewport": 1440,
+      "scroll_width": 1440,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [],
+      "breadcrumbs_schema_count": 0,
+      "metrica_script": false,
+      "videos": [],
+      "noscript_form_visible": true,
+      "noscript_phone_required": true,
+      "noscript_consent_unchecked": true
+    },
+    {
+      "path": "/kontakty/",
+      "width": 1440,
+      "jsEnabled": false,
+      "status": 200,
+      "viewport": 1440,
+      "scroll_width": 1440,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [
+        {
+          "text": "Главная",
+          "current": false,
+          "href": "/"
+        },
+        {
+          "text": "Контакты",
+          "current": true,
+          "href": null
+        }
+      ],
+      "breadcrumbs_schema_count": 1,
+      "metrica_script": false,
+      "videos": [],
+      "noscript_form_visible": true,
+      "noscript_phone_required": true,
+      "noscript_consent_unchecked": true
+    },
+    {
+      "path": "/gidrodinamicheskaya-prochistka/",
+      "width": 1440,
+      "jsEnabled": false,
+      "status": 200,
+      "viewport": 1440,
+      "scroll_width": 1440,
+      "overflow": false,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "breadcrumbs": [
+        {
+          "text": "Главная",
+          "current": false,
+          "href": "/"
+        },
+        {
+          "text": "Услуги",
+          "current": false,
+          "href": "/uslugi/"
+        },
+        {
+          "text": "Гидродинамическая прочистка",
+          "current": true,
+          "href": null
+        }
+      ],
+      "breadcrumbs_schema_count": 1,
+      "metrica_script": false,
+      "videos": [],
+      "noscript_form_visible": true,
+      "noscript_phone_required": true,
+      "noscript_consent_unchecked": true
+    }
+  ],
+  "errors": [],
+  "media_proxy_gets": 0,
+  "non_get_requests": [],
+  "limitations": [
+    "Local database lacks uploaded media; responsive layout was checked with its existing placeholder content.",
+    "Video behavior was separately verified using an unsaved in-memory fixture rendered by the real homepage template; no click or media fetch performed."
+  ],
+  "summary": {
+    "checks": 18,
+    "all_200": true,
+    "all_no_overflow": true,
+    "all_unique_ids": true,
+    "all_js_forms_open_close_focus": true,
+    "all_noscript_forms": true,
+    "no_metrica": true,
+    "non_get_requests": 0,
+    "lighthouse_accessibility": 1,
+    "lighthouse_failed_audits": []
+  },
+  "stage": "Final verification after CSS visibility timing and accessible link name fixes; no browser-injected CSS.",
+  "all_public_paths_noscript_390": [
+    {
+      "path": "/",
+      "status": 200,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "scroll_width": 390,
+      "viewport": 390,
+      "noscript_form_visible": true
+    },
+    {
+      "path": "/uslugi/",
+      "status": 200,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "scroll_width": 390,
+      "viewport": 390,
+      "noscript_form_visible": true
+    },
+    {
+      "path": "/ceny/",
+      "status": 200,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "scroll_width": 390,
+      "viewport": 390,
+      "noscript_form_visible": true
+    },
+    {
+      "path": "/kontakty/",
+      "status": 200,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "scroll_width": 390,
+      "viewport": 390,
+      "noscript_form_visible": true
+    },
+    {
+      "path": "/otzyvy/",
+      "status": 200,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "scroll_width": 390,
+      "viewport": 390,
+      "noscript_form_visible": true
+    },
+    {
+      "path": "/o-kompanii/",
+      "status": 200,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "scroll_width": 390,
+      "viewport": 390,
+      "noscript_form_visible": true
+    },
+    {
+      "path": "/politika-konfidencialnosti/",
+      "status": 200,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "scroll_width": 390,
+      "viewport": 390,
+      "noscript_form_visible": true
+    },
+    {
+      "path": "/soglasie-na-obrabotku-personalnyh-dannyh/",
+      "status": 200,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "scroll_width": 390,
+      "viewport": 390,
+      "noscript_form_visible": true
+    },
+    {
+      "path": "/gidrodinamicheskaya-prochistka/",
+      "status": 200,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "scroll_width": 390,
+      "viewport": 390,
+      "noscript_form_visible": true
+    },
+    {
+      "path": "/mekhanicheskaya-prochistka/",
+      "status": 200,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "scroll_width": 390,
+      "viewport": 390,
+      "noscript_form_visible": true
+    },
+    {
+      "path": "/videoinspetsiya-kanalizacionnyh-trub/",
+      "status": 200,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "scroll_width": 390,
+      "viewport": 390,
+      "noscript_form_visible": true
+    },
+    {
+      "path": "/santehnik-v-kvartire/",
+      "status": 200,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "scroll_width": 390,
+      "viewport": 390,
+      "noscript_form_visible": true
+    },
+    {
+      "path": "/otogrev-kanalizacii/",
+      "status": 200,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "scroll_width": 390,
+      "viewport": 390,
+      "noscript_form_visible": true
+    },
+    {
+      "path": "/otogrev-vodoprovoda-parogeneratorom/",
+      "status": 200,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "scroll_width": 390,
+      "viewport": 390,
+      "noscript_form_visible": true
+    },
+    {
+      "path": "/otogrev-livnevoy-kanalizacii/",
+      "status": 200,
+      "duplicate_ids": [],
+      "h1_count": 1,
+      "scroll_width": 390,
+      "viewport": 390,
+      "noscript_form_visible": true
+    }
+  ],
+  "posterless_video_fixture": {
+    "fixture": "Real template rendered with one unsaved in-memory JobExample; no database changes.",
+    "video_preload": "none",
+    "has_poster": false,
+    "play_button_visible": true,
+    "play_button_name": "Воспроизвести",
+    "box": {
+      "width": 298,
+      "height": 529.765625
+    },
+    "background": "rgb(15, 23, 42)",
+    "media_requests_before_click": 0
+  },
+  "lighthouse_accessibility": {
+    "version": "13.6.0",
+    "fetch_time": "2026-11-28T12:25:21.992Z",
+    "score": 1,
+    "url": "http://127.0.0.1:8038/",
+    "failed_audits": []
+  },
+  "resolved_during_validation": [
+    {
+      "issue": "Initial modal focus sometimes called before visibility became visible.",
+      "fix": "Opening modal no longer transitions visibility; autofocus, Tab/Shift+Tab wrap, Escape and restored focus pass in all nine JavaScript-enabled combinations."
+    },
+    {
+      "issue": "Visible link label Об услуге missing from aria-label.",
+      "fix": "Accessible names now include Об услуге; final Lighthouse accessibility has no failed audits."
+    }
+  ],
+  "cleanup": {
+    "temporary_windows_lighthouse_profile_removed": "C:\\Users\\nms\\AppData\\Local\\lighthouse.7szGRz",
+    "original_database_mtime": "2026-11-04T11:51:27+03:00 (unchanged)",
+    "local_server_8038_stopped": true,
+    "temporary_database_copy_removed": true,
+    "additional_temporary_profiles_removed": [
+      "C:\\Users\\nms\\AppData\\Local\\lighthouse.1R5xAt",
+      "C:\\Users\\nms\\AppData\\Local\\lighthouse.OAv0rc",
+      "C:\\Users\\nms\\AppData\\Local\\lighthouse.bMmTcC",
+      "/mnt/c/Users/nms/AppData/Local/lighthouse.tlx8Nk",
+      "/mnt/c/Users/nms/AppData/Local/lighthouse.01807b"
+    ],
+    "remaining_lighthouse_runtime_directories_in_repository": [],
+    "own_windows_chrome_process_trees_terminated": [
+      5096,
+      14468
+    ],
+    "own_lighthouse_chrome_processes_remaining": 0
+  }
+}

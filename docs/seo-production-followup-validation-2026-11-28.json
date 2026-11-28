@@ -1,0 +1,3163 @@
+{
+  "stage": "postdeploy-followup",
+  "release": "seo-followup-20261128-35cce4c87a1f",
+  "checked_at_utc": "2026-11-28T14:19:26.509662+00:00",
+  "method": "Read-only GET crawl of original 15 public URLs and current sitemap/assets; no redirects followed automatically; no form submission, cookies or personal data retained; analytics endpoints not requested. Browser checks appended separately.",
+  "summary": {
+    "public_pages_checked": 15,
+    "sitemap_urls": 15,
+    "all_pages_200": true,
+    "all_single_h1": true,
+    "all_canonical_public_https": true,
+    "all_og_urls_canonical": true,
+    "all_og_twitter_images": true,
+    "all_json_ld_valid": true,
+    "all_ids_unique": true,
+    "all_noscript_fallback_forms": true,
+    "all_assets_200": true,
+    "all_webp_cached": true,
+    "all_videos_preload_none": true,
+    "mirror_redirects_one_hop_expected_target": true,
+    "gzip_html_css": true,
+    "uppercase_redirect_301_query_preserved": true,
+    "all_seven_service_pages_200": true,
+    "old_final_price_before_trip_promises_removed": true,
+    "winter_related_crosslinks_correct": true,
+    "browser": {
+      "all_200": true,
+      "all_no_overflow": true,
+      "all_unique_ids": true,
+      "no_video_requests_initial": true,
+      "all_videos_preload_none": true,
+      "all_modal_keyboard_checks": true,
+      "no_page_errors": true,
+      "no_non_get_requests": true,
+      "mock_recovery_pass": true
+    },
+    "real_form_posts_forwarded": 0,
+    "assets_checked": 26,
+    "form_recovery_javascript_active": true,
+    "robots_sitemap_200": true,
+    "sitemap_matches_public_urls": true,
+    "real_404_noindex_without_canonical": true,
+    "no_public_noindex": true
+  },
+  "robots": {
+    "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/robots.txt",
+    "status": 200,
+    "bytes": 280,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "content-length": "280",
+      "referrer-policy": "same-origin",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff"
+    },
+    "body": "User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /zayavka/\n\nUser-agent: Yandex\nAllow: /\nDisallow: /admin/\nDisallow: /zayavka/\nClean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&gclid&etext /\n\nSitemap: https://xn--80aafbeghwdm3cxacme.xn--p1ai/sitemap.xml\n"
+  },
+  "sitemap": {
+    "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/sitemap.xml",
+    "status": 200,
+    "bytes": 2435,
+    "headers": {
+      "content-type": "application/xml",
+      "content-length": "2435",
+      "vary": "Accept-Encoding",
+      "x-robots-tag": "noindex, noodp, noarchive",
+      "referrer-policy": "same-origin",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff"
+    },
+    "locations": [
+      "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+      "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/",
+      "https://xn--80aafbeghwdm3cxacme.xn--p1ai/ceny/",
+      "https://xn--80aafbeghwdm3cxacme.xn--p1ai/kontakty/",
+      "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otzyvy/",
+      "https://xn--80aafbeghwdm3cxacme.xn--p1ai/o-kompanii/",
+      "https://xn--80aafbeghwdm3cxacme.xn--p1ai/politika-konfidencialnosti/",
+      "https://xn--80aafbeghwdm3cxacme.xn--p1ai/soglasie-na-obrabotku-personalnyh-dannyh/",
+      "https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/",
+      "https://xn--80aafbeghwdm3cxacme.xn--p1ai/mekhanicheskaya-prochistka/",
+      "https://xn--80aafbeghwdm3cxacme.xn--p1ai/videoinspetsiya-kanalizacionnyh-trub/",
+      "https://xn--80aafbeghwdm3cxacme.xn--p1ai/santehnik-v-kvartire/",
+      "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-kanalizacii/",
+      "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-vodoprovoda-parogeneratorom/",
+      "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-livnevoy-kanalizacii/"
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+      "status": 200,
+      "bytes": 53193,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "53193",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Прочистка канализации в Омске — АкваГидроСервис",
+      "h1_count": 1,
+      "description": "Устранение засоров, гидродинамическая и механическая прочистка канализации в Омске. Согласуем стоимость до начала работ. Позвоните или оставьте заявку.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/media/services/Gidrodinamika-v-ofise-300x225.webp",
+          "alt": "Гидродинамическая прочистка",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/mex4istka.jpg",
+          "alt": "Механическая прочистка",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/cf570ada7f5073aeb7c72b42cbbfca20b0664edc.jpg",
+          "alt": "Видеоинспекция канализационных труб",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/ustanovka-santehniki.jpg",
+          "alt": "Сантехник в квартире",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/promerzanie-naruzhnoj-kanalizaczii.webp",
+          "alt": "Отогрев канализации",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/photo_5472199703236646252_y_1.jpg",
+          "alt": "Отогрев водопровода парогенератором",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/23-obledenenie-vodostoka-image_thumb.jpg",
+          "alt": "Отогрев ливневой канализации",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/static/img/work-scenarios/rakovina-640.8f5acf179aa7.webp",
+          "srcset": "/static/img/work-scenarios/rakovina-320.4d9e7f00c717.webp 320w, /static/img/work-scenarios/rakovina-640.8f5acf179aa7.webp 640w, /static/img/work-scenarios/rakovina.aba61def2919.webp 1254w",
+          "alt": "Кухонная раковина и канализационный выпуск",
+          "width": "1254",
+          "height": "1254",
+          "loading": "lazy"
+        },
+        {
+          "src": "/static/img/work-scenarios/house-640.55c9c60b69ff.webp",
+          "srcset": "/static/img/work-scenarios/house-320.91f643229a3b.webp 320w, /static/img/work-scenarios/house-640.55c9c60b69ff.webp 640w, /static/img/work-scenarios/house.91e9eab21985.webp 1254w",
+          "alt": "Частный дом и машина для обслуживания канализации",
+          "width": "1254",
+          "height": "1254",
+          "loading": "lazy"
+        },
+        {
+          "src": "/static/img/work-scenarios/commerce-640.07761f63bc4d.webp",
+          "srcset": "/static/img/work-scenarios/commerce-320.fa05eb44ab55.webp 320w, /static/img/work-scenarios/commerce-640.07761f63bc4d.webp 640w, /static/img/work-scenarios/commerce.773a2103cb65.webp 1254w",
+          "alt": "Прочистка канализации на коммерческой кухне",
+          "width": "1254",
+          "height": "1254",
+          "loading": "lazy"
+        },
+        {
+          "src": "/static/img/work-scenarios/road-640.8c9946ce0ce1.webp",
+          "srcset": "/static/img/work-scenarios/road-320.2c9fc0c6b186.webp 320w, /static/img/work-scenarios/road-640.8c9946ce0ce1.webp 640w, /static/img/work-scenarios/road.68bc68697e1c.webp 1254w",
+          "alt": "Прочистка наружной канализационной трассы",
+          "width": "1254",
+          "height": "1254",
+          "loading": "lazy"
+        }
+      ],
+      "videos": [
+        {
+          "src": "/media/examples/videos/j9gfbl.mp4",
+          "preload": "none"
+        },
+        {
+          "src": "/media/examples/videos/t8wc7p.mp4",
+          "preload": "none"
+        },
+        {
+          "src": "/media/examples/videos/5368641719078251489.mp4",
+          "preload": "none"
+        },
+        {
+          "src": "/media/examples/videos/5192925389999081697.mp4",
+          "preload": "none"
+        }
+      ],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [],
+      "pricing_phrases": [
+        "Обсуждаем стоимость до начала работ и объясняем, что в неё входит.",
+        "Окончательная стоимость — после диагностики. Всё обсуждаем до начала работ.",
+        "Опишите проблему — перезвоним, уточним детали и назовём ориентир по стоимости до выезда.",
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости.",
+        "Устраняем засоры, промываем трубы оборудованием, делаем видеоинспекцию и отогреваем канализацию. Быстро выезжаем, называем цену до начала работ, оставляем после себя порядок."
+      ],
+      "pricing_dialog_copy": []
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/",
+      "status": 200,
+      "bytes": 26657,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "26657",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Услуги прочистки канализации и сантехника в Омске",
+      "h1_count": 1,
+      "description": "Гидродинамическая и механическая прочистка, видеоинспекция труб, сантехник на дом и отогрев канализации в Омске.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        }
+      ],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [],
+      "pricing_phrases": [
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости."
+      ],
+      "pricing_dialog_copy": []
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/ceny/",
+      "status": 200,
+      "bytes": 31177,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "31177",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Цены на прочистку канализации и сантехнические работы в Омске",
+      "h1_count": 1,
+      "description": "Ориентировочная стоимость прочистки канализации, видеоинспекции, отогрева труб и вызова сантехника в Омске.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/ceny/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/ceny/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        }
+      ],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [],
+      "pricing_phrases": [
+        "До выезда обсудим задачу и ориентир по стоимости. Точную стоимость согласуем после осмотра, до начала работ.",
+        "Опишите ситуацию в форме — уточним детали и назовём ориентир до выезда.",
+        "Ориентир до выезда",
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости.",
+        "стоимость после осмотра"
+      ],
+      "pricing_dialog_copy": [
+        "Укажите тип объекта и задачу — ответим с ориентиром по цене.",
+        "Уточним детали и назовём ориентир по стоимости до выезда."
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/kontakty/",
+      "status": 200,
+      "bytes": 23046,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "23046",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Контакты службы прочистки канализации в Омске",
+      "h1_count": 1,
+      "description": "Адрес, электронная почта, телефон, график работы и форма заявки на прочистку канализации, отогрев труб и вызов сантехника.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/kontakty/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/kontakty/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        }
+      ],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [],
+      "pricing_phrases": [
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости."
+      ],
+      "pricing_dialog_copy": []
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otzyvy/",
+      "status": 200,
+      "bytes": 25901,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "25901",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Отзывы клиентов о прочистке канализации в Омске",
+      "h1_count": 1,
+      "description": "Отзывы частных и коммерческих клиентов о сантехнических работах, прочистке и диагностике канализации.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otzyvy/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otzyvy/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        }
+      ],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [],
+      "pricing_phrases": [
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости."
+      ],
+      "pricing_dialog_copy": []
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/o-kompanii/",
+      "status": 200,
+      "bytes": 22904,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "22904",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "О компании - аварийная сантехническая служба в Омске",
+      "h1_count": 1,
+      "description": "Рассказываем о команде, оборудовании и подходе к прочистке канализации и сантехническим работам в Омске.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/o-kompanii/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/o-kompanii/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        }
+      ],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [],
+      "pricing_phrases": [
+        "Согласуем стоимость до начала работ.",
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости."
+      ],
+      "pricing_dialog_copy": []
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/politika-konfidencialnosti/",
+      "status": 200,
+      "bytes": 30843,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "30843",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Политика конфиденциальности",
+      "h1_count": 1,
+      "description": "Политика обработки персональных данных посетителей сайта.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/politika-konfidencialnosti/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/politika-konfidencialnosti/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        }
+      ],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [],
+      "pricing_phrases": [
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости."
+      ],
+      "pricing_dialog_copy": []
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/soglasie-na-obrabotku-personalnyh-dannyh/",
+      "status": 200,
+      "bytes": 26042,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "26042",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Согласие на обработку персональных данных",
+      "h1_count": 1,
+      "description": "Условия согласия на обработку персональных данных при отправке форм на сайте.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/soglasie-na-obrabotku-personalnyh-dannyh/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/soglasie-na-obrabotku-personalnyh-dannyh/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        }
+      ],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [],
+      "pricing_phrases": [
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости."
+      ],
+      "pricing_dialog_copy": []
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/",
+      "status": 200,
+      "bytes": 30633,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "30633",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Гидродинамическая прочистка в Омске",
+      "h1_count": 1,
+      "description": "Промываем трубы водой под давлением, удаляем жир, ил, песок и плотные отложения.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        },
+        {
+          "type": "Service",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "areaServed",
+            "description",
+            "name",
+            "provider",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/#service",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/",
+          "valid_json": true
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/media/services/Gidrodinamika-v-ofise-300x225.webp",
+          "alt": "Гидродинамическая прочистка",
+          "width": "1600",
+          "height": "700",
+          "loading": "lazy"
+        }
+      ],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [
+        "/mekhanicheskaya-prochistka/",
+        "/videoinspetsiya-kanalizacionnyh-trub/",
+        "/santehnik-v-kvartire/"
+      ],
+      "pricing_phrases": [
+        "До выезда обсудим задачу и ориентир по стоимости. Точную стоимость согласуем после осмотра, до начала работ.",
+        "Назовете цену до начала?",
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости."
+      ],
+      "pricing_dialog_copy": [
+        "Опишите ситуацию — приедем с нужным оборудованием и согласуем цену до старта работ."
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/mekhanicheskaya-prochistka/",
+      "status": 200,
+      "bytes": 30489,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "30489",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Механическая прочистка в Омске",
+      "h1_count": 1,
+      "description": "Устраняем локальные засоры тросовыми машинами и ручным инструментом без лишнего демонтажа.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/mekhanicheskaya-prochistka/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/mekhanicheskaya-prochistka/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        },
+        {
+          "type": "Service",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "areaServed",
+            "description",
+            "name",
+            "provider",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/mekhanicheskaya-prochistka/#service",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/mekhanicheskaya-prochistka/",
+          "valid_json": true
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/media/services/mex4istka.jpg",
+          "alt": "Механическая прочистка",
+          "width": "1600",
+          "height": "700",
+          "loading": "lazy"
+        }
+      ],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [
+        "/gidrodinamicheskaya-prochistka/",
+        "/videoinspetsiya-kanalizacionnyh-trub/",
+        "/santehnik-v-kvartire/"
+      ],
+      "pricing_phrases": [
+        "До выезда обсудим задачу и ориентир по стоимости. Точную стоимость согласуем после осмотра, до начала работ.",
+        "Назовете цену до начала?",
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости."
+      ],
+      "pricing_dialog_copy": [
+        "Опишите ситуацию — приедем с нужным оборудованием и согласуем цену до старта работ."
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/videoinspetsiya-kanalizacionnyh-trub/",
+      "status": 200,
+      "bytes": 30660,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "30660",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Видеоинспекция канализационных труб в Омске",
+      "h1_count": 1,
+      "description": "Проверяем состояние труб камерой, находим засоры, провалы, трещины и ошибки монтажа.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/videoinspetsiya-kanalizacionnyh-trub/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        },
+        {
+          "type": "Service",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "areaServed",
+            "description",
+            "name",
+            "provider",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/videoinspetsiya-kanalizacionnyh-trub/#service",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/videoinspetsiya-kanalizacionnyh-trub/",
+          "valid_json": true
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/media/services/cf570ada7f5073aeb7c72b42cbbfca20b0664edc.jpg",
+          "alt": "Видеоинспекция канализационных труб",
+          "width": "1600",
+          "height": "700",
+          "loading": "lazy"
+        }
+      ],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [
+        "/gidrodinamicheskaya-prochistka/",
+        "/mekhanicheskaya-prochistka/",
+        "/santehnik-v-kvartire/"
+      ],
+      "pricing_phrases": [
+        "До выезда обсудим задачу и ориентир по стоимости. Точную стоимость согласуем после осмотра, до начала работ.",
+        "Назовете цену до начала?",
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости."
+      ],
+      "pricing_dialog_copy": [
+        "Опишите ситуацию — приедем с нужным оборудованием и согласуем цену до старта работ."
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/santehnik-v-kvartire/",
+      "status": 200,
+      "bytes": 30224,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "30224",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Сантехник в квартире в Омске",
+      "h1_count": 1,
+      "description": "Устраняем протечки, меняем сифоны, смесители, арматуру, подключаем сантехнику и чистим сливы.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/santehnik-v-kvartire/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/santehnik-v-kvartire/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        },
+        {
+          "type": "Service",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "areaServed",
+            "description",
+            "name",
+            "provider",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/santehnik-v-kvartire/#service",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/santehnik-v-kvartire/",
+          "valid_json": true
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/media/services/ustanovka-santehniki.jpg",
+          "alt": "Сантехник в квартире",
+          "width": "1600",
+          "height": "700",
+          "loading": "lazy"
+        }
+      ],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [
+        "/mekhanicheskaya-prochistka/",
+        "/gidrodinamicheskaya-prochistka/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "pricing_phrases": [
+        "До выезда обсудим задачу и ориентир по стоимости. Точную стоимость согласуем после осмотра, до начала работ.",
+        "Назовете цену до начала?",
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости."
+      ],
+      "pricing_dialog_copy": [
+        "Опишите ситуацию — приедем с нужным оборудованием и согласуем цену до старта работ."
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-kanalizacii/",
+      "status": 200,
+      "bytes": 30339,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "30339",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Отогрев канализации в Омске",
+      "h1_count": 1,
+      "description": "Отогреваем промерзшие участки канализации и помогаем снизить риск повторного замерзания.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-kanalizacii/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-kanalizacii/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        },
+        {
+          "type": "Service",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "areaServed",
+            "description",
+            "name",
+            "provider",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-kanalizacii/#service",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-kanalizacii/",
+          "valid_json": true
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/media/services/promerzanie-naruzhnoj-kanalizaczii.webp",
+          "alt": "Отогрев канализации",
+          "width": "1600",
+          "height": "700",
+          "loading": "lazy"
+        }
+      ],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "pricing_phrases": [
+        "До выезда обсудим задачу и ориентир по стоимости. Точную стоимость согласуем после осмотра, до начала работ.",
+        "Назовете цену до начала?",
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости."
+      ],
+      "pricing_dialog_copy": [
+        "Опишите ситуацию — приедем с нужным оборудованием и согласуем цену до старта работ."
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-vodoprovoda-parogeneratorom/",
+      "status": 200,
+      "bytes": 30857,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "30857",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Отогрев водопровода парогенератором в Омске",
+      "h1_count": 1,
+      "description": "Отогреваем замерзший водопровод парогенератором — безопасно для труб, без демонтажа.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-vodoprovoda-parogeneratorom/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-vodoprovoda-parogeneratorom/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        },
+        {
+          "type": "Service",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "areaServed",
+            "description",
+            "name",
+            "provider",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-vodoprovoda-parogeneratorom/#service",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-vodoprovoda-parogeneratorom/",
+          "valid_json": true
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/media/services/photo_5472199703236646252_y_1.jpg",
+          "alt": "Отогрев водопровода парогенератором",
+          "width": "1600",
+          "height": "700",
+          "loading": "lazy"
+        }
+      ],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "pricing_phrases": [
+        "До выезда обсудим задачу и ориентир по стоимости. Точную стоимость согласуем после осмотра, до начала работ.",
+        "Назовете цену до начала?",
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости."
+      ],
+      "pricing_dialog_copy": [
+        "Опишите ситуацию — приедем с нужным оборудованием и согласуем цену до старта работ."
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-livnevoy-kanalizacii/",
+      "status": 200,
+      "bytes": 30519,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "30519",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Отогрев ливневой канализации в Омске",
+      "h1_count": 1,
+      "description": "Отогреваем промерзшие ливнёвки, восстанавливаем отвод талых и дождевых вод.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-livnevoy-kanalizacii/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-livnevoy-kanalizacii/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "BreadcrumbList",
+          "keys": [
+            "@context",
+            "@type",
+            "itemListElement"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        },
+        {
+          "type": "Service",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "areaServed",
+            "description",
+            "name",
+            "provider",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-livnevoy-kanalizacii/#service",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-livnevoy-kanalizacii/",
+          "valid_json": true
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/media/services/23-obledenenie-vodostoka-image_thumb.jpg",
+          "alt": "Отогрев ливневой канализации",
+          "width": "1600",
+          "height": "700",
+          "loading": "lazy"
+        }
+      ],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [
+        "/otogrev-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "pricing_phrases": [
+        "До выезда обсудим задачу и ориентир по стоимости. Точную стоимость согласуем после осмотра, до начала работ.",
+        "Назовете цену до начала?",
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости."
+      ],
+      "pricing_dialog_copy": [
+        "Опишите ситуацию — приедем с нужным оборудованием и согласуем цену до старта работ."
+      ]
+    }
+  ],
+  "url_variants": [
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/Gidrodinamicheskaya-prochistka/?utm_source=seo_validation&utm_medium=diagnostic&yclid=readonly-check",
+      "status": 301,
+      "bytes": 0,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "0",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "location": "/gidrodinamicheskaya-prochistka/?utm_source=seo_validation&utm_medium=diagnostic&yclid=readonly-check"
+      },
+      "title": "",
+      "h1_count": 0,
+      "description": null,
+      "canonical": [],
+      "og_url": null,
+      "og_image": null,
+      "twitter_card": null,
+      "twitter_image": null,
+      "meta_robots": null,
+      "schemas": [],
+      "stylesheets": [],
+      "script_sources": [],
+      "images": [],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": false,
+      "related_service_links": [],
+      "pricing_phrases": [],
+      "pricing_dialog_copy": []
+    },
+    {
+      "url": "http://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/?utm_source=seo_validation&utm_medium=diagnostic&yclid=readonly-check",
+      "status": 301,
+      "bytes": 357,
+      "headers": {
+        "content-type": "text/html; charset=iso-8859-1",
+        "content-length": "357",
+        "location": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/?utm_source=seo_validation&utm_medium=diagnostic&yclid=readonly-check"
+      },
+      "title": "301 Moved Permanently",
+      "h1_count": 1,
+      "description": null,
+      "canonical": [],
+      "og_url": null,
+      "og_image": null,
+      "twitter_card": null,
+      "twitter_image": null,
+      "meta_robots": null,
+      "schemas": [],
+      "stylesheets": [],
+      "script_sources": [],
+      "images": [],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": false,
+      "related_service_links": [],
+      "pricing_phrases": [],
+      "pricing_dialog_copy": []
+    },
+    {
+      "url": "https://www.xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/?utm_source=seo_validation&utm_medium=diagnostic&yclid=readonly-check",
+      "status": 301,
+      "bytes": 357,
+      "headers": {
+        "content-type": "text/html; charset=iso-8859-1",
+        "content-length": "357",
+        "location": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/?utm_source=seo_validation&utm_medium=diagnostic&yclid=readonly-check"
+      },
+      "title": "301 Moved Permanently",
+      "h1_count": 1,
+      "description": null,
+      "canonical": [],
+      "og_url": null,
+      "og_image": null,
+      "twitter_card": null,
+      "twitter_image": null,
+      "meta_robots": null,
+      "schemas": [],
+      "stylesheets": [],
+      "script_sources": [],
+      "images": [],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": false,
+      "related_service_links": [],
+      "pricing_phrases": [],
+      "pricing_dialog_copy": []
+    },
+    {
+      "url": "http://www.xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/?utm_source=seo_validation&utm_medium=diagnostic&yclid=readonly-check",
+      "status": 301,
+      "bytes": 357,
+      "headers": {
+        "content-type": "text/html; charset=iso-8859-1",
+        "content-length": "357",
+        "location": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/?utm_source=seo_validation&utm_medium=diagnostic&yclid=readonly-check"
+      },
+      "title": "301 Moved Permanently",
+      "h1_count": 1,
+      "description": null,
+      "canonical": [],
+      "og_url": null,
+      "og_image": null,
+      "twitter_card": null,
+      "twitter_image": null,
+      "meta_robots": null,
+      "schemas": [],
+      "stylesheets": [],
+      "script_sources": [],
+      "images": [],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": false,
+      "related_service_links": [],
+      "pricing_phrases": [],
+      "pricing_dialog_copy": []
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi?utm_source=seo_validation&utm_medium=diagnostic&yclid=readonly-check",
+      "status": 301,
+      "bytes": 0,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "0",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-content-type-options": "nosniff",
+        "location": "/uslugi/?utm_source=seo_validation&utm_medium=diagnostic&yclid=readonly-check"
+      },
+      "title": "",
+      "h1_count": 0,
+      "description": null,
+      "canonical": [],
+      "og_url": null,
+      "og_image": null,
+      "twitter_card": null,
+      "twitter_image": null,
+      "meta_robots": null,
+      "schemas": [],
+      "stylesheets": [],
+      "script_sources": [],
+      "images": [],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": false,
+      "related_service_links": [],
+      "pricing_phrases": [],
+      "pricing_dialog_copy": []
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/?utm_source=seo_validation&utm_medium=diagnostic&yclid=readonly-check",
+      "status": 200,
+      "bytes": 53347,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "53347",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Прочистка канализации в Омске — АкваГидроСервис",
+      "h1_count": 1,
+      "description": "Устранение засоров, гидродинамическая и механическая прочистка канализации в Омске. Согласуем стоимость до начала работ. Позвоните или оставьте заявку.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/media/services/Gidrodinamika-v-ofise-300x225.webp",
+          "alt": "Гидродинамическая прочистка",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/mex4istka.jpg",
+          "alt": "Механическая прочистка",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/cf570ada7f5073aeb7c72b42cbbfca20b0664edc.jpg",
+          "alt": "Видеоинспекция канализационных труб",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/ustanovka-santehniki.jpg",
+          "alt": "Сантехник в квартире",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/promerzanie-naruzhnoj-kanalizaczii.webp",
+          "alt": "Отогрев канализации",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/photo_5472199703236646252_y_1.jpg",
+          "alt": "Отогрев водопровода парогенератором",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/23-obledenenie-vodostoka-image_thumb.jpg",
+          "alt": "Отогрев ливневой канализации",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/static/img/work-scenarios/rakovina-640.8f5acf179aa7.webp",
+          "srcset": "/static/img/work-scenarios/rakovina-320.4d9e7f00c717.webp 320w, /static/img/work-scenarios/rakovina-640.8f5acf179aa7.webp 640w, /static/img/work-scenarios/rakovina.aba61def2919.webp 1254w",
+          "alt": "Кухонная раковина и канализационный выпуск",
+          "width": "1254",
+          "height": "1254",
+          "loading": "lazy"
+        },
+        {
+          "src": "/static/img/work-scenarios/house-640.55c9c60b69ff.webp",
+          "srcset": "/static/img/work-scenarios/house-320.91f643229a3b.webp 320w, /static/img/work-scenarios/house-640.55c9c60b69ff.webp 640w, /static/img/work-scenarios/house.91e9eab21985.webp 1254w",
+          "alt": "Частный дом и машина для обслуживания канализации",
+          "width": "1254",
+          "height": "1254",
+          "loading": "lazy"
+        },
+        {
+          "src": "/static/img/work-scenarios/commerce-640.07761f63bc4d.webp",
+          "srcset": "/static/img/work-scenarios/commerce-320.fa05eb44ab55.webp 320w, /static/img/work-scenarios/commerce-640.07761f63bc4d.webp 640w, /static/img/work-scenarios/commerce.773a2103cb65.webp 1254w",
+          "alt": "Прочистка канализации на коммерческой кухне",
+          "width": "1254",
+          "height": "1254",
+          "loading": "lazy"
+        },
+        {
+          "src": "/static/img/work-scenarios/road-640.8c9946ce0ce1.webp",
+          "srcset": "/static/img/work-scenarios/road-320.2c9fc0c6b186.webp 320w, /static/img/work-scenarios/road-640.8c9946ce0ce1.webp 640w, /static/img/work-scenarios/road.68bc68697e1c.webp 1254w",
+          "alt": "Прочистка наружной канализационной трассы",
+          "width": "1254",
+          "height": "1254",
+          "loading": "lazy"
+        }
+      ],
+      "videos": [
+        {
+          "src": "/media/examples/videos/j9gfbl.mp4",
+          "preload": "none"
+        },
+        {
+          "src": "/media/examples/videos/t8wc7p.mp4",
+          "preload": "none"
+        },
+        {
+          "src": "/media/examples/videos/5368641719078251489.mp4",
+          "preload": "none"
+        },
+        {
+          "src": "/media/examples/videos/5192925389999081697.mp4",
+          "preload": "none"
+        }
+      ],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [],
+      "pricing_phrases": [
+        "Обсуждаем стоимость до начала работ и объясняем, что в неё входит.",
+        "Окончательная стоимость — после диагностики. Всё обсуждаем до начала работ.",
+        "Опишите проблему — перезвоним, уточним детали и назовём ориентир по стоимости до выезда.",
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости.",
+        "Устраняем засоры, промываем трубы оборудованием, делаем видеоинспекцию и отогреваем канализацию. Быстро выезжаем, называем цену до начала работ, оставляем после себя порядок."
+      ],
+      "pricing_dialog_copy": []
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/?etext=readonly-check",
+      "status": 200,
+      "bytes": 53235,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "53235",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Прочистка канализации в Омске — АкваГидроСервис",
+      "h1_count": 1,
+      "description": "Устранение засоров, гидродинамическая и механическая прочистка канализации в Омске. Согласуем стоимость до начала работ. Позвоните или оставьте заявку.",
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+      ],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": null,
+      "schemas": [
+        {
+          "type": "Plumber",
+          "keys": [
+            "@context",
+            "@id",
+            "@type",
+            "address",
+            "areaServed",
+            "email",
+            "name",
+            "openingHours",
+            "priceRange",
+            "sameAs",
+            "telephone",
+            "url"
+          ],
+          "id": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/#organization",
+          "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+          "valid_json": true
+        },
+        {
+          "type": "FAQPage",
+          "keys": [
+            "@context",
+            "@type",
+            "mainEntity"
+          ],
+          "id": null,
+          "url": null,
+          "valid_json": true
+        }
+      ],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/media/services/Gidrodinamika-v-ofise-300x225.webp",
+          "alt": "Гидродинамическая прочистка",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/mex4istka.jpg",
+          "alt": "Механическая прочистка",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/cf570ada7f5073aeb7c72b42cbbfca20b0664edc.jpg",
+          "alt": "Видеоинспекция канализационных труб",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/ustanovka-santehniki.jpg",
+          "alt": "Сантехник в квартире",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/promerzanie-naruzhnoj-kanalizaczii.webp",
+          "alt": "Отогрев канализации",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/photo_5472199703236646252_y_1.jpg",
+          "alt": "Отогрев водопровода парогенератором",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/media/services/23-obledenenie-vodostoka-image_thumb.jpg",
+          "alt": "Отогрев ливневой канализации",
+          "width": "1600",
+          "height": "900",
+          "loading": "lazy"
+        },
+        {
+          "src": "/static/img/work-scenarios/rakovina-640.8f5acf179aa7.webp",
+          "srcset": "/static/img/work-scenarios/rakovina-320.4d9e7f00c717.webp 320w, /static/img/work-scenarios/rakovina-640.8f5acf179aa7.webp 640w, /static/img/work-scenarios/rakovina.aba61def2919.webp 1254w",
+          "alt": "Кухонная раковина и канализационный выпуск",
+          "width": "1254",
+          "height": "1254",
+          "loading": "lazy"
+        },
+        {
+          "src": "/static/img/work-scenarios/house-640.55c9c60b69ff.webp",
+          "srcset": "/static/img/work-scenarios/house-320.91f643229a3b.webp 320w, /static/img/work-scenarios/house-640.55c9c60b69ff.webp 640w, /static/img/work-scenarios/house.91e9eab21985.webp 1254w",
+          "alt": "Частный дом и машина для обслуживания канализации",
+          "width": "1254",
+          "height": "1254",
+          "loading": "lazy"
+        },
+        {
+          "src": "/static/img/work-scenarios/commerce-640.07761f63bc4d.webp",
+          "srcset": "/static/img/work-scenarios/commerce-320.fa05eb44ab55.webp 320w, /static/img/work-scenarios/commerce-640.07761f63bc4d.webp 640w, /static/img/work-scenarios/commerce.773a2103cb65.webp 1254w",
+          "alt": "Прочистка канализации на коммерческой кухне",
+          "width": "1254",
+          "height": "1254",
+          "loading": "lazy"
+        },
+        {
+          "src": "/static/img/work-scenarios/road-640.8c9946ce0ce1.webp",
+          "srcset": "/static/img/work-scenarios/road-320.2c9fc0c6b186.webp 320w, /static/img/work-scenarios/road-640.8c9946ce0ce1.webp 640w, /static/img/work-scenarios/road.68bc68697e1c.webp 1254w",
+          "alt": "Прочистка наружной канализационной трассы",
+          "width": "1254",
+          "height": "1254",
+          "loading": "lazy"
+        }
+      ],
+      "videos": [
+        {
+          "src": "/media/examples/videos/j9gfbl.mp4",
+          "preload": "none"
+        },
+        {
+          "src": "/media/examples/videos/t8wc7p.mp4",
+          "preload": "none"
+        },
+        {
+          "src": "/media/examples/videos/5368641719078251489.mp4",
+          "preload": "none"
+        },
+        {
+          "src": "/media/examples/videos/5192925389999081697.mp4",
+          "preload": "none"
+        }
+      ],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [],
+      "pricing_phrases": [
+        "Обсуждаем стоимость до начала работ и объясняем, что в неё входит.",
+        "Окончательная стоимость — после диагностики. Всё обсуждаем до начала работ.",
+        "Опишите проблему — перезвоним, уточним детали и назовём ориентир по стоимости до выезда.",
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости.",
+        "Устраняем засоры, промываем трубы оборудованием, делаем видеоинспекцию и отогреваем канализацию. Быстро выезжаем, называем цену до начала работ, оставляем после себя порядок."
+      ],
+      "pricing_dialog_copy": []
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/__seo-production-check-missing-page__/",
+      "status": 404,
+      "bytes": 18738,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "18738",
+        "vary": "Cookie",
+        "x-robots-tag": "noindex, follow",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff"
+      },
+      "title": "Страница не найдена — АкваГидроСервис, Омск",
+      "h1_count": 1,
+      "description": "Такой страницы нет. Перейдите к услугам, ценам или контактам АкваГидроСервиса в Омске.",
+      "canonical": [],
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/__seo-production-check-missing-page__/",
+      "og_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "twitter_card": "summary_large_image",
+      "twitter_image": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "meta_robots": "noindex, follow",
+      "schemas": [],
+      "stylesheets": [
+        "/static/css/site.843600d0d982.css?v=20261128-seo"
+      ],
+      "script_sources": [
+        "/static/js/metrica.c01a57f50655.js",
+        "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+      ],
+      "images": [
+        {
+          "src": "https://mc.yandex.ru/watch/112393621",
+          "alt": ""
+        },
+        {
+          "src": "/static/img/logo.fd7b3adeac59.png",
+          "alt": "",
+          "width": "44",
+          "height": "44"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        },
+        {
+          "src": "/static/img/avito-mark.80f9732199ce.png",
+          "alt": "",
+          "width": "34",
+          "height": "34"
+        }
+      ],
+      "videos": [],
+      "duplicate_ids": [],
+      "noscript_form_present": true,
+      "related_service_links": [],
+      "pricing_phrases": [
+        "Укажите телефон и кратко опишите ситуацию — перезвоним и сориентируем по времени и стоимости."
+      ],
+      "pricing_dialog_copy": []
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/23-obledenenie-vodostoka-image_thumb.jpg",
+      "status": 200,
+      "bytes": 20520,
+      "headers": {
+        "content-type": "image/jpeg",
+        "content-length": "20520",
+        "last-modified": "Tue, 19 May 2026 15:13:25 GMT",
+        "etag": "\"6a0c7e15-5028\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/Gidrodinamika-v-ofise-300x225.webp",
+      "status": 200,
+      "bytes": 6794,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "6794",
+        "last-modified": "Tue, 19 May 2026 15:13:25 GMT",
+        "etag": "\"6a0c7e15-1a8a\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/cf570ada7f5073aeb7c72b42cbbfca20b0664edc.jpg",
+      "status": 200,
+      "bytes": 44052,
+      "headers": {
+        "content-type": "image/jpeg",
+        "content-length": "44052",
+        "last-modified": "Tue, 19 May 2026 15:13:25 GMT",
+        "etag": "\"6a0c7e15-ac14\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/mex4istka.jpg",
+      "status": 200,
+      "bytes": 114455,
+      "headers": {
+        "content-type": "image/jpeg",
+        "content-length": "114455",
+        "last-modified": "Tue, 19 May 2026 15:13:25 GMT",
+        "etag": "\"6a0c7e15-1bf17\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/photo_5472199703236646252_y_1.jpg",
+      "status": 200,
+      "bytes": 85461,
+      "headers": {
+        "content-type": "image/jpeg",
+        "content-length": "85461",
+        "last-modified": "Tue, 19 May 2026 15:13:25 GMT",
+        "etag": "\"6a0c7e15-14dd5\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/promerzanie-naruzhnoj-kanalizaczii.webp",
+      "status": 200,
+      "bytes": 83602,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "83602",
+        "last-modified": "Tue, 19 May 2026 15:13:25 GMT",
+        "etag": "\"6a0c7e15-14692\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/media/services/ustanovka-santehniki.jpg",
+      "status": 200,
+      "bytes": 49041,
+      "headers": {
+        "content-type": "image/jpeg",
+        "content-length": "49041",
+        "last-modified": "Tue, 19 May 2026 15:13:25 GMT",
+        "etag": "\"6a0c7e15-bf91\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/css/site.843600d0d982.css?v=20261128-seo",
+      "status": 200,
+      "bytes": 98698,
+      "headers": {
+        "content-type": "text/css",
+        "content-length": "98698",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "vary": "Accept-Encoding",
+        "etag": "\"6b0ae2b7-1818a\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      },
+      "body_sha256": "ac50f2762dafa13e2933f681809e1c4a0da05763ed60252cc2e2c3e2a1dfad7b",
+      "css_contains_new_accent": true,
+      "css_contains_modal_visibility_fix": true,
+      "css_url_assets": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/hero-service-van.71aec8821816.webp"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/avito-mark.80f9732199ce.png",
+      "status": 200,
+      "bytes": 21881,
+      "headers": {
+        "content-type": "image/png",
+        "content-length": "21881",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "etag": "\"6b0ae2b7-5579\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/logo.fd7b3adeac59.png",
+      "status": 200,
+      "bytes": 14533,
+      "headers": {
+        "content-type": "image/png",
+        "content-length": "14533",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "etag": "\"6b0ae2b7-38c5\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/social-preview.9bf1d603e89c.jpg",
+      "status": 200,
+      "bytes": 72829,
+      "headers": {
+        "content-type": "image/jpeg",
+        "content-length": "72829",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "etag": "\"6b0ae2b7-11c7d\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/work-scenarios/commerce-320.fa05eb44ab55.webp",
+      "status": 200,
+      "bytes": 39632,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "39632",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "etag": "\"6b0ae2b7-9ad0\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/work-scenarios/commerce-640.07761f63bc4d.webp",
+      "status": 200,
+      "bytes": 119228,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "119228",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "etag": "\"6b0ae2b7-1d1bc\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/work-scenarios/commerce.773a2103cb65.webp",
+      "status": 200,
+      "bytes": 426622,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "426622",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "etag": "\"6b0ae2b7-6827e\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/work-scenarios/house-320.91f643229a3b.webp",
+      "status": 200,
+      "bytes": 29660,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "29660",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "etag": "\"6b0ae2b7-73dc\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/work-scenarios/house-640.55c9c60b69ff.webp",
+      "status": 200,
+      "bytes": 92962,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "92962",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "etag": "\"6b0ae2b7-16b22\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/work-scenarios/house.91e9eab21985.webp",
+      "status": 200,
+      "bytes": 341112,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "341112",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "etag": "\"6b0ae2b7-53478\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/work-scenarios/rakovina-320.4d9e7f00c717.webp",
+      "status": 200,
+      "bytes": 15298,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "15298",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "etag": "\"6b0ae2b7-3bc2\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/work-scenarios/rakovina-640.8f5acf179aa7.webp",
+      "status": 200,
+      "bytes": 41020,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "41020",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "etag": "\"6b0ae2b7-a03c\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/work-scenarios/rakovina.aba61def2919.webp",
+      "status": 200,
+      "bytes": 151144,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "151144",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "etag": "\"6b0ae2b7-24e68\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/work-scenarios/road-320.2c9fc0c6b186.webp",
+      "status": 200,
+      "bytes": 43246,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "43246",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "etag": "\"6b0ae2b7-a8ee\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/work-scenarios/road-640.8c9946ce0ce1.webp",
+      "status": 200,
+      "bytes": 143430,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "143430",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "etag": "\"6b0ae2b7-23046\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/work-scenarios/road.68bc68697e1c.webp",
+      "status": 200,
+      "bytes": 531618,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "531618",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "etag": "\"6b0ae2b7-81ca2\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/js/metrica.c01a57f50655.js",
+      "status": 200,
+      "bytes": 1282,
+      "headers": {
+        "content-type": "application/javascript",
+        "content-length": "1282",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "vary": "Accept-Encoding",
+        "etag": "\"6b0ae2b7-502\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/js/site.eecb58e135a8.js?v=20261128-form-recovery",
+      "status": 200,
+      "bytes": 13768,
+      "headers": {
+        "content-type": "application/javascript",
+        "content-length": "13768",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "vary": "Accept-Encoding",
+        "etag": "\"6b0ae2b7-35c8\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/img/hero-service-van.71aec8821816.webp",
+      "status": 200,
+      "bytes": 60594,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "60594",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "etag": "\"6b0ae2b7-ecb2\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000"
+      }
+    }
+  ],
+  "compression_probes": [
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+      "status": 200,
+      "bytes": 14409,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "vary": "Cookie",
+        "referrer-policy": "same-origin",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "content-encoding": "gzip"
+      }
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/static/css/site.843600d0d982.css?v=20261128-seo",
+      "status": 200,
+      "bytes": 25506,
+      "headers": {
+        "content-type": "text/css",
+        "last-modified": "Sat, 28 Nov 2026 14:18:31 GMT",
+        "vary": "Accept-Encoding",
+        "etag": "W/\"6b0ae2b7-1818a\"",
+        "expires": "Tue, 12 Jan 2027 14:19:26 GMT",
+        "cache-control": "max-age=3888000",
+        "content-encoding": "gzip"
+      }
+    }
+  ],
+  "winter_related_links": [
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-kanalizacii/",
+      "links": [
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-vodoprovoda-parogeneratorom/",
+      "links": [
+        "/otogrev-kanalizacii/",
+        "/otogrev-livnevoy-kanalizacii/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ]
+    },
+    {
+      "url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-livnevoy-kanalizacii/",
+      "links": [
+        "/otogrev-kanalizacii/",
+        "/otogrev-vodoprovoda-parogeneratorom/",
+        "/videoinspetsiya-kanalizacionnyh-trub/"
+      ]
+    }
+  ],
+  "baseline_file": "/tmp/zasor-followup-release-baseline.json",
+  "browser": {
+    "checked_at_utc": "2026-11-28T14:20:20.782Z",
+    "method": "Production Playwright Chrome, 390/1440 width, homepage and hydrodynamic service. Initial viewport observed before scrolling. Analytics requests blocked before network; all non-GET and any MP4/WebM requests blocked. No real form submitted. Separate mock UI test entered fictional values and locally fulfilled one 422; no POST reached production; no inputs/session/cookies retained in evidence.",
+    "checks": [
+      {
+        "path": "/",
+        "width": 390,
+        "status": 200,
+        "initial": {
+          "scroll_y": 0,
+          "viewport": 390,
+          "scroll_width": 390,
+          "video_count": 4,
+          "videos": [
+            {
+              "preload": "none",
+              "autoplay": false,
+              "poster": false
+            },
+            {
+              "preload": "none",
+              "autoplay": false,
+              "poster": false
+            },
+            {
+              "preload": "none",
+              "autoplay": false,
+              "poster": false
+            },
+            {
+              "preload": "none",
+              "autoplay": false,
+              "poster": false
+            }
+          ],
+          "h1_count": 1,
+          "duplicate_ids": []
+        },
+        "video_requests_before_interaction": 0,
+        "open": {
+          "open": true,
+          "aria_hidden": "false",
+          "focus_inside": true
+        },
+        "tab_focus_inside": true,
+        "tab_wrap": true,
+        "shift_tab_wrap": true,
+        "closed": true,
+        "focus_returned": true,
+        "total_video_requests_attempted": 0
+      },
+      {
+        "path": "/gidrodinamicheskaya-prochistka/",
+        "width": 390,
+        "status": 200,
+        "initial": {
+          "scroll_y": 0,
+          "viewport": 390,
+          "scroll_width": 390,
+          "video_count": 0,
+          "videos": [],
+          "h1_count": 1,
+          "duplicate_ids": []
+        },
+        "video_requests_before_interaction": 0,
+        "open": {
+          "open": true,
+          "aria_hidden": "false",
+          "focus_inside": true
+        },
+        "tab_focus_inside": true,
+        "tab_wrap": true,
+        "shift_tab_wrap": true,
+        "closed": true,
+        "focus_returned": true,
+        "total_video_requests_attempted": 0
+      },
+      {
+        "path": "/",
+        "width": 1440,
+        "status": 200,
+        "initial": {
+          "scroll_y": 0,
+          "viewport": 1440,
+          "scroll_width": 1440,
+          "video_count": 4,
+          "videos": [
+            {
+              "preload": "none",
+              "autoplay": false,
+              "poster": false
+            },
+            {
+              "preload": "none",
+              "autoplay": false,
+              "poster": false
+            },
+            {
+              "preload": "none",
+              "autoplay": false,
+              "poster": false
+            },
+            {
+              "preload": "none",
+              "autoplay": false,
+              "poster": false
+            }
+          ],
+          "h1_count": 1,
+          "duplicate_ids": []
+        },
+        "video_requests_before_interaction": 0,
+        "open": {
+          "open": true,
+          "aria_hidden": "false",
+          "focus_inside": true
+        },
+        "tab_focus_inside": true,
+        "tab_wrap": true,
+        "shift_tab_wrap": true,
+        "closed": true,
+        "focus_returned": true,
+        "total_video_requests_attempted": 0
+      },
+      {
+        "path": "/gidrodinamicheskaya-prochistka/",
+        "width": 1440,
+        "status": 200,
+        "initial": {
+          "scroll_y": 0,
+          "viewport": 1440,
+          "scroll_width": 1440,
+          "video_count": 0,
+          "videos": [],
+          "h1_count": 1,
+          "duplicate_ids": []
+        },
+        "video_requests_before_interaction": 0,
+        "open": {
+          "open": true,
+          "aria_hidden": "false",
+          "focus_inside": true
+        },
+        "tab_focus_inside": true,
+        "tab_wrap": true,
+        "shift_tab_wrap": true,
+        "closed": true,
+        "focus_returned": true,
+        "total_video_requests_attempted": 0
+      }
+    ],
+    "mock_form_recovery": {
+      "refreshed_token_value": true,
+      "refreshed_token_default_value": true,
+      "name_retained": true,
+      "phone_retained": true,
+      "comment_retained": true,
+      "status_visible": true,
+      "status_focused": true,
+      "status_message": "Срок действия формы истёк. Повторите отправку через 3 секунды.",
+      "status_role": "status",
+      "status_aria_live": "polite",
+      "submit_enabled": true,
+      "goals": [
+        "lead_form_open"
+      ],
+      "intercepted_mock_posts": 1,
+      "lead_submit_goal_absent": true,
+      "no_automatic_retry": true,
+      "real_post_forwarded": 0,
+      "method": "Mock UI test: Playwright fulfilled the only form POST locally with a fictional 422; it never reached production. No backend delivery claim."
+    },
+    "page_errors": [],
+    "analytics_requests_blocked": 5,
+    "non_get_requests": [],
+    "summary": {
+      "all_200": true,
+      "all_no_overflow": true,
+      "all_unique_ids": true,
+      "no_video_requests_initial": true,
+      "all_videos_preload_none": true,
+      "all_modal_keyboard_checks": true,
+      "no_page_errors": true,
+      "no_non_get_requests": true,
+      "mock_recovery_pass": true
+    },
+    "cleanup": {
+      "browser_closed": true,
+      "no_repository_runtime_directories_created": true
+    }
+  },
+  "limitations": [
+    "Mock recovery UI test fulfilled one fictional 422 entirely inside Playwright; no POST, invalid token or fictional contact data reached production.",
+    "This probe does not test real production lead creation, notification delivery or cryptographic validity of the refreshed token. Backend validation was outside this read-only browser probe.",
+    "Analytics endpoints were blocked and goal calls were intercepted for the mock; lead_submit was not called.",
+    "No new Lighthouse or field Core Web Vitals measurement was performed."
+  ],
+  "privacy": "No cookies, CSRF values, signed tokens, input data, contact details or full structured-data contact fields retained. The visible audit-refreshed-token is a fictional mock sentinel, not a production credential.",
+  "cleanup": {
+    "browser_closed": true,
+    "remaining_browser_processes": 0,
+    "runtime_directories_in_repository": []
+  },
+  "server_and_staging_evidence": "deployment-followup-2026-11-28.json",
+  "backend_recovery_verified_on_staging_mysql": {
+    "rollback_only_transaction": true,
+    "expired422_refreshed_token": true,
+    "too_fast422_minimum3seconds_preserved": true,
+    "notifications_called": 0
+  }
+}

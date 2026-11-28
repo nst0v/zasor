@@ -81,11 +81,19 @@ class LeadCreateView(CreateView):
 
     def form_invalid(self, form):
         message = "Проверьте отмеченные поля — заявка пока не отправлена."
+        errors = _json_form_errors(form)
+        if "form_time" in errors:
+            # The anti-spam field is hidden, so its actionable error must be
+            # visible in the form status rather than only beside an input.
+            message = errors["form_time"][0]
         if _wants_json(self.request):
-            return JsonResponse(
-                {"ok": False, "message": message, "errors": _json_form_errors(form)},
-                status=422,
-            )
+            payload = {"ok": False, "message": message, "errors": errors}
+            token_errors = form.errors.as_data().get("form_time", [])
+            if any(error.code in {"expired_token", "invalid_token", "missing_token"} for error in token_errors):
+                # Replace only an unusable token. A too-fast submission keeps
+                # its current token so waiting can satisfy the original limit.
+                payload["form_time"] = LeadForm().initial["form_time"]
+            return JsonResponse(payload, status=422)
         messages.error(self.request, message)
         next_url = self.request.POST.get("next") or self.request.META.get("HTTP_REFERER")
         return _safe_redirect(next_url, self.request, fallback="home")

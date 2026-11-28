@@ -1,0 +1,76 @@
+{
+  "verified_at_utc": "2026-11-28T14:19:51.537829+00:00",
+  "release": "seo-followup-20261128-35cce4c87a1f",
+  "runtime_files_sha256_verified": 141,
+  "environment_preserved": true,
+  "media_path_preserved": true,
+  "static_path_verified": true,
+  "python": "3.12.13",
+  "django": "5.2.19",
+  "database_engine": "django.db.backends.mysql",
+  "database_version": [
+    8,
+    0,
+    25
+  ],
+  "mysql_options": {
+    "charset": "utf8mb4",
+    "init_command": "SET sql_mode='STRICT_TRANS_TABLES'"
+  },
+  "debug": false,
+  "metrica_id": 112393621,
+  "webvisor": false,
+  "counts_after": {
+    "leads": 26,
+    "reviews": 8,
+    "services": 7,
+    "job_examples": 4
+  },
+  "pending_migrations": [],
+  "domain": "xn--80aafbeghwdm3cxacme.xn--p1ai",
+  "source_archive_sha256": "35cce4c87a1fa3ccd6e9ef0e3d4c18c1559d62632ab92a8fd5047e7c2df8a6ed",
+  "source_cutover_at_utc": "2026-11-28T14:18:31.539478+00:00",
+  "backup_directory": "/var/www/u3568610/data/backups/akvagidroservice/seo-followup-20261128T141504Z",
+  "backup_integrity_verified": true,
+  "schema_changed": false,
+  "media_changed": false,
+  "notification_settings_changed": false,
+  "staging_checks": 32,
+  "staging_form_recovery": {
+    "expired_status": 422,
+    "refreshed_token_returned": true,
+    "too_fast_status": 422,
+    "notification_calls": 0,
+    "test_transaction_rolled_back": true
+  },
+  "public_negative_form_validation": {
+    "status": 422,
+    "ok": false,
+    "new_token_returned": true,
+    "visible_message": "Не удалось проверить подлинность формы. Повторите отправку через 3 секунды.",
+    "error_fields": [
+      "consent",
+      "form_time",
+      "name",
+      "phone"
+    ],
+    "required_fields_omitted_no_real_lead": true
+  },
+  "tests": {
+    "django": 241,
+    "javascript": 13,
+    "legacy_release": 19
+  },
+  "changes": [
+    "service URL case normalized with query-preserving301",
+    "canonical and OG from service object URL",
+    "expired or invalid form token refreshed without losing fields",
+    "visible actionable anti-spam errors and preserved3secondwait",
+    "no automatic POST retry",
+    "thematic related winter services",
+    "preliminary price estimate separated from final agreement"
+  ],
+  "public_validation": "seo-production-followup-validation-2026-11-28.json",
+  "real_lead_and_notification_delivery_tested": false,
+  "documentation_synced_after_code_cutover": true
+}

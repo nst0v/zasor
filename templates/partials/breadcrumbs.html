@@ -1,4 +1,10 @@
-<nav class="breadcrumbs" aria-label="Хлебные крошки">
-  <a href="{% url 'home' %}">Главная</a>
-  {% block crumbs %}{% endblock %}
+{% if items %}
+<nav class="container breadcrumbs breadcrumbs-site" aria-label="Хлебные крошки">
+  <ol>
+    {% for item in items %}
+      <li>{% if forloop.last %}<span aria-current="page">{{ item.name }}</span>{% else %}<a href="{{ item.url }}">{{ item.name }}</a>{% endif %}</li>
+    {% endfor %}
+  </ol>
 </nav>
+<script type="application/ld+json">{{ breadcrumb_json }}</script>
+{% endif %}

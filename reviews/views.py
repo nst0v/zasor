@@ -6,6 +6,7 @@ from django.views.generic import ListView
 
 from core.spam import is_rate_limited
 from core.notifications import send_notification
+from core.seo import public_url
 from .forms import ReviewForm
 from .models import Review
 
@@ -22,6 +23,11 @@ class ReviewListView(ListView):
         context.setdefault("form", ReviewForm())
         context["seo_title"] = "Отзывы клиентов о прочистке канализации в Омске"
         context["seo_description"] = "Отзывы частных и коммерческих клиентов о сантехнических работах, прочистке и диагностике канализации."
+        page = context["page_obj"].number
+        context["canonical_url"] = public_url(self.request.path) + (f"?page={page}" if page > 1 else "")
+        if page > 1:
+            context["seo_title"] += f" — страница {page}"
+            context["seo_description"] += f" Страница {page}."
         return context
 
     def _render_form_errors(self, form, *, status=422):

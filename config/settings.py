@@ -1,4 +1,5 @@
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import environ
 from django.core.exceptions import ImproperlyConfigured
@@ -13,6 +14,34 @@ SECRET_KEY = env("SECRET_KEY", default="dev-only-secret-key" if DEBUG else "")
 if not DEBUG and SECRET_KEY in {"", "dev-only-secret-key", "replace-with-a-local-development-key"}:
     raise ImproperlyConfigured("Set a private SECRET_KEY before running with DEBUG=False.")
 ALLOWED_HOSTS = env.list("ALLOWED_HOSTS", default=["127.0.0.1", "localhost"])
+
+# A public URL must not depend on a request's Host header, proxy scheme or tags.
+PUBLIC_SITE_URL = env(
+    "PUBLIC_SITE_URL", default="https://xn--80aafbeghwdm3cxacme.xn--p1ai"
+).rstrip("/")
+try:
+    _public_url = urlsplit(PUBLIC_SITE_URL)
+    _public_port = _public_url.port
+except ValueError as error:
+    raise ImproperlyConfigured("PUBLIC_SITE_URL has an invalid hostname or port.") from error
+if (
+    _public_url.scheme != "https"
+    or not _public_url.hostname
+    or _public_url.username
+    or _public_url.password
+    or _public_url.path
+    or _public_url.query
+    or _public_url.fragment
+):
+    raise ImproperlyConfigured("PUBLIC_SITE_URL must be an HTTPS origin without a path or query.")
+try:
+    _public_host = _public_url.hostname.encode("idna").decode("ascii").lower()
+except UnicodeError as error:
+    raise ImproperlyConfigured("PUBLIC_SITE_URL has an invalid hostname.") from error
+if ":" in _public_host:
+    _public_host = f"[{_public_host}]"
+_public_authority = _public_host + (f":{_public_port}" if _public_port not in {None, 443} else "")
+PUBLIC_SITE_URL = f"https://{_public_authority}"
 
 SESSION_COOKIE_SECURE = env.bool("SESSION_COOKIE_SECURE", default=not DEBUG)
 CSRF_COOKIE_SECURE = env.bool("CSRF_COOKIE_SECURE", default=not DEBUG)
@@ -41,6 +70,7 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
+    "core.middleware.PublicSeoMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
     "leads.middleware.LeadAttributionMiddleware",
     "django.middleware.common.CommonMiddleware",
@@ -74,6 +104,11 @@ TEMPLATES = [
 WSGI_APPLICATION = "config.wsgi.application"
 
 DATABASES = {"default": env.db(default=f"sqlite:///{BASE_DIR / 'db.sqlite3'}")}
+if DATABASES["default"]["ENGINE"] == "django.db.backends.mysql":
+    # Preserve the REG.RU production database's Unicode and strict SQL settings.
+    DATABASES["default"].setdefault("OPTIONS", {}).update(
+        {"charset": "utf8mb4", "init_command": "SET sql_mode='STRICT_TRANS_TABLES'"}
+    )
 
 AUTH_PASSWORD_VALIDATORS = [
     {"NAME": "django.contrib.auth.password_validation.UserAttributeSimilarityValidator"},
