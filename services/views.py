@@ -5,6 +5,7 @@ from django.views.generic import DetailView, ListView, TemplateView
 from core.seo import public_url
 
 from .models import PriceItem, Service
+from .pricing import attach_service_prices, service_description_with_price
 
 
 _WINTER_SERVICE_SLUGS = (
@@ -32,6 +33,7 @@ class ServiceListView(ListView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
+        attach_service_prices(context["services"])
         context["seo_title"] = "Услуги прочистки канализации и сантехника в Омске"
         context["seo_description"] = "Гидродинамическая и механическая прочистка, видеоинспекция труб, сантехник на дом и отогрев канализации в Омске."
         return context
@@ -75,9 +77,11 @@ class ServiceDetailView(DetailView):
         context = super().get_context_data(**kwargs)
         service = self.object
         context["related_services"] = self.get_related_services()
+        attach_service_prices([service, *context["related_services"]])
+        context["price_item"] = service.price_item
         context["canonical_url"] = public_url(service.get_absolute_url())
         context["seo_title"] = service.seo_title or service.hero_title
-        context["seo_description"] = service.seo_description or service.short_description
+        context["seo_description"] = service_description_with_price(service)
         context["service_faqs"] = service.faqs.filter(is_published=True)
         return context
 

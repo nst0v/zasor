@@ -73,6 +73,7 @@
         {% endif %}
         <h3><a href="{{ service.get_absolute_url }}">{{ service.title }}</a></h3>
         <p>{{ service.short_description }}</p>
+        {% include "partials/service_price.html" with price_item=service.price_item only %}
         <div class="card-actions"><a href="{{ service.get_absolute_url }}" aria-label="Об услуге: {{ service.title }}">Об услуге</a><button type="button" class="card-actions-trigger" data-open-sheet="lead" data-lead-type="service" data-lead-service="{{ service.pk }}" data-sheet-title="Заявка: {{ service.title }}" data-sheet-subtitle="Кратко опишите объект и симптомы — подготовим нужное оборудование.">Оставить заявку</button></div>
       </article>
     {% endfor %}
@@ -237,6 +238,7 @@
       </div>
       <div style="text-align:right">
         <strong>{% if price.is_negotiable %}Договорная{% else %}от {{ price.price_from }} ₽{% endif %}</strong>
+        {% if not price.is_negotiable %}<span class="price-unit">{{ price.unit }}</span>{% endif %}
       </div>
     </div>
     {% endfor %}

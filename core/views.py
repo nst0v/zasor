@@ -4,6 +4,7 @@ from django.views.generic import TemplateView, View
 
 from reviews.models import Review
 from services.models import JobExample, PriceItem, Service, ServiceFAQ
+from services.pricing import attach_service_prices
 from .seo import public_url
 
 
@@ -12,7 +13,7 @@ class HomeView(TemplateView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        context["services"] = Service.objects.filter(is_published=True).order_by("sort_order")
+        context["services"] = attach_service_prices(Service.objects.filter(is_published=True).order_by("sort_order"))
         context["reviews"] = Review.objects.filter(is_published=True).order_by("-created_at")[:6]
         context["faqs"] = ServiceFAQ.objects.filter(service__isnull=True, is_published=True).order_by("sort_order")[:8]
         context["prices"] = PriceItem.objects.filter(is_published=True).order_by("sort_order")[:5]

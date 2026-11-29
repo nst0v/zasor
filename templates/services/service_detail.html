@@ -6,6 +6,7 @@
     <div>
       <h1>{{ service.hero_title }}</h1>
       <p>{{ service.hero_subtitle }}</p>
+      {% include "partials/service_price.html" with price_item=price_item only %}
       <div class="hero-actions"><button type="button" class="btn" data-open-sheet="lead" data-lead-type="service" data-lead-service="{{ service.pk }}" data-sheet-title="Заявка: {{ service.title }}" data-sheet-subtitle="Опишите ситуацию — приедем с нужным оборудованием и согласуем цену до старта работ.">Оставить заявку</button><a class="btn btn-outline" href="{{ phone_href }}">Позвонить</a></div>
     </div>
     <div class="service-scene service-scene-small">
@@ -35,6 +36,7 @@
     <aside class="side-card side-card-cta" id="service-form">
       <h2>Оставить заявку</h2>
       <p class="side-card-lede">До выезда обсудим задачу и ориентир по стоимости. Точную стоимость согласуем после осмотра, до начала работ.</p>
+      {% include "partials/service_price.html" with price_item=price_item only %}
       <button type="button" class="btn btn-wide" data-open-sheet="lead" data-lead-type="service" data-lead-service="{{ service.pk }}" data-sheet-title="Заявка: {{ service.title }}" data-sheet-subtitle="Напишите адрес или район, что не работает и когда удобно принять звонок.">Оставить заявку</button>
       <a class="side-card-phone" href="{{ phone_href }}">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.4 15.4 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V19a1 1 0 0 1-1 1A17 17 0 0 1 3 3a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1L6.6 10.8Z" fill="currentColor"/></svg>
@@ -67,6 +69,7 @@
       <div class="rel-card-body">
         <h3 class="rel-card-title">{{ item.title }}</h3>
         <p class="rel-card-text">{{ item.short_description }}</p>
+        {% include "partials/service_price.html" with price_item=item.price_item only %}
       </div>
       <div class="rel-card-footer">
         <a class="rel-card-link" href="{{ item.get_absolute_url }}" aria-label="{{ item.title }} — подробнее">
