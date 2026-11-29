@@ -1,0 +1,1109 @@
+{
+  "release": "prices-20261129-9699e8e8894b",
+  "code": "89d9716",
+  "checked_at_utc": "2026-11-29T15:03:45.517354+00:00",
+  "method": "Read-only GET of /ceny/, homepage, catalog and seven service pages, plus referenced site CSS/JS. Parsed public price/title/unit/meta only. No cookies, form tokens or personal inputs retained.",
+  "expected_amount_source": "Owner order and amounts from delegated request; service→price-title mapping from services/pricing.py. Meter unit fixed by owner; existing non-meter labels compared consistently against /ceny/.",
+  "expected_service_prices": {
+    "mekhanicheskaya-prochistka": {
+      "title": "Механическая прочистка засора",
+      "price": "от 3000 ₽",
+      "meter_unit": null,
+      "unit": "за работу"
+    },
+    "gidrodinamicheskaya-prochistka": {
+      "title": "Гидродинамическая промывка",
+      "price": "от 200 ₽",
+      "meter_unit": "за погонный метр",
+      "unit": "за погонный метр"
+    },
+    "videoinspetsiya-kanalizacionnyh-trub": {
+      "title": "Видеоинспекция труб",
+      "price": "от 6000 ₽",
+      "meter_unit": null,
+      "unit": "за диагностику"
+    },
+    "santehnik-v-kvartire": {
+      "title": "Вызов сантехника",
+      "price": "от 3000 ₽",
+      "meter_unit": null,
+      "unit": "за работу"
+    },
+    "otogrev-kanalizacii": {
+      "title": "Отогрев канализации",
+      "price": "от 500 ₽",
+      "meter_unit": "за погонный метр",
+      "unit": "за погонный метр"
+    },
+    "otogrev-vodoprovoda-parogeneratorom": {
+      "title": "Отогрев водопровода парогенератором",
+      "price": "от 6000 ₽",
+      "meter_unit": null,
+      "unit": "за работу"
+    },
+    "otogrev-livnevoy-kanalizacii": {
+      "title": "Отогрев ливневой канализации",
+      "price": "от 500 ₽",
+      "meter_unit": "за погонный метр",
+      "unit": "за погонный метр"
+    }
+  },
+  "pages": [
+    {
+      "path": "/ceny/",
+      "status": 200,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/ceny/"
+      ],
+      "h1": "Цены на услуги",
+      "meta_description": "Ориентировочная стоимость прочистки канализации, видеоинспекции, отогрева труб и вызова сантехника в Омске.",
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/ceny/",
+      "price_cards": [
+        {
+          "order": 1,
+          "title": "Механическая прочистка засора",
+          "price": "от 3000 ₽",
+          "unit": "за работу"
+        },
+        {
+          "order": 2,
+          "title": "Гидродинамическая промывка",
+          "price": "от 200 ₽",
+          "unit": "за погонный метр"
+        },
+        {
+          "order": 3,
+          "title": "Видеоинспекция труб",
+          "price": "от 6000 ₽",
+          "unit": "за диагностику"
+        },
+        {
+          "order": 4,
+          "title": "Вызов сантехника",
+          "price": "от 3000 ₽",
+          "unit": "за работу"
+        },
+        {
+          "order": 5,
+          "title": "Отогрев канализации",
+          "price": "от 500 ₽",
+          "unit": "за погонный метр"
+        },
+        {
+          "order": 6,
+          "title": "Отогрев водопровода парогенератором",
+          "price": "от 6000 ₽",
+          "unit": "за работу"
+        },
+        {
+          "order": 7,
+          "title": "Отогрев ливневой канализации",
+          "price": "от 500 ₽",
+          "unit": "за погонный метр"
+        }
+      ],
+      "og_description_matches_meta": true,
+      "twitter_description_matches_meta": true
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+      ],
+      "h1": "Прочистка канализации и устранение засоров в Омске",
+      "meta_description": "Устранение засоров, гидродинамическая и механическая прочистка канализации в Омске. Согласуем стоимость до начала работ. Позвоните или оставьте заявку.",
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/",
+      "home_price_rows": [
+        {
+          "order": 1,
+          "title": "Механическая прочистка засора",
+          "price": "от 3000 ₽",
+          "unit": "за работу"
+        },
+        {
+          "order": 2,
+          "title": "Гидродинамическая промывка",
+          "price": "от 200 ₽",
+          "unit": "за погонный метр"
+        },
+        {
+          "order": 3,
+          "title": "Видеоинспекция труб",
+          "price": "от 6000 ₽",
+          "unit": "за диагностику"
+        },
+        {
+          "order": 4,
+          "title": "Вызов сантехника",
+          "price": "от 3000 ₽",
+          "unit": "за работу"
+        },
+        {
+          "order": 5,
+          "title": "Отогрев канализации",
+          "price": "от 500 ₽",
+          "unit": "за погонный метр"
+        }
+      ],
+      "service_cards": [
+        {
+          "href": "/gidrodinamicheskaya-prochistka/",
+          "title": "Гидродинамическая прочистка",
+          "price": "от 200 ₽",
+          "unit": "за погонный метр"
+        },
+        {
+          "href": "/mekhanicheskaya-prochistka/",
+          "title": "Механическая прочистка",
+          "price": "от 3000 ₽",
+          "unit": "за работу"
+        },
+        {
+          "href": "/videoinspetsiya-kanalizacionnyh-trub/",
+          "title": "Видеоинспекция канализационных труб",
+          "price": "от 6000 ₽",
+          "unit": "за диагностику"
+        },
+        {
+          "href": "/santehnik-v-kvartire/",
+          "title": "Сантехник в квартире",
+          "price": "от 3000 ₽",
+          "unit": "за работу"
+        },
+        {
+          "href": "/otogrev-kanalizacii/",
+          "title": "Отогрев канализации",
+          "price": "от 500 ₽",
+          "unit": "за погонный метр"
+        },
+        {
+          "href": "/otogrev-vodoprovoda-parogeneratorom/",
+          "title": "Отогрев водопровода парогенератором",
+          "price": "от 6000 ₽",
+          "unit": "за работу"
+        },
+        {
+          "href": "/otogrev-livnevoy-kanalizacii/",
+          "title": "Отогрев ливневой канализации",
+          "price": "от 500 ₽",
+          "unit": "за погонный метр"
+        }
+      ],
+      "og_description_matches_meta": true,
+      "twitter_description_matches_meta": true
+    },
+    {
+      "path": "/uslugi/",
+      "status": 200,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/"
+      ],
+      "h1": "Услуги",
+      "meta_description": "Гидродинамическая и механическая прочистка, видеоинспекция труб, сантехник на дом и отогрев канализации в Омске.",
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/",
+      "service_cards": [
+        {
+          "href": "/gidrodinamicheskaya-prochistka/",
+          "title": "Гидродинамическая прочистка",
+          "price": "от 200 ₽",
+          "unit": "за погонный метр"
+        },
+        {
+          "href": "/mekhanicheskaya-prochistka/",
+          "title": "Механическая прочистка",
+          "price": "от 3000 ₽",
+          "unit": "за работу"
+        },
+        {
+          "href": "/videoinspetsiya-kanalizacionnyh-trub/",
+          "title": "Видеоинспекция канализационных труб",
+          "price": "от 6000 ₽",
+          "unit": "за диагностику"
+        },
+        {
+          "href": "/santehnik-v-kvartire/",
+          "title": "Сантехник в квартире",
+          "price": "от 3000 ₽",
+          "unit": "за работу"
+        },
+        {
+          "href": "/otogrev-kanalizacii/",
+          "title": "Отогрев канализации",
+          "price": "от 500 ₽",
+          "unit": "за погонный метр"
+        },
+        {
+          "href": "/otogrev-vodoprovoda-parogeneratorom/",
+          "title": "Отогрев водопровода парогенератором",
+          "price": "от 6000 ₽",
+          "unit": "за работу"
+        },
+        {
+          "href": "/otogrev-livnevoy-kanalizacii/",
+          "title": "Отогрев ливневой канализации",
+          "price": "от 500 ₽",
+          "unit": "за погонный метр"
+        }
+      ],
+      "og_description_matches_meta": true,
+      "twitter_description_matches_meta": true
+    },
+    {
+      "path": "/mekhanicheskaya-prochistka/",
+      "status": 200,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/mekhanicheskaya-prochistka/"
+      ],
+      "h1": "Механическая прочистка засоров в Омске",
+      "meta_description": "Устраняем локальные засоры тросовыми машинами и ручным инструментом без лишнего демонтажа. Стоимость — от 3000 ₽ за работу.",
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/mekhanicheskaya-prochistka/",
+      "related_cards": [
+        {
+          "href": "/gidrodinamicheskaya-prochistka/",
+          "title": "Гидродинамическая прочистка",
+          "price": "от 200 ₽",
+          "unit": "за погонный метр"
+        },
+        {
+          "href": "/videoinspetsiya-kanalizacionnyh-trub/",
+          "title": "Видеоинспекция канализационных труб",
+          "price": "от 6000 ₽",
+          "unit": "за диагностику"
+        },
+        {
+          "href": "/santehnik-v-kvartire/",
+          "title": "Сантехник в квартире",
+          "price": "от 3000 ₽",
+          "unit": "за работу"
+        }
+      ],
+      "own_hero_price": {
+        "price": "от 3000 ₽",
+        "unit": "за работу"
+      },
+      "own_sidebar_price": {
+        "price": "от 3000 ₽",
+        "unit": "за работу"
+      },
+      "og_description_matches_meta": true,
+      "twitter_description_matches_meta": true
+    },
+    {
+      "path": "/gidrodinamicheskaya-prochistka/",
+      "status": 200,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/"
+      ],
+      "h1": "Гидродинамическая прочистка канализации в Омске",
+      "meta_description": "Промываем трубы водой под давлением, удаляем жир, ил, песок и плотные отложения. Стоимость — от 200 ₽ за погонный метр.",
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/",
+      "related_cards": [
+        {
+          "href": "/mekhanicheskaya-prochistka/",
+          "title": "Механическая прочистка",
+          "price": "от 3000 ₽",
+          "unit": "за работу"
+        },
+        {
+          "href": "/videoinspetsiya-kanalizacionnyh-trub/",
+          "title": "Видеоинспекция канализационных труб",
+          "price": "от 6000 ₽",
+          "unit": "за диагностику"
+        },
+        {
+          "href": "/santehnik-v-kvartire/",
+          "title": "Сантехник в квартире",
+          "price": "от 3000 ₽",
+          "unit": "за работу"
+        }
+      ],
+      "own_hero_price": {
+        "price": "от 200 ₽",
+        "unit": "за погонный метр"
+      },
+      "own_sidebar_price": {
+        "price": "от 200 ₽",
+        "unit": "за погонный метр"
+      },
+      "og_description_matches_meta": true,
+      "twitter_description_matches_meta": true
+    },
+    {
+      "path": "/videoinspetsiya-kanalizacionnyh-trub/",
+      "status": 200,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/videoinspetsiya-kanalizacionnyh-trub/"
+      ],
+      "h1": "Видеоинспекция канализационных труб в Омске",
+      "meta_description": "Проверяем состояние труб камерой, находим засоры, провалы, трещины и ошибки монтажа. Стоимость — от 6000 ₽ за диагностику.",
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/videoinspetsiya-kanalizacionnyh-trub/",
+      "related_cards": [
+        {
+          "href": "/gidrodinamicheskaya-prochistka/",
+          "title": "Гидродинамическая прочистка",
+          "price": "от 200 ₽",
+          "unit": "за погонный метр"
+        },
+        {
+          "href": "/mekhanicheskaya-prochistka/",
+          "title": "Механическая прочистка",
+          "price": "от 3000 ₽",
+          "unit": "за работу"
+        },
+        {
+          "href": "/santehnik-v-kvartire/",
+          "title": "Сантехник в квартире",
+          "price": "от 3000 ₽",
+          "unit": "за работу"
+        }
+      ],
+      "own_hero_price": {
+        "price": "от 6000 ₽",
+        "unit": "за диагностику"
+      },
+      "own_sidebar_price": {
+        "price": "от 6000 ₽",
+        "unit": "за диагностику"
+      },
+      "og_description_matches_meta": true,
+      "twitter_description_matches_meta": true
+    },
+    {
+      "path": "/santehnik-v-kvartire/",
+      "status": 200,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/santehnik-v-kvartire/"
+      ],
+      "h1": "Сантехник в квартиру в Омске",
+      "meta_description": "Устраняем протечки, меняем сифоны, смесители, арматуру, подключаем сантехнику и чистим сливы. Стоимость — от 3000 ₽ за работу.",
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/santehnik-v-kvartire/",
+      "related_cards": [
+        {
+          "href": "/mekhanicheskaya-prochistka/",
+          "title": "Механическая прочистка",
+          "price": "от 3000 ₽",
+          "unit": "за работу"
+        },
+        {
+          "href": "/gidrodinamicheskaya-prochistka/",
+          "title": "Гидродинамическая прочистка",
+          "price": "от 200 ₽",
+          "unit": "за погонный метр"
+        },
+        {
+          "href": "/videoinspetsiya-kanalizacionnyh-trub/",
+          "title": "Видеоинспекция канализационных труб",
+          "price": "от 6000 ₽",
+          "unit": "за диагностику"
+        }
+      ],
+      "own_hero_price": {
+        "price": "от 3000 ₽",
+        "unit": "за работу"
+      },
+      "own_sidebar_price": {
+        "price": "от 3000 ₽",
+        "unit": "за работу"
+      },
+      "og_description_matches_meta": true,
+      "twitter_description_matches_meta": true
+    },
+    {
+      "path": "/otogrev-kanalizacii/",
+      "status": 200,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-kanalizacii/"
+      ],
+      "h1": "Отогрев канализации в Омске",
+      "meta_description": "Отогреваем промерзшие участки канализации и помогаем снизить риск повторного замерзания. Стоимость — от 500 ₽ за погонный метр.",
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-kanalizacii/",
+      "related_cards": [
+        {
+          "href": "/otogrev-vodoprovoda-parogeneratorom/",
+          "title": "Отогрев водопровода парогенератором",
+          "price": "от 6000 ₽",
+          "unit": "за работу"
+        },
+        {
+          "href": "/otogrev-livnevoy-kanalizacii/",
+          "title": "Отогрев ливневой канализации",
+          "price": "от 500 ₽",
+          "unit": "за погонный метр"
+        },
+        {
+          "href": "/videoinspetsiya-kanalizacionnyh-trub/",
+          "title": "Видеоинспекция канализационных труб",
+          "price": "от 6000 ₽",
+          "unit": "за диагностику"
+        }
+      ],
+      "own_hero_price": {
+        "price": "от 500 ₽",
+        "unit": "за погонный метр"
+      },
+      "own_sidebar_price": {
+        "price": "от 500 ₽",
+        "unit": "за погонный метр"
+      },
+      "og_description_matches_meta": true,
+      "twitter_description_matches_meta": true
+    },
+    {
+      "path": "/otogrev-vodoprovoda-parogeneratorom/",
+      "status": 200,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-vodoprovoda-parogeneratorom/"
+      ],
+      "h1": "Отогрев водопровода парогенератором в Омске",
+      "meta_description": "Отогреваем замерзший водопровод парогенератором — безопасно для труб, без демонтажа. Стоимость — от 6000 ₽ за работу.",
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-vodoprovoda-parogeneratorom/",
+      "related_cards": [
+        {
+          "href": "/otogrev-kanalizacii/",
+          "title": "Отогрев канализации",
+          "price": "от 500 ₽",
+          "unit": "за погонный метр"
+        },
+        {
+          "href": "/otogrev-livnevoy-kanalizacii/",
+          "title": "Отогрев ливневой канализации",
+          "price": "от 500 ₽",
+          "unit": "за погонный метр"
+        },
+        {
+          "href": "/videoinspetsiya-kanalizacionnyh-trub/",
+          "title": "Видеоинспекция канализационных труб",
+          "price": "от 6000 ₽",
+          "unit": "за диагностику"
+        }
+      ],
+      "own_hero_price": {
+        "price": "от 6000 ₽",
+        "unit": "за работу"
+      },
+      "own_sidebar_price": {
+        "price": "от 6000 ₽",
+        "unit": "за работу"
+      },
+      "og_description_matches_meta": true,
+      "twitter_description_matches_meta": true
+    },
+    {
+      "path": "/otogrev-livnevoy-kanalizacii/",
+      "status": 200,
+      "canonical": [
+        "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-livnevoy-kanalizacii/"
+      ],
+      "h1": "Отогрев ливневой канализации в Омске",
+      "meta_description": "Отогреваем промерзшие ливнёвки, восстанавливаем отвод талых и дождевых вод. Стоимость — от 500 ₽ за погонный метр.",
+      "og_url": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-livnevoy-kanalizacii/",
+      "related_cards": [
+        {
+          "href": "/otogrev-kanalizacii/",
+          "title": "Отогрев канализации",
+          "price": "от 500 ₽",
+          "unit": "за погонный метр"
+        },
+        {
+          "href": "/otogrev-vodoprovoda-parogeneratorom/",
+          "title": "Отогрев водопровода парогенератором",
+          "price": "от 6000 ₽",
+          "unit": "за работу"
+        },
+        {
+          "href": "/videoinspetsiya-kanalizacionnyh-trub/",
+          "title": "Видеоинспекция канализационных труб",
+          "price": "от 6000 ₽",
+          "unit": "за диагностику"
+        }
+      ],
+      "own_hero_price": {
+        "price": "от 500 ₽",
+        "unit": "за погонный метр"
+      },
+      "own_sidebar_price": {
+        "price": "от 500 ₽",
+        "unit": "за погонный метр"
+      },
+      "og_description_matches_meta": true,
+      "twitter_description_matches_meta": true
+    }
+  ],
+  "assets": [
+    {
+      "path": "/static/css/site.843600d0d982.css?v=20261128-seo",
+      "status": 200,
+      "bytes": 98698,
+      "cache_control": "max-age=3888000"
+    },
+    {
+      "path": "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery",
+      "status": 200,
+      "bytes": 13768,
+      "cache_control": "max-age=3888000"
+    }
+  ],
+  "summary": {
+    "http_checks": 56,
+    "http_checks_passed": 56,
+    "all_http_checks_passed": true,
+    "browser": {
+      "states": 40,
+      "all_200": true,
+      "all_no_horizontal_overflow": true,
+      "all_prices_visible": true,
+      "all_text_unclipped": true,
+      "all_cta_centers_uncovered": true,
+      "no_page_errors": true,
+      "no_non_get_requests": true
+    },
+    "all_checks_passed": true,
+    "real_form_posts": 0
+  },
+  "baseline": "/tmp/zasor-price-baseline-2026-11-29.json",
+  "asset_references": {
+    "stylesheets": [
+      "/static/css/site.843600d0d982.css?v=20261128-seo"
+    ],
+    "site_scripts": [
+      "/static/js/site.eecb58e135a8.js?v=20261128-form-recovery"
+    ],
+    "all_target_pages_reference_same_assets": true
+  },
+  "browser": {
+    "checked_at_utc": "2026-11-29T15:05:02.784Z",
+    "method": "Production Chrome, all 10 target pages at 390/1440px with JavaScript on and off. Only GET allowed; analytics/video network blocked. Price/title text visibility, actual overflow clipping ancestors and centered CTA hit testing checked. No buttons clicked, no forms submitted, no fields entered.",
+    "checks": [
+      {
+        "path": "/ceny/",
+        "width": 390,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 14,
+        "cta_targets_checked": 7,
+        "passed": true
+      },
+      {
+        "path": "/",
+        "width": 390,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 24,
+        "cta_targets_checked": 8,
+        "passed": true
+      },
+      {
+        "path": "/uslugi/",
+        "width": 390,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 14,
+        "cta_targets_checked": 7,
+        "passed": true
+      },
+      {
+        "path": "/mekhanicheskaya-prochistka/",
+        "width": 390,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/gidrodinamicheskaya-prochistka/",
+        "width": 390,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/videoinspetsiya-kanalizacionnyh-trub/",
+        "width": 390,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/santehnik-v-kvartire/",
+        "width": 390,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/otogrev-kanalizacii/",
+        "width": 390,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/otogrev-vodoprovoda-parogeneratorom/",
+        "width": 390,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/otogrev-livnevoy-kanalizacii/",
+        "width": 390,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/ceny/",
+        "width": 1440,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 14,
+        "cta_targets_checked": 7,
+        "passed": true
+      },
+      {
+        "path": "/",
+        "width": 1440,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 24,
+        "cta_targets_checked": 8,
+        "passed": true
+      },
+      {
+        "path": "/uslugi/",
+        "width": 1440,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 14,
+        "cta_targets_checked": 7,
+        "passed": true
+      },
+      {
+        "path": "/mekhanicheskaya-prochistka/",
+        "width": 1440,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/gidrodinamicheskaya-prochistka/",
+        "width": 1440,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/videoinspetsiya-kanalizacionnyh-trub/",
+        "width": 1440,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/santehnik-v-kvartire/",
+        "width": 1440,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/otogrev-kanalizacii/",
+        "width": 1440,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/otogrev-vodoprovoda-parogeneratorom/",
+        "width": 1440,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/otogrev-livnevoy-kanalizacii/",
+        "width": 1440,
+        "javaScriptEnabled": true,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/ceny/",
+        "width": 390,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 14,
+        "cta_targets_checked": 7,
+        "passed": true
+      },
+      {
+        "path": "/",
+        "width": 390,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 24,
+        "cta_targets_checked": 8,
+        "passed": true
+      },
+      {
+        "path": "/uslugi/",
+        "width": 390,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 14,
+        "cta_targets_checked": 7,
+        "passed": true
+      },
+      {
+        "path": "/mekhanicheskaya-prochistka/",
+        "width": 390,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/gidrodinamicheskaya-prochistka/",
+        "width": 390,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/videoinspetsiya-kanalizacionnyh-trub/",
+        "width": 390,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/santehnik-v-kvartire/",
+        "width": 390,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/otogrev-kanalizacii/",
+        "width": 390,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/otogrev-vodoprovoda-parogeneratorom/",
+        "width": 390,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/otogrev-livnevoy-kanalizacii/",
+        "width": 390,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 390,
+        "scroll_width": 390,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/ceny/",
+        "width": 1440,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 14,
+        "cta_targets_checked": 7,
+        "passed": true
+      },
+      {
+        "path": "/",
+        "width": 1440,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 24,
+        "cta_targets_checked": 8,
+        "passed": true
+      },
+      {
+        "path": "/uslugi/",
+        "width": 1440,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 14,
+        "cta_targets_checked": 7,
+        "passed": true
+      },
+      {
+        "path": "/mekhanicheskaya-prochistka/",
+        "width": 1440,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/gidrodinamicheskaya-prochistka/",
+        "width": 1440,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/videoinspetsiya-kanalizacionnyh-trub/",
+        "width": 1440,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/santehnik-v-kvartire/",
+        "width": 1440,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/otogrev-kanalizacii/",
+        "width": 1440,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/otogrev-vodoprovoda-parogeneratorom/",
+        "width": 1440,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      },
+      {
+        "path": "/otogrev-livnevoy-kanalizacii/",
+        "width": 1440,
+        "javaScriptEnabled": false,
+        "status": 200,
+        "viewport": 1440,
+        "scroll_width": 1440,
+        "price_text_count": 10,
+        "cta_targets_checked": 4,
+        "passed": true
+      }
+    ],
+    "analytics_requests_blocked": 40,
+    "non_get_requests_blocked": 0,
+    "video_requests_blocked": 0,
+    "page_errors": [],
+    "summary": {
+      "states": 40,
+      "all_200": true,
+      "all_no_horizontal_overflow": true,
+      "all_prices_visible": true,
+      "all_text_unclipped": true,
+      "all_cta_centers_uncovered": true,
+      "no_page_errors": true,
+      "no_non_get_requests": true
+    },
+    "cleanup": {
+      "browser_closed": true,
+      "no_repository_runtime_directories_created": true
+    }
+  },
+  "http_assertions": {
+    "passed": 56,
+    "names": [
+      "All 10 target pages HTTP 200",
+      "All canonical and OG URLs match clean page URL",
+      "Price list has 7 ordered owner-confirmed values",
+      "Meter prices 200/500 use exact owner-confirmed unit",
+      "All price rows have a visible nonempty unit",
+      "Homepage first 5 rows exactly match price list including units",
+      "/ service_cards gidrodinamicheskaya-prochistka owns correct amount/unit",
+      "/ service_cards mekhanicheskaya-prochistka owns correct amount/unit",
+      "/ service_cards videoinspetsiya-kanalizacionnyh-trub owns correct amount/unit",
+      "/ service_cards santehnik-v-kvartire owns correct amount/unit",
+      "/ service_cards otogrev-kanalizacii owns correct amount/unit",
+      "/ service_cards otogrev-vodoprovoda-parogeneratorom owns correct amount/unit",
+      "/ service_cards otogrev-livnevoy-kanalizacii owns correct amount/unit",
+      "/uslugi/ service_cards gidrodinamicheskaya-prochistka owns correct amount/unit",
+      "/uslugi/ service_cards mekhanicheskaya-prochistka owns correct amount/unit",
+      "/uslugi/ service_cards videoinspetsiya-kanalizacionnyh-trub owns correct amount/unit",
+      "/uslugi/ service_cards santehnik-v-kvartire owns correct amount/unit",
+      "/uslugi/ service_cards otogrev-kanalizacii owns correct amount/unit",
+      "/uslugi/ service_cards otogrev-vodoprovoda-parogeneratorom owns correct amount/unit",
+      "/uslugi/ service_cards otogrev-livnevoy-kanalizacii owns correct amount/unit",
+      "/mekhanicheskaya-prochistka/ related_cards gidrodinamicheskaya-prochistka owns correct amount/unit",
+      "/mekhanicheskaya-prochistka/ related_cards videoinspetsiya-kanalizacionnyh-trub owns correct amount/unit",
+      "/mekhanicheskaya-prochistka/ related_cards santehnik-v-kvartire owns correct amount/unit",
+      "/mekhanicheskaya-prochistka/ hero/sidebar prices match own confirmed tariff",
+      "/mekhanicheskaya-prochistka/ meta/OG/Twitter descriptions contain own price/unit",
+      "/gidrodinamicheskaya-prochistka/ related_cards mekhanicheskaya-prochistka owns correct amount/unit",
+      "/gidrodinamicheskaya-prochistka/ related_cards videoinspetsiya-kanalizacionnyh-trub owns correct amount/unit",
+      "/gidrodinamicheskaya-prochistka/ related_cards santehnik-v-kvartire owns correct amount/unit",
+      "/gidrodinamicheskaya-prochistka/ hero/sidebar prices match own confirmed tariff",
+      "/gidrodinamicheskaya-prochistka/ meta/OG/Twitter descriptions contain own price/unit",
+      "/videoinspetsiya-kanalizacionnyh-trub/ related_cards gidrodinamicheskaya-prochistka owns correct amount/unit",
+      "/videoinspetsiya-kanalizacionnyh-trub/ related_cards mekhanicheskaya-prochistka owns correct amount/unit",
+      "/videoinspetsiya-kanalizacionnyh-trub/ related_cards santehnik-v-kvartire owns correct amount/unit",
+      "/videoinspetsiya-kanalizacionnyh-trub/ hero/sidebar prices match own confirmed tariff",
+      "/videoinspetsiya-kanalizacionnyh-trub/ meta/OG/Twitter descriptions contain own price/unit",
+      "/santehnik-v-kvartire/ related_cards mekhanicheskaya-prochistka owns correct amount/unit",
+      "/santehnik-v-kvartire/ related_cards gidrodinamicheskaya-prochistka owns correct amount/unit",
+      "/santehnik-v-kvartire/ related_cards videoinspetsiya-kanalizacionnyh-trub owns correct amount/unit",
+      "/santehnik-v-kvartire/ hero/sidebar prices match own confirmed tariff",
+      "/santehnik-v-kvartire/ meta/OG/Twitter descriptions contain own price/unit",
+      "/otogrev-kanalizacii/ related_cards otogrev-vodoprovoda-parogeneratorom owns correct amount/unit",
+      "/otogrev-kanalizacii/ related_cards otogrev-livnevoy-kanalizacii owns correct amount/unit",
+      "/otogrev-kanalizacii/ related_cards videoinspetsiya-kanalizacionnyh-trub owns correct amount/unit",
+      "/otogrev-kanalizacii/ hero/sidebar prices match own confirmed tariff",
+      "/otogrev-kanalizacii/ meta/OG/Twitter descriptions contain own price/unit",
+      "/otogrev-vodoprovoda-parogeneratorom/ related_cards otogrev-kanalizacii owns correct amount/unit",
+      "/otogrev-vodoprovoda-parogeneratorom/ related_cards otogrev-livnevoy-kanalizacii owns correct amount/unit",
+      "/otogrev-vodoprovoda-parogeneratorom/ related_cards videoinspetsiya-kanalizacionnyh-trub owns correct amount/unit",
+      "/otogrev-vodoprovoda-parogeneratorom/ hero/sidebar prices match own confirmed tariff",
+      "/otogrev-vodoprovoda-parogeneratorom/ meta/OG/Twitter descriptions contain own price/unit",
+      "/otogrev-livnevoy-kanalizacii/ related_cards otogrev-kanalizacii owns correct amount/unit",
+      "/otogrev-livnevoy-kanalizacii/ related_cards otogrev-vodoprovoda-parogeneratorom owns correct amount/unit",
+      "/otogrev-livnevoy-kanalizacii/ related_cards videoinspetsiya-kanalizacionnyh-trub owns correct amount/unit",
+      "/otogrev-livnevoy-kanalizacii/ hero/sidebar prices match own confirmed tariff",
+      "/otogrev-livnevoy-kanalizacii/ meta/OG/Twitter descriptions contain own price/unit",
+      "Referenced current CSS/JS assets return HTTP 200"
+    ],
+    "failures": []
+  },
+  "limitations": [
+    "Browser verified layout and visible prices with JavaScript on/off; it did not submit applications or exercise notification delivery.",
+    "Owner amounts and meter units were checked independently; unchanged non-meter unit labels were compared consistently to the live price list.",
+    "No new Lighthouse or field CWV measurement was taken."
+  ],
+  "cleanup": {
+    "browser_closed": true,
+    "no_runtime_directories_created_in_repository": true
+  }
+}

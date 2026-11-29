@@ -1,0 +1,174 @@
+{
+  "verified_at_utc": "2026-11-29T15:03:20.842789+00:00",
+  "release": "prices-20261129-9699e8e8894b",
+  "backup_integrity_verified": true,
+  "environment_preserved": true,
+  "prices_verified": 7,
+  "metrica_id": 112393621,
+  "notification_channel": "max",
+  "schema_changed": false,
+  "static_changed": false,
+  "media_changed": false,
+  "real_form_submitted": false,
+  "source_commit": "89d97162b2e895f88d5efc117d5a501629522453",
+  "source_archive_sha256": "9699e8e8894b536576464c98d10fa2d42b399897cf3b21c9afc0d238e34417ea",
+  "source_cutover_at_utc": "2026-11-29T15:02:07.355029+00:00",
+  "backup_directory": "/var/www/u3568610/data/backups/akvagidroservice/prices-20261129T145407Z",
+  "counts_before": {
+    "leads": 27,
+    "reviews": 8,
+    "services": 7,
+    "job_examples": 4
+  },
+  "counts_after": {
+    "leads": 27,
+    "reviews": 8,
+    "services": 7,
+    "job_examples": 4
+  },
+  "database_engine": "django.db.backends.mysql",
+  "python": "3.12.13",
+  "django": "5.2.19",
+  "pending_migrations": [],
+  "staging_checks": 10,
+  "staging_price_update_transaction_rolled_back": true,
+  "tests": {
+    "django": 262,
+    "django_check": "passed",
+    "makemigrations_check": "no changes"
+  },
+  "prices": [
+    {
+      "title": "Механическая прочистка засора",
+      "price_from_rub": 3000,
+      "unit": "за работу"
+    },
+    {
+      "title": "Гидродинамическая промывка",
+      "price_from_rub": 200,
+      "unit": "за погонный метр"
+    },
+    {
+      "title": "Видеоинспекция труб",
+      "price_from_rub": 6000,
+      "unit": "за диагностику"
+    },
+    {
+      "title": "Вызов сантехника",
+      "price_from_rub": 3000,
+      "unit": "за работу"
+    },
+    {
+      "title": "Отогрев канализации",
+      "price_from_rub": 500,
+      "unit": "за погонный метр"
+    },
+    {
+      "title": "Отогрев водопровода парогенератором",
+      "price_from_rub": 6000,
+      "unit": "за работу"
+    },
+    {
+      "title": "Отогрев ливневой канализации",
+      "price_from_rub": 500,
+      "unit": "за погонный метр"
+    }
+  ],
+  "price_source": "Published PriceItem, explicit service slug mapping",
+  "price_locations": [
+    "/ceny/",
+    "home price list",
+    "home service cards",
+    "/uslugi/ cards",
+    "7 service pages: hero and side CTA",
+    "related service cards",
+    "service meta/OG/Twitter descriptions"
+  ],
+  "public_http_checks": [
+    {
+      "path": "/gidrodinamicheskaya-prochistka/",
+      "status": 200,
+      "price": "от 200 ₽",
+      "unit": "за погонный метр",
+      "description": "Промываем трубы водой под давлением, удаляем жир, ил, песок и плотные отложения. Стоимость — от 200 ₽ за погонный метр.",
+      "canonical": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/gidrodinamicheskaya-prochistka/"
+    },
+    {
+      "path": "/mekhanicheskaya-prochistka/",
+      "status": 200,
+      "price": "от 3000 ₽",
+      "unit": "за работу",
+      "description": "Устраняем локальные засоры тросовыми машинами и ручным инструментом без лишнего демонтажа. Стоимость — от 3000 ₽ за работу.",
+      "canonical": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/mekhanicheskaya-prochistka/"
+    },
+    {
+      "path": "/videoinspetsiya-kanalizacionnyh-trub/",
+      "status": 200,
+      "price": "от 6000 ₽",
+      "unit": "за диагностику",
+      "description": "Проверяем состояние труб камерой, находим засоры, провалы, трещины и ошибки монтажа. Стоимость — от 6000 ₽ за диагностику.",
+      "canonical": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/videoinspetsiya-kanalizacionnyh-trub/"
+    },
+    {
+      "path": "/santehnik-v-kvartire/",
+      "status": 200,
+      "price": "от 3000 ₽",
+      "unit": "за работу",
+      "description": "Устраняем протечки, меняем сифоны, смесители, арматуру, подключаем сантехнику и чистим сливы. Стоимость — от 3000 ₽ за работу.",
+      "canonical": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/santehnik-v-kvartire/"
+    },
+    {
+      "path": "/otogrev-kanalizacii/",
+      "status": 200,
+      "price": "от 500 ₽",
+      "unit": "за погонный метр",
+      "description": "Отогреваем промерзшие участки канализации и помогаем снизить риск повторного замерзания. Стоимость — от 500 ₽ за погонный метр.",
+      "canonical": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-kanalizacii/"
+    },
+    {
+      "path": "/otogrev-vodoprovoda-parogeneratorom/",
+      "status": 200,
+      "price": "от 6000 ₽",
+      "unit": "за работу",
+      "description": "Отогреваем замерзший водопровод парогенератором — безопасно для труб, без демонтажа. Стоимость — от 6000 ₽ за работу.",
+      "canonical": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-vodoprovoda-parogeneratorom/"
+    },
+    {
+      "path": "/otogrev-livnevoy-kanalizacii/",
+      "status": 200,
+      "price": "от 500 ₽",
+      "unit": "за погонный метр",
+      "description": "Отогреваем промерзшие ливнёвки, восстанавливаем отвод талых и дождевых вод. Стоимость — от 500 ₽ за погонный метр.",
+      "canonical": "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-livnevoy-kanalizacii/"
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "confirmed_prices_present": true
+    },
+    {
+      "path": "/ceny/",
+      "status": 200,
+      "confirmed_prices_present": true
+    },
+    {
+      "path": "/uslugi/",
+      "status": 200,
+      "confirmed_prices_present": true
+    }
+  ],
+  "public_validation": "seo-production-prices-validation-2026-11-29.json",
+  "documentation_synced_after_code_cutover": true,
+  "changed_files_sha256_verified_at_code_cutover": 14,
+  "public_http_assertions_passed": 56,
+  "public_browser_states_passed": 40,
+  "browser_viewport_widths": [
+    390,
+    1440
+  ],
+  "browser_javascript_modes": [
+    "enabled",
+    "disabled"
+  ],
+  "runtime_files_sha256_verified_after_documentation_sync": 12
+}
