@@ -6,6 +6,7 @@ from core.seo import public_url
 
 from .models import PriceItem, Service
 from .pricing import attach_service_prices, service_description_with_price
+from .winter_content import WINTER_CONTENT
 
 
 _WINTER_SERVICE_SLUGS = (
@@ -34,8 +35,8 @@ class ServiceListView(ListView):
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         attach_service_prices(context["services"])
-        context["seo_title"] = "Услуги прочистки канализации и сантехника в Омске"
-        context["seo_description"] = "Гидродинамическая и механическая прочистка, видеоинспекция труб, сантехник на дом и отогрев канализации в Омске."
+        context["seo_title"] = "Отогрев труб, прочистка канализации и сантехник в Омске"
+        context["seo_description"] = "Отогрев и разморозка водопровода, канализации и ливнёвки в Омске. Гидродинамическая и механическая прочистка, видеоинспекция и вызов сантехника."
         return context
 
 
@@ -83,6 +84,7 @@ class ServiceDetailView(DetailView):
         context["seo_title"] = service.seo_title or service.hero_title
         context["seo_description"] = service_description_with_price(service)
         context["service_faqs"] = service.faqs.filter(is_published=True)
+        context["winter_guide"] = WINTER_CONTENT.get(service.slug)
         return context
 
 
@@ -92,6 +94,6 @@ class PricesView(TemplateView):
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         context["prices"] = PriceItem.objects.filter(is_published=True).order_by("sort_order")
-        context["seo_title"] = "Цены на прочистку канализации и сантехнические работы в Омске"
-        context["seo_description"] = "Ориентировочная стоимость прочистки канализации, видеоинспекции, отогрева труб и вызова сантехника в Омске."
+        context["seo_title"] = "Цены на отогрев труб и прочистку канализации в Омске"
+        context["seo_description"] = "Стартовые цены на отогрев и разморозку водопровода, канализации и ливнёвки в Омске, прочистку труб, видеоинспекцию и вызов сантехника."
         return context

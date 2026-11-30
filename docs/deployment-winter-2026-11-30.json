@@ -1,0 +1,91 @@
+{
+  "release": "winter-20261130-f8e0c515391d",
+  "backup": "/var/www/u3568610/data/backups/akvagidroservice/winter-20261130T181123Z",
+  "published_at": "2026-11-30T18:12:33.985942+00:00",
+  "counts_before": {
+    "leads.Lead": 27,
+    "reviews.Review": 8,
+    "services.Service": 7,
+    "services.JobExample": 4,
+    "services.ServiceFAQ": 20
+  },
+  "counts_after": {
+    "leads.Lead": 27,
+    "reviews.Review": 8,
+    "services.Service": 7,
+    "services.JobExample": 4,
+    "services.ServiceFAQ": 32
+  },
+  "prices_unchanged": true,
+  "site_settings_unchanged": true,
+  "env_unchanged": true,
+  "startup_unchanged": true,
+  "content_command_output": "/otogrev-vodoprovoda-parogeneratorom/: полей к обновлению — 6, FAQ к обновлению или созданию — 6.\n/otogrev-kanalizacii/: полей к обновлению — 6, FAQ к обновлению или созданию — 6.\n/otogrev-livnevoy-kanalizacii/: полей к обновлению — 6, FAQ к обновлению или созданию — 6.\nПроверено 3 услуги. Изменено услуг: 3. Изменено FAQ: 18.\n",
+  "previous_app": "/var/www/u3568610/data/apps/akvagidroservice/releases/winter-20261130-f8e0c515391d/app-before",
+  "archive_sha256": "f8e0c515391d426ad5278a589fcb1ffea524c0a0beeb5096fd2457d68a975abf",
+  "source_base_commit": "a2254072c73a9371493e8b4bded464349c3c45c2",
+  "deployed_files_sha256": {
+    "core/views.py": "f63f5f446380d87ba7ede7b1dde3f64f444ecc4d97bc182b6627a8bda2de4d03",
+    "services/views.py": "9c8d438925a2ca665851ce2c1dfd2d6bc4caf3c3207292be2bf30e66b872135a",
+    "services/winter_content.py": "f4a7798c719b0bf619fc6339b34f8c327dc7a82151ddb06ee70779f098f68a9e",
+    "services/management/commands/update_winter_content.py": "7e1f7d3a37ff8ae379ede9817d01d1cef2f951bfc1b7766d954237449b4375bd",
+    "static/css/site.css": "77e1cf2a918c93f020db3b44bb213a649378df0f388550a72267225d582613b1",
+    "templates/base.html": "bb6ed4688630ccc9e7c48335bc7c7a21e84c860c28bf0ba2828abc748e3cc5c8",
+    "templates/core/home.html": "84d91f7e643a9f1066f5ddb06d7d18256c6f9bb0aed906a52a8447c82fbad2da",
+    "templates/services/prices.html": "ce6ea6fe40a696521076928d379e97bbd07d169b877f1be944af86080d50bfd9",
+    "templates/services/service_detail.html": "7c1ad99b1fca5fbdead6ecac0dfacc276077d1ffd1040fa3a847e42da3a42a3e",
+    "templates/services/service_list.html": "9d9ae6d68c1bdeec00411f641c2e6687a3dbcc31a295e6fc1dfe03a2ffba462d"
+  },
+  "staging": {
+    "http_checks": 9,
+    "content_update_rolled_back": true,
+    "prices_unchanged": true,
+    "site_settings_unchanged": true
+  },
+  "local_validation": {
+    "django_tests": 277,
+    "javascript_tests": 13,
+    "release_script_tests": 19,
+    "browser_states": 28,
+    "check": "passed",
+    "migration_changes": false,
+    "production_static_build": "passed"
+  },
+  "public_validation": {
+    "http_checks": 116,
+    "browser_checks": 136,
+    "browser_states": 16,
+    "passed": true,
+    "forms_submitted": false
+  },
+  "backup_verification": {
+    "backup_verified": true,
+    "files": [
+      {
+        "file": "app.tar.gz",
+        "bytes": 13463239,
+        "sha256": "695ad9bc317a0af6ac300d92aabf9253de0526881d0cc8222df3b2605ea34fb4"
+      },
+      {
+        "file": "database.sql.gz",
+        "bytes": 212422,
+        "sha256": "51eeab5a7189ad0b9e4106be9a9d43c2673d7973ed8d48bbb8ee3e034c213f8b"
+      },
+      {
+        "file": "media.tar.gz",
+        "bytes": 55788101,
+        "sha256": "d4c1645360d253979aaa638b4e081d588ae4bec46ce27ec7fffe1ea86b0905b0"
+      },
+      {
+        "file": "static.tar.gz",
+        "bytes": 26916195,
+        "sha256": "6d97cf8d8326577c8997d938313d7594cd5174056047f3247ea4e0b09f346b6b"
+      }
+    ]
+  },
+  "limitations": [
+    "No authenticated access to Yandex Webmaster, Yandex Business or Direct used.",
+    "Index inclusion, rankings and real Metrica goal delivery not measured.",
+    "No new customer cases or photos fabricated; existing published media preserved."
+  ]
+}

@@ -6,8 +6,9 @@
   <div class="container hero-grid">
     <div class="hero-copy">
       <div class="eyebrow">Омск и область · аварийный выезд</div>
-      <h1>Прочистка канализации и устранение засоров в Омске</h1>
-      <p class="lead">Устраняем засоры, промываем трубы оборудованием, делаем видеоинспекцию и отогреваем канализацию. Быстро выезжаем, называем цену до начала работ, оставляем после себя порядок.</p>
+      <h1>Отогрев труб и прочистка канализации в Омске</h1>
+      <p class="lead">Отогрев и разморозка водопровода, канализации и ливнёвки, устранение засоров, промывка и видеоинспекция труб. До выезда обсудим задачу, после осмотра согласуем стоимость до начала работ.</p>
+      {% if winter_services %}<a class="hero-season-link" href="#otogrev-trub">Замёрзли трубы? Выбрать услугу отогрева →</a>{% endif %}
       <div class="hero-actions">
         <button type="button" class="btn" data-open-sheet="lead" data-lead-type="general">Оставить заявку</button>
         <a class="btn btn-outline" href="{{ phone_href }}">Позвонить</a>
@@ -21,7 +22,7 @@
           <span class="hero-van-location">Омск и область</span>
         </div>
         <figcaption class="hero-van-features">
-          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><b>Выезд от 30 минут</b></span>
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><b>Выезд по Омску</b></span>
           <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h3l1.5-2h7L17 7h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="13" r="3.5" stroke="currentColor" stroke-width="1.7"/></svg><b>Видеоинспекция</b></span>
           <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3S6.5 9.2 6.5 14a5.5 5.5 0 0 0 11 0C17.5 9.2 12 3 12 3Z" stroke="currentColor" stroke-width="1.7"/><path d="M9.5 15.5c.5 1.2 1.4 1.8 2.7 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><b>Гидродинамика</b></span>
         </figcaption>
@@ -60,6 +61,35 @@
     </div>
   </div>
 </section>
+
+{% if winter_services %}
+<section class="section winter-section" id="otogrev-trub" aria-labelledby="winter-heading">
+  <div class="container">
+    <div class="winter-intro">
+      <span class="winter-label">Помощь при замерзании труб</span>
+      <h2 id="winter-heading">Отогрев и разморозка труб в Омске</h2>
+      <p>Замёрз водопровод, перестала работать канализация или ливнёвка? Выберите услугу или позвоните: уточним, где находится ледяная пробка и какой доступ есть к трубе.</p>
+    </div>
+    <div class="winter-grid">
+      {% for service in winter_services %}
+      <article class="winter-card">
+        <h3><a href="{{ service.get_absolute_url }}">{{ service.winter_card_title }}</a></h3>
+        <p>{{ service.short_description }}</p>
+        <div class="winter-card-footer">
+          {% include "partials/service_price.html" with price_item=service.price_item only %}
+          <a class="text-link" href="{{ service.get_absolute_url }}">Об услуге и стоимости<span class="visually-hidden">: {{ service.winter_card_title }}</span> →</a>
+          <button type="button" class="btn btn-wide" data-open-sheet="lead" data-lead-type="service" data-lead-service="{{ service.pk }}" data-sheet-title="Заявка: {{ service.title }}" data-sheet-subtitle="Укажите район, что замёрзло и какой доступ есть к трубе.">Вызвать мастера</button>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <div class="winter-contact">
+      <p><b>Выезд по Омску и области.</b> {{ header_hours }}. Возможность выезда, время прибытия и условия для вашего адреса уточним при обращении.</p>
+      <a class="btn btn-outline" href="{{ phone_href }}">Позвонить {{ site_settings.phone }}</a>
+    </div>
+  </div>
+</section>
+{% endif %}
 
 <section class="section services-section">
   <div class="container section-head"><h2>Основные услуги</h2><p>Подберем метод под тип труб, доступ и характер засора.</p></div>

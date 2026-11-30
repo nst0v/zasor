@@ -1,0 +1,1387 @@
+{
+  "http": {
+    "checked_at_utc": "2026-11-30T18:12:49.510344+00:00",
+    "method": "Read-only public GET, no form submission, cookies or personal input retained. HTML/FAQ/price/canonical/schema assertions; index/ranking/Webmaster/Business not inspected.",
+    "canonical_origin": "https://xn--80aafbeghwdm3cxacme.xn--p1ai",
+    "route_count": 10,
+    "tagged_route_count": 4,
+    "passed": true,
+    "check_count": 116,
+    "failed_count": 0,
+    "pages": [
+      {
+        "path": "/",
+        "status": 200,
+        "title": [
+          "Отогрев труб и прочистка канализации в Омске — АкваГидроСервис"
+        ],
+        "h1": [
+          "Отогрев труб и прочистка канализации в Омске"
+        ],
+        "canonical": [
+          "https://xn--80aafbeghwdm3cxacme.xn--p1ai/"
+        ],
+        "faq_count": 6
+      },
+      {
+        "path": "/otogrev-vodoprovoda-parogeneratorom/",
+        "status": 200,
+        "title": [
+          "Отогрев и разморозка водопровода в Омске"
+        ],
+        "h1": [
+          "Отогрев и разморозка водопровода в Омске"
+        ],
+        "canonical": [
+          "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-vodoprovoda-parogeneratorom/"
+        ],
+        "faq_count": 6
+      },
+      {
+        "path": "/otogrev-kanalizacii/",
+        "status": 200,
+        "title": [
+          "Отогрев и разморозка канализации в Омске"
+        ],
+        "h1": [
+          "Отогрев и разморозка канализации в Омске"
+        ],
+        "canonical": [
+          "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-kanalizacii/"
+        ],
+        "faq_count": 6
+      },
+      {
+        "path": "/otogrev-livnevoy-kanalizacii/",
+        "status": 200,
+        "title": [
+          "Отогрев и разморозка ливнёвки в Омске"
+        ],
+        "h1": [
+          "Отогрев и разморозка ливневой канализации в Омске"
+        ],
+        "canonical": [
+          "https://xn--80aafbeghwdm3cxacme.xn--p1ai/otogrev-livnevoy-kanalizacii/"
+        ],
+        "faq_count": 6
+      },
+      {
+        "path": "/uslugi/",
+        "status": 200,
+        "title": [
+          "Отогрев труб, прочистка канализации и сантехник в Омске"
+        ],
+        "h1": [
+          "Услуги"
+        ],
+        "canonical": [
+          "https://xn--80aafbeghwdm3cxacme.xn--p1ai/uslugi/"
+        ],
+        "faq_count": 0
+      },
+      {
+        "path": "/ceny/",
+        "status": 200,
+        "title": [
+          "Цены на отогрев труб и прочистку канализации в Омске"
+        ],
+        "h1": [
+          "Цены на услуги"
+        ],
+        "canonical": [
+          "https://xn--80aafbeghwdm3cxacme.xn--p1ai/ceny/"
+        ],
+        "faq_count": 0
+      },
+      {
+        "path": "/kontakty/",
+        "status": 200,
+        "title": [
+          "Контакты службы прочистки канализации в Омске"
+        ],
+        "h1": [
+          "Контакты"
+        ],
+        "canonical": [
+          "https://xn--80aafbeghwdm3cxacme.xn--p1ai/kontakty/"
+        ],
+        "faq_count": 0
+      }
+    ],
+    "checks": [
+      {
+        "check": "/ status 200",
+        "passed": true
+      },
+      {
+        "check": "/ updated title",
+        "passed": true
+      },
+      {
+        "check": "/ one expected H1",
+        "passed": true
+      },
+      {
+        "check": "/ clean canonical",
+        "passed": true
+      },
+      {
+        "check": "/ OG canonical parity",
+        "passed": true
+      },
+      {
+        "check": "/ indexable robots",
+        "passed": true
+      },
+      {
+        "check": "/ unique element IDs",
+        "passed": true
+      },
+      {
+        "check": "/ organization schema",
+        "passed": true
+      },
+      {
+        "check": "/ visible FAQ/schema parity",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ status 200",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ updated title",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ one expected H1",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ clean canonical",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ OG canonical parity",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ indexable robots",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ unique element IDs",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ organization schema",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ visible FAQ/schema parity",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ status 200",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ updated title",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ one expected H1",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ clean canonical",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ OG canonical parity",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ indexable robots",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ unique element IDs",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ organization schema",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ visible FAQ/schema parity",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ status 200",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ updated title",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ one expected H1",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ clean canonical",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ OG canonical parity",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ indexable robots",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ unique element IDs",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ organization schema",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ visible FAQ/schema parity",
+        "passed": true
+      },
+      {
+        "check": "/uslugi/ status 200",
+        "passed": true
+      },
+      {
+        "check": "/uslugi/ updated title",
+        "passed": true
+      },
+      {
+        "check": "/uslugi/ one expected H1",
+        "passed": true
+      },
+      {
+        "check": "/uslugi/ clean canonical",
+        "passed": true
+      },
+      {
+        "check": "/uslugi/ OG canonical parity",
+        "passed": true
+      },
+      {
+        "check": "/uslugi/ indexable robots",
+        "passed": true
+      },
+      {
+        "check": "/uslugi/ unique element IDs",
+        "passed": true
+      },
+      {
+        "check": "/uslugi/ organization schema",
+        "passed": true
+      },
+      {
+        "check": "/ceny/ status 200",
+        "passed": true
+      },
+      {
+        "check": "/ceny/ updated title",
+        "passed": true
+      },
+      {
+        "check": "/ceny/ one expected H1",
+        "passed": true
+      },
+      {
+        "check": "/ceny/ clean canonical",
+        "passed": true
+      },
+      {
+        "check": "/ceny/ OG canonical parity",
+        "passed": true
+      },
+      {
+        "check": "/ceny/ indexable robots",
+        "passed": true
+      },
+      {
+        "check": "/ceny/ unique element IDs",
+        "passed": true
+      },
+      {
+        "check": "/ceny/ organization schema",
+        "passed": true
+      },
+      {
+        "check": "/kontakty/ status 200",
+        "passed": true
+      },
+      {
+        "check": "/kontakty/ updated title",
+        "passed": true
+      },
+      {
+        "check": "/kontakty/ one expected H1",
+        "passed": true
+      },
+      {
+        "check": "/kontakty/ clean canonical",
+        "passed": true
+      },
+      {
+        "check": "/kontakty/ OG canonical parity",
+        "passed": true
+      },
+      {
+        "check": "/kontakty/ indexable robots",
+        "passed": true
+      },
+      {
+        "check": "/kontakty/ unique element IDs",
+        "passed": true
+      },
+      {
+        "check": "/kontakty/ organization schema",
+        "passed": true
+      },
+      {
+        "check": "homepage winter section exists",
+        "passed": true
+      },
+      {
+        "check": "homepage exactly three winter cards",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ starting price",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ price unit",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ dedicated guide",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ six or more visible FAQ",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ natural synonym in H1",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ service specific CTA",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ ordered winter card target",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ card price",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ card unit",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ card CTA matches service page",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ starting price",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ price unit",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ dedicated guide",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ six or more visible FAQ",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ natural synonym in H1",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ service specific CTA",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ ordered winter card target",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ card price",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ card unit",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ card CTA matches service page",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ starting price",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ price unit",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ dedicated guide",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ six or more visible FAQ",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ natural synonym in H1",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ service specific CTA",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ ordered winter card target",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ card price",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ card unit",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ card CTA matches service page",
+        "passed": true
+      },
+      {
+        "check": "/ tagged URL remains 200",
+        "passed": true
+      },
+      {
+        "check": "/ tagged canonical clean",
+        "passed": true
+      },
+      {
+        "check": "/ tagged OG clean",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ tagged URL remains 200",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ tagged canonical clean",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ tagged OG clean",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ tagged URL remains 200",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ tagged canonical clean",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ tagged OG clean",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ tagged URL remains 200",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ tagged canonical clean",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ tagged OG clean",
+        "passed": true
+      },
+      {
+        "check": "robots status 200",
+        "passed": true
+      },
+      {
+        "check": "robots sitemap points to canonical host",
+        "passed": true
+      },
+      {
+        "check": "robots permits winter pages",
+        "passed": true
+      },
+      {
+        "check": "sitemap status 200",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-vodoprovoda-parogeneratorom/ listed in sitemap",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-kanalizacii/ listed in sitemap",
+        "passed": true
+      },
+      {
+        "check": "/otogrev-livnevoy-kanalizacii/ listed in sitemap",
+        "passed": true
+      },
+      {
+        "check": "unknown page status 404",
+        "passed": true
+      },
+      {
+        "check": "404 no canonical",
+        "passed": true
+      },
+      {
+        "check": "404 noindex",
+        "passed": true
+      },
+      {
+        "check": "stylesheet status 200",
+        "passed": true
+      },
+      {
+        "check": "stylesheet includes winter styles",
+        "passed": true
+      }
+    ]
+  },
+  "browser": {
+    "checked_at_utc": "2026-11-30T18:13:06.028Z",
+    "method": "Read-only browser GET with external requests and all non-GET requests blocked. No submitted forms. 390/1440 px, JavaScript on/off.",
+    "states": 16,
+    "checks": 136,
+    "passed": true,
+    "results": [
+      {
+        "path": "/",
+        "width": 390,
+        "js": true,
+        "status": 200,
+        "overflow": false,
+        "h1": 1,
+        "faq": 6,
+        "brokenImages": [],
+        "winterCards": 3,
+        "guide": 0,
+        "errors": [],
+        "assertions": [
+          {
+            "name": "status 200",
+            "passed": true
+          },
+          {
+            "name": "no horizontal overflow",
+            "passed": true
+          },
+          {
+            "name": "one H1",
+            "passed": true
+          },
+          {
+            "name": "no broken first-party images",
+            "passed": true
+          },
+          {
+            "name": "no JavaScript page errors",
+            "passed": true
+          },
+          {
+            "name": "three winter cards",
+            "passed": true
+          },
+          {
+            "name": "three CTAs preselect correct service",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "path": "/otogrev-vodoprovoda-parogeneratorom/",
+        "width": 390,
+        "js": true,
+        "status": 200,
+        "overflow": false,
+        "h1": 1,
+        "faq": 6,
+        "brokenImages": [],
+        "winterCards": 0,
+        "guide": 1,
+        "errors": [],
+        "assertions": [
+          {
+            "name": "status 200",
+            "passed": true
+          },
+          {
+            "name": "no horizontal overflow",
+            "passed": true
+          },
+          {
+            "name": "one H1",
+            "passed": true
+          },
+          {
+            "name": "no broken first-party images",
+            "passed": true
+          },
+          {
+            "name": "no JavaScript page errors",
+            "passed": true
+          },
+          {
+            "name": "winter guide visible",
+            "passed": true
+          },
+          {
+            "name": "six or more FAQ",
+            "passed": true
+          },
+          {
+            "name": "FAQ expands",
+            "passed": true
+          },
+          {
+            "name": "detail CTA preselects correct service",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "path": "/otogrev-kanalizacii/",
+        "width": 390,
+        "js": true,
+        "status": 200,
+        "overflow": false,
+        "h1": 1,
+        "faq": 6,
+        "brokenImages": [],
+        "winterCards": 0,
+        "guide": 1,
+        "errors": [],
+        "assertions": [
+          {
+            "name": "status 200",
+            "passed": true
+          },
+          {
+            "name": "no horizontal overflow",
+            "passed": true
+          },
+          {
+            "name": "one H1",
+            "passed": true
+          },
+          {
+            "name": "no broken first-party images",
+            "passed": true
+          },
+          {
+            "name": "no JavaScript page errors",
+            "passed": true
+          },
+          {
+            "name": "winter guide visible",
+            "passed": true
+          },
+          {
+            "name": "six or more FAQ",
+            "passed": true
+          },
+          {
+            "name": "FAQ expands",
+            "passed": true
+          },
+          {
+            "name": "detail CTA preselects correct service",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "path": "/otogrev-livnevoy-kanalizacii/",
+        "width": 390,
+        "js": true,
+        "status": 200,
+        "overflow": false,
+        "h1": 1,
+        "faq": 6,
+        "brokenImages": [],
+        "winterCards": 0,
+        "guide": 1,
+        "errors": [],
+        "assertions": [
+          {
+            "name": "status 200",
+            "passed": true
+          },
+          {
+            "name": "no horizontal overflow",
+            "passed": true
+          },
+          {
+            "name": "one H1",
+            "passed": true
+          },
+          {
+            "name": "no broken first-party images",
+            "passed": true
+          },
+          {
+            "name": "no JavaScript page errors",
+            "passed": true
+          },
+          {
+            "name": "winter guide visible",
+            "passed": true
+          },
+          {
+            "name": "six or more FAQ",
+            "passed": true
+          },
+          {
+            "name": "FAQ expands",
+            "passed": true
+          },
+          {
+            "name": "detail CTA preselects correct service",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "path": "/",
+        "width": 390,
+        "js": false,
+        "status": 200,
+        "overflow": false,
+        "h1": 1,
+        "faq": 6,
+        "brokenImages": [],
+        "winterCards": 3,
+        "guide": 0,
+        "errors": [],
+        "assertions": [
+          {
+            "name": "status 200",
+            "passed": true
+          },
+          {
+            "name": "no horizontal overflow",
+            "passed": true
+          },
+          {
+            "name": "one H1",
+            "passed": true
+          },
+          {
+            "name": "no broken first-party images",
+            "passed": true
+          },
+          {
+            "name": "no JavaScript page errors",
+            "passed": true
+          },
+          {
+            "name": "three winter cards",
+            "passed": true
+          },
+          {
+            "name": "fallback form visible",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "path": "/otogrev-vodoprovoda-parogeneratorom/",
+        "width": 390,
+        "js": false,
+        "status": 200,
+        "overflow": false,
+        "h1": 1,
+        "faq": 6,
+        "brokenImages": [],
+        "winterCards": 0,
+        "guide": 1,
+        "errors": [],
+        "assertions": [
+          {
+            "name": "status 200",
+            "passed": true
+          },
+          {
+            "name": "no horizontal overflow",
+            "passed": true
+          },
+          {
+            "name": "one H1",
+            "passed": true
+          },
+          {
+            "name": "no broken first-party images",
+            "passed": true
+          },
+          {
+            "name": "no JavaScript page errors",
+            "passed": true
+          },
+          {
+            "name": "winter guide visible",
+            "passed": true
+          },
+          {
+            "name": "six or more FAQ",
+            "passed": true
+          },
+          {
+            "name": "FAQ expands",
+            "passed": true
+          },
+          {
+            "name": "fallback form visible",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "path": "/otogrev-kanalizacii/",
+        "width": 390,
+        "js": false,
+        "status": 200,
+        "overflow": false,
+        "h1": 1,
+        "faq": 6,
+        "brokenImages": [],
+        "winterCards": 0,
+        "guide": 1,
+        "errors": [],
+        "assertions": [
+          {
+            "name": "status 200",
+            "passed": true
+          },
+          {
+            "name": "no horizontal overflow",
+            "passed": true
+          },
+          {
+            "name": "one H1",
+            "passed": true
+          },
+          {
+            "name": "no broken first-party images",
+            "passed": true
+          },
+          {
+            "name": "no JavaScript page errors",
+            "passed": true
+          },
+          {
+            "name": "winter guide visible",
+            "passed": true
+          },
+          {
+            "name": "six or more FAQ",
+            "passed": true
+          },
+          {
+            "name": "FAQ expands",
+            "passed": true
+          },
+          {
+            "name": "fallback form visible",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "path": "/otogrev-livnevoy-kanalizacii/",
+        "width": 390,
+        "js": false,
+        "status": 200,
+        "overflow": false,
+        "h1": 1,
+        "faq": 6,
+        "brokenImages": [],
+        "winterCards": 0,
+        "guide": 1,
+        "errors": [],
+        "assertions": [
+          {
+            "name": "status 200",
+            "passed": true
+          },
+          {
+            "name": "no horizontal overflow",
+            "passed": true
+          },
+          {
+            "name": "one H1",
+            "passed": true
+          },
+          {
+            "name": "no broken first-party images",
+            "passed": true
+          },
+          {
+            "name": "no JavaScript page errors",
+            "passed": true
+          },
+          {
+            "name": "winter guide visible",
+            "passed": true
+          },
+          {
+            "name": "six or more FAQ",
+            "passed": true
+          },
+          {
+            "name": "FAQ expands",
+            "passed": true
+          },
+          {
+            "name": "fallback form visible",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "path": "/",
+        "width": 1440,
+        "js": true,
+        "status": 200,
+        "overflow": false,
+        "h1": 1,
+        "faq": 6,
+        "brokenImages": [],
+        "winterCards": 3,
+        "guide": 0,
+        "errors": [],
+        "assertions": [
+          {
+            "name": "status 200",
+            "passed": true
+          },
+          {
+            "name": "no horizontal overflow",
+            "passed": true
+          },
+          {
+            "name": "one H1",
+            "passed": true
+          },
+          {
+            "name": "no broken first-party images",
+            "passed": true
+          },
+          {
+            "name": "no JavaScript page errors",
+            "passed": true
+          },
+          {
+            "name": "three winter cards",
+            "passed": true
+          },
+          {
+            "name": "three CTAs preselect correct service",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "path": "/otogrev-vodoprovoda-parogeneratorom/",
+        "width": 1440,
+        "js": true,
+        "status": 200,
+        "overflow": false,
+        "h1": 1,
+        "faq": 6,
+        "brokenImages": [],
+        "winterCards": 0,
+        "guide": 1,
+        "errors": [],
+        "assertions": [
+          {
+            "name": "status 200",
+            "passed": true
+          },
+          {
+            "name": "no horizontal overflow",
+            "passed": true
+          },
+          {
+            "name": "one H1",
+            "passed": true
+          },
+          {
+            "name": "no broken first-party images",
+            "passed": true
+          },
+          {
+            "name": "no JavaScript page errors",
+            "passed": true
+          },
+          {
+            "name": "winter guide visible",
+            "passed": true
+          },
+          {
+            "name": "six or more FAQ",
+            "passed": true
+          },
+          {
+            "name": "FAQ expands",
+            "passed": true
+          },
+          {
+            "name": "detail CTA preselects correct service",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "path": "/otogrev-kanalizacii/",
+        "width": 1440,
+        "js": true,
+        "status": 200,
+        "overflow": false,
+        "h1": 1,
+        "faq": 6,
+        "brokenImages": [],
+        "winterCards": 0,
+        "guide": 1,
+        "errors": [],
+        "assertions": [
+          {
+            "name": "status 200",
+            "passed": true
+          },
+          {
+            "name": "no horizontal overflow",
+            "passed": true
+          },
+          {
+            "name": "one H1",
+            "passed": true
+          },
+          {
+            "name": "no broken first-party images",
+            "passed": true
+          },
+          {
+            "name": "no JavaScript page errors",
+            "passed": true
+          },
+          {
+            "name": "winter guide visible",
+            "passed": true
+          },
+          {
+            "name": "six or more FAQ",
+            "passed": true
+          },
+          {
+            "name": "FAQ expands",
+            "passed": true
+          },
+          {
+            "name": "detail CTA preselects correct service",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "path": "/otogrev-livnevoy-kanalizacii/",
+        "width": 1440,
+        "js": true,
+        "status": 200,
+        "overflow": false,
+        "h1": 1,
+        "faq": 6,
+        "brokenImages": [],
+        "winterCards": 0,
+        "guide": 1,
+        "errors": [],
+        "assertions": [
+          {
+            "name": "status 200",
+            "passed": true
+          },
+          {
+            "name": "no horizontal overflow",
+            "passed": true
+          },
+          {
+            "name": "one H1",
+            "passed": true
+          },
+          {
+            "name": "no broken first-party images",
+            "passed": true
+          },
+          {
+            "name": "no JavaScript page errors",
+            "passed": true
+          },
+          {
+            "name": "winter guide visible",
+            "passed": true
+          },
+          {
+            "name": "six or more FAQ",
+            "passed": true
+          },
+          {
+            "name": "FAQ expands",
+            "passed": true
+          },
+          {
+            "name": "detail CTA preselects correct service",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "path": "/",
+        "width": 1440,
+        "js": false,
+        "status": 200,
+        "overflow": false,
+        "h1": 1,
+        "faq": 6,
+        "brokenImages": [],
+        "winterCards": 3,
+        "guide": 0,
+        "errors": [],
+        "assertions": [
+          {
+            "name": "status 200",
+            "passed": true
+          },
+          {
+            "name": "no horizontal overflow",
+            "passed": true
+          },
+          {
+            "name": "one H1",
+            "passed": true
+          },
+          {
+            "name": "no broken first-party images",
+            "passed": true
+          },
+          {
+            "name": "no JavaScript page errors",
+            "passed": true
+          },
+          {
+            "name": "three winter cards",
+            "passed": true
+          },
+          {
+            "name": "fallback form visible",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "path": "/otogrev-vodoprovoda-parogeneratorom/",
+        "width": 1440,
+        "js": false,
+        "status": 200,
+        "overflow": false,
+        "h1": 1,
+        "faq": 6,
+        "brokenImages": [],
+        "winterCards": 0,
+        "guide": 1,
+        "errors": [],
+        "assertions": [
+          {
+            "name": "status 200",
+            "passed": true
+          },
+          {
+            "name": "no horizontal overflow",
+            "passed": true
+          },
+          {
+            "name": "one H1",
+            "passed": true
+          },
+          {
+            "name": "no broken first-party images",
+            "passed": true
+          },
+          {
+            "name": "no JavaScript page errors",
+            "passed": true
+          },
+          {
+            "name": "winter guide visible",
+            "passed": true
+          },
+          {
+            "name": "six or more FAQ",
+            "passed": true
+          },
+          {
+            "name": "FAQ expands",
+            "passed": true
+          },
+          {
+            "name": "fallback form visible",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "path": "/otogrev-kanalizacii/",
+        "width": 1440,
+        "js": false,
+        "status": 200,
+        "overflow": false,
+        "h1": 1,
+        "faq": 6,
+        "brokenImages": [],
+        "winterCards": 0,
+        "guide": 1,
+        "errors": [],
+        "assertions": [
+          {
+            "name": "status 200",
+            "passed": true
+          },
+          {
+            "name": "no horizontal overflow",
+            "passed": true
+          },
+          {
+            "name": "one H1",
+            "passed": true
+          },
+          {
+            "name": "no broken first-party images",
+            "passed": true
+          },
+          {
+            "name": "no JavaScript page errors",
+            "passed": true
+          },
+          {
+            "name": "winter guide visible",
+            "passed": true
+          },
+          {
+            "name": "six or more FAQ",
+            "passed": true
+          },
+          {
+            "name": "FAQ expands",
+            "passed": true
+          },
+          {
+            "name": "fallback form visible",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "path": "/otogrev-livnevoy-kanalizacii/",
+        "width": 1440,
+        "js": false,
+        "status": 200,
+        "overflow": false,
+        "h1": 1,
+        "faq": 6,
+        "brokenImages": [],
+        "winterCards": 0,
+        "guide": 1,
+        "errors": [],
+        "assertions": [
+          {
+            "name": "status 200",
+            "passed": true
+          },
+          {
+            "name": "no horizontal overflow",
+            "passed": true
+          },
+          {
+            "name": "one H1",
+            "passed": true
+          },
+          {
+            "name": "no broken first-party images",
+            "passed": true
+          },
+          {
+            "name": "no JavaScript page errors",
+            "passed": true
+          },
+          {
+            "name": "winter guide visible",
+            "passed": true
+          },
+          {
+            "name": "six or more FAQ",
+            "passed": true
+          },
+          {
+            "name": "FAQ expands",
+            "passed": true
+          },
+          {
+            "name": "fallback form visible",
+            "passed": true
+          }
+        ],
+        "passed": true
+      }
+    ]
+  }
+}
